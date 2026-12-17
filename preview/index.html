@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Temples — Sacred Atlas (UI Preview)</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <!-- Google Fonts: Cormorant Garamond (editorial headings) + Inter (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-warm: #f5efe6;
+      --border: #e6ddd0;
+      --text: #1c1917;
+      --text-muted: #57534e;
+      --accent: #d97706;
+      --accent-dark: #b45309;
+      --accent-soft: #fef3c7;
+      --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.08);
+      --shadow-lg: 0 12px 32px rgba(28, 25, 23, 0.14);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Header */
+    header {
+      height: 62px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 1000;
+      flex-shrink: 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #d97706, #9a3412);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+
+    .brand span {
+      display: block;
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-warm);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    /* Main Split Layout */
+    .workspace {
+      flex: 1;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      width: 370px;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      z-index: 500;
+      flex-shrink: 0;
+    }
+
+    .filters {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.14);
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    select {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 12px;
+      color: var(--text);
+      outline: none;
+    }
+
+    .rating-filter {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .rating-filter input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+    }
+
+    .temple-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .temple-card {
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .temple-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .temple-card.active {
+      border-color: var(--accent);
+      background: #fffbeb;
+      box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.18);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .rating-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      white-space: nowrap;
+    }
+
+    .card-local {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11px;
+    }
+
+    .tag {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-warm);
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .tag-category {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Map Area */
+    .map-container {
+      flex: 1;
+      position: relative;
+      background: #e9e4db;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Custom Proportional Dot Marker */
+    .temple-dot {
+      border-radius: 50%;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .temple-dot:hover {
+      transform: scale(1.18);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.36);
+    }
+
+    .temple-dot.active {
+      box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.35), 0 4px 12px rgba(0, 0, 0, 0.35);
+      transform: scale(1.15);
+    }
+
+    /* Floating Map Legend (Bottom-Left) */
+    .map-legend {
+      position: absolute;
+      bottom: 20px;
+      left: 16px;
+      z-index: 700;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow-lg);
+      max-width: 240px;
+      font-size: 12px;
+    }
+
+    .legend-title {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .legend-categories {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .legend-cat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      padding: 3px 6px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .legend-cat-item:hover {
+      background: var(--surface-warm);
+    }
+
+    .legend-cat-item.active {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .legend-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1.5px solid #fff;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.15);
+    }
+
+    .legend-sizes {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 11px;
+    }
+
+    .size-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .size-dot {
+      border-radius: 50%;
+      background: var(--text-muted);
+      opacity: 0.55;
+    }
+
+    /* Filter Chips & Reset */
+    .filter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .clear-filters-btn {
+      background: none;
+      border: none;
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 11px;
+      cursor: pointer;
+      display: none;
+    }
+
+    .clear-filters-btn.visible {
+      display: inline;
+    }
+
+    /* Nearby Shrines in Drawer */
+    .nearby-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .nearby-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      font-size: 12px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .nearby-item:hover {
+      border-color: var(--accent);
+      background: #fffbeb;
+    }
+
+    .nearby-dist {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      margin-left: 8px;
+    }
+
+    /* Live User Location Marker */
+    .user-location-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #2563eb;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.25), 0 2px 8px rgba(0, 0, 0, 0.3);
+      animation: pulse-blue 2s infinite;
+    }
+
+    @keyframes pulse-blue {
+      0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3); }
+      70% { box-shadow: 0 0 0 12px rgba(37, 99, 235, 0), 0 2px 8px rgba(0, 0, 0, 0.3); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0), 0 2px 8px rgba(0, 0, 0, 0.3); }
+    }
+
+    .locate-btn {
+      position: absolute;
+      top: 16px;
+      left: 56px;
+      z-index: 700;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .locate-btn:hover {
+      background: var(--surface);
+      border-color: #2563eb;
+      color: #2563eb;
+    }
+
+    /* Detail Drawer */
+    .detail-drawer {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      bottom: 16px;
+      width: 440px;
+      max-width: calc(100% - 32px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      z-index: 800;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateX(calc(100% + 24px));
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .detail-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(to bottom, #fffbeb, #ffffff);
+      position: relative;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      font-size: 16px;
+      color: var(--text-muted);
+      display: grid;
+      place-items: center;
+    }
+
+    .close-btn:hover {
+      background: var(--surface-warm);
+      color: var(--text);
+    }
+
+    .drawer-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+      padding-right: 36px;
+    }
+
+    .drawer-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .drawer-local {
+      font-size: 14px;
+      color: var(--accent-dark);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .drawer-submeta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .description-text {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #292524;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .facts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fact-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg);
+      border-left: 3px solid var(--accent);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #292524;
+    }
+
+    .drawer-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      gap: 10px;
+    }
+
+    .drawer-footer a {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      justify-content: center;
+    }
+
+    /* Category Info Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 25, 23, 0.45);
+      backdrop-filter: blur(2px);
+      z-index: 2000;
+      display: none;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 620px;
+      max-height: 85vh;
+      background: var(--surface);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .workspace {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        height: 42%;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .detail-drawer {
+        width: calc(100% - 24px);
+        top: 12px;
+        right: 12px;
+        bottom: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-icon">🛕</div>
+      <div>
+        <h1>Sacred Atlas of India</h1>
+        <span>UI Preview • Aligned with SQLite & GeoJSON Schema</span>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <span class="pill" id="countPill">Loading...</span>
+      <button class="btn" id="surpriseBtn" title="Warp to a random shrine">✨ Surprise Me</button>
+      <button class="btn" id="categoryInfoBtn">✦ Category Overview</button>
+      <label class="btn btn-primary" for="geojsonInput">
+        📂 Load temples.geojson
+      </label>
+      <input type="file" id="geojsonInput" accept=".geojson,.json" hidden />
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Filter & List Sidebar -->
+    <aside class="sidebar">
+      <div class="filters">
+        <div class="filter-header">
+          <span id="activeFilterLabel">Filters (0 active)</span>
+          <button class="clear-filters-btn" id="clearFiltersBtn">Clear all</button>
+        </div>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search temple, local script, deity, district..."
+        />
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+        </select>
+        <div class="filter-row">
+          <select id="stateFilter">
+            <option value="">All States</option>
+          </select>
+          <select id="deityFilter">
+            <option value="">All Primary Deities</option>
+          </select>
+        </div>
+        <div class="rating-filter">
+          <span>Min Rating: <strong id="ratingValue">1</strong>/10</span>
+          <input type="range" id="ratingRange" min="1" max="10" value="1" />
+        </div>
+      </div>
+
+      <div class="temple-list" id="templeList"></div>
+    </aside>
+
+    <!-- Interactive Map -->
+    <section class="map-container">
+      <div id="map"></div>
+      <button class="locate-btn" id="locateMeBtn" title="Zoom to your live location">📍 My Location</button>
+
+      <!-- Floating Interactive Legend -->
+      <div class="map-legend" id="mapLegend">
+        <div class="legend-title">Categories (Click to Filter)</div>
+        <div class="legend-categories" id="legendCategories"></div>
+        <div class="legend-sizes">
+          <span>Rating 1–10</span>
+          <div class="size-dots" title="Dot size reflects importance_rating (1 to 10)">
+            <span class="size-dot" style="width:8px;height:8px;"></span>
+            <span class="size-dot" style="width:13px;height:13px;"></span>
+            <span class="size-dot" style="width:18px;height:18px;"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide-over Temple Detail Drawer -->
+      <aside class="detail-drawer" id="detailDrawer">
+        <div class="drawer-header">
+          <button class="close-btn" id="closeDrawerBtn" title="Close">✕</button>
+          <div class="drawer-badges" id="drawerBadges"></div>
+          <h2 class="drawer-title" id="drawerTitle"></h2>
+          <div class="drawer-local" id="drawerLocal"></div>
+          <div class="drawer-submeta" id="drawerSubmeta"></div>
+        </div>
+
+        <div class="drawer-body">
+          <div>
+            <div class="section-label">History, Legend & Architecture</div>
+            <div class="description-text" id="drawerDescription"></div>
+          </div>
+
+          <div>
+            <div class="section-label">Interesting Facts</div>
+            <div class="facts-list" id="drawerFacts"></div>
+          </div>
+
+          <div>
+            <div class="section-label">Nearby Shrines</div>
+            <div class="nearby-list" id="drawerNearby"></div>
+          </div>
+        </div>
+
+        <div class="drawer-footer">
+          <a id="wikiBtn" class="btn" target="_blank" rel="noopener">📖 Wikipedia</a>
+          <a id="gmapsBtn" class="btn btn-primary" target="_blank" rel="noopener">📍 Google Maps</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Category Overview Modal -->
+  <div class="modal-backdrop" id="categoryModal">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <div class="section-label" style="margin-bottom: 2px;">Category Overview</div>
+          <h2 id="modalCatTitle" style="font-family: 'Cormorant Garamond', serif; font-size: 24px;"></h2>
+        </div>
+        <button class="close-btn" id="closeModalBtn" style="position: static;">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="modalCatMeta" style="font-size: 13px; color: var(--text-muted);"></div>
+        <div id="modalCatDesc" class="description-text"></div>
+        <div>
+          <a id="modalCatWiki" class="btn" target="_blank" rel="noopener">📖 Read Category on Wikipedia</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+
+  <script>
+    // Embedded sample data from data/outputs/temples.geojson so preview works immediately via file://
+    const SAMPLE_GEOJSON = {
+      type: "FeatureCollection",
+      features: [
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [70.401278, 20.888028] },
+          properties: {
+            temple_id: 1,
+            temple_name: "Somnath Temple",
+            temple_name_in_local_lang: "સોમનાથ મહાદેવ મંદિર",
+            god_name: "Lord Somnath",
+            primary_deity: "Lord Shiva",
+            description:
+              "Perched dramatically on the shores of the Arabian Sea at Prabhas Patan near Veraval in Gujarat, the Somnath Temple is revered as the first among the twelve sacred Jyotirlingas of Lord Shiva. Its name, 'Somnath,' translates to 'Lord of the Soma (Moon),' rooted in the Puranic legend of Chandra.\n\nKnown as 'The Shrine Eternal,' Somnath's recorded history is a testament to extraordinary resilience spanning more than a millennium. The present grand temple was conceived in November 1947 and designed by master Sompura artisans in the classical Chaulukya (Maru-Gurjara / Solanki) style, consecrated in May 1951.",
+            interesting_facts: [
+              "On the southern sea-facing wall stands the 'Baan Stambh' (Arrow Pillar) from around the 6th century CE, pointing straight toward the South Pole—noting there is no landmass between Somnath and Antarctica along that meridian.",
+              "The 1951 reconstruction was executed entirely using interlocking carved sandstone blocks without a single piece of iron or steel in the main superstructure.",
+              "Nearby Triveni Sangam marks the confluence of the Hiran, Kapila, and subterranean Saraswati rivers."
+            ],
+            district: "Gir Somnath",
+            state: "Gujarat",
+            pincode: "362268",
+            importance_rating: 10,
+            wiki_link: "https://en.wikipedia.org/wiki/Somnath_temple",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706",
+            category_description:
+              "The Dwadasha Jyotirlingas—the Twelve Jyotirlingas—represent the twelve most sacred and revered manifestations of Lord Shiva across the Indian subcontinent. The Sanskrit word 'Jyotirlinga' combines 'Jyoti' (radiance or infinite light) and 'Linga' (sign or emblem of Shiva).\n\nCelebrated in the Dwadasha Jyotirlinga Stotram attributed to Adi Shankaracharya, the twelve shrines form a sacred pilgrimage circuit spanning India from Gujarat to Uttarakhand and Tamil Nadu.",
+            category_believed_by: "Hindus globally (especially Shaivites across India)",
+            category_wiki_link: "https://en.wikipedia.org/wiki/Jyotirlinga"
+          }
+        },
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [78.868056, 16.074167] },
+          properties: {
+            temple_id: 2,
+            temple_name: "Mallikarjuna Temple",
+            temple_name_in_local_lang: "శ్రీ భ్రమరాంబ మల్లికార్జున స్వామి దేవస్థానము",
+            god_name: "Lord Mallikarjuna Swamy",
+            primary_deity: "Lord Shiva",
+            description:
+              "Nestled atop the Nallamala Hills along the southern bank of the Krishna River in Nandyal district, Andhra Pradesh, the Sri Bhramaramba Mallikarjuna Swamy Temple in Srisailam is simultaneously revered as the second of the twelve Jyotirlingas and one of the eighteen Maha Shakti Peethas.\n\nArchitecturally, the temple complex is a monumental showcase of Vijayanagara and Dravidian design enclosed by a fortress-like stone prakara nearly 8.5 meters high adorned with continuous granite bas-reliefs.",
+            interesting_facts: [
+              "One of the very few shrines in India recognized as both a Dwadasha Jyotirlinga and an Ashtadasha Maha Shakti Peetha.",
+              "Behind the Bhramaramba Devi sanctum, devotees press their ears against a specific stone wall where a faint buzzing sound—resembling a honeybee (Bhramari)—can be heard.",
+              "In 1677 CE, Chhatrapati Shivaji Maharaj visited Srisailam and sponsored the construction of a northern gopuram."
+            ],
+            district: "Nandyal",
+            state: "Andhra Pradesh",
+            pincode: "518101",
+            importance_rating: 9,
+            wiki_link: "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706",
+            category_believed_by: "Hindus globally (especially Shaivites across India)",
+            category_wiki_link: "https://en.wikipedia.org/wiki/Jyotirlinga"
+          }
+        },
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [75.768333, 23.182778] },
+          properties: {
+            temple_id: 3,
+            temple_name: "Mahakaleshwar Jyotirlinga Temple",
+            temple_name_in_local_lang: "श्री महाकालेश्वर ज्योतिर्लिंग मंदिर",
+            god_name: "Lord Mahakaleshwar",
+            primary_deity: "Lord Shiva",
+            description:
+              "Situated beside the sacred Rudra Sagar lake in the ancient city of Ujjain, Madhya Pradesh, Mahakaleshwar is the only Jyotirlinga facing south (Dakshinamukhi). According to tradition, Lord Shiva manifested here as Mahakala—the Lord of Time—to vanquish the demon Dushana and protect his devotees.\n\nThe multi-tiered temple blends Maratha, Bhumija, and Chalukya architectural influences, housing the subterranean Garbhagriha.",
+            interesting_facts: [
+              "Mahakaleshwar is the only Jyotirlinga whose idol faces south (Dakshinamukhi), a direction traditionally associated with Yama, symbolizing Shiva's mastery over death and time.",
+              "Famous for the pre-dawn Bhasma Aarti, one of the most iconic rituals in Shaivism.",
+              "Ujjain historically served as the prime meridian (0° longitude) in classical Indian astronomy."
+            ],
+            district: "Ujjain",
+            state: "Madhya Pradesh",
+            pincode: "456006",
+            importance_rating: 10,
+            wiki_link: "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706"
+          }
+        },
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [82.9916, 25.3109] },
+          properties: {
+            temple_id: 9,
+            temple_name: "Kashi Vishwanath Temple",
+            temple_name_in_local_lang: "श्री काशी विश्वनाथ मंदिर",
+            god_name: "Lord Vishwanath",
+            primary_deity: "Lord Shiva",
+            description:
+              "Standing on the western bank of the sacred Ganga in Varanasi, Uttar Pradesh, Kashi Vishwanath is among the most revered shrines in Hinduism. Kashi is celebrated as the city of moksha (liberation), where Lord Shiva is believed to whisper the Taraka Mantra into the ear of departing souls.\n\nThe present structure was built in 1780 CE by Maharani Ahilyabai Holkar of Indore, and its spires were later plated with gold donated by Maharaja Ranjit Singh.",
+            interesting_facts: [
+              "Maharaja Ranjit Singh of Punjab donated roughly 1,000 kg of gold in 1839 to plate the temple's twin domes.",
+              "The newly developed Kashi Vishwanath Corridor directly connects the sanctum to the Ganga ghats for the first time in centuries.",
+              "Revered in the Skanda Purana's Kashi Khanda as the eternal spiritual center of the universe."
+            ],
+            district: "Varanasi",
+            state: "Uttar Pradesh",
+            pincode: "221001",
+            importance_rating: 10,
+            wiki_link: "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706"
+          }
+        },
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [79.0669, 30.7352] },
+          properties: {
+            temple_id: 11,
+            temple_name: "Kedarnath Temple",
+            temple_name_in_local_lang: "श्री केदारनाथ मंदिर",
+            god_name: "Lord Kedarnath",
+            primary_deity: "Lord Shiva",
+            description:
+              "Set at an altitude of 3,583 meters in the Garhwal Himalayas beside the Mandakini River in Rudraprayag, Uttarakhand, Kedarnath is the highest of the twelve Jyotirlingas. According to the Mahabharata, the Pandavas sought Shiva's blessings here after the Kurukshetra war.\n\nConstructed from massive interlocking ashlar stone slabs, the temple has endured harsh Himalayan winters and avalanches for over a millennium.",
+            interesting_facts: [
+              "During the 2013 flash floods, a massive boulder (now called Bhim Shila) rolled down and wedged behind the temple, diverting the raging torrent and protecting the ancient sanctum.",
+              "Built without mortar using heavy interlocking stone slabs engineered to withstand extreme snow loads and seismic activity.",
+              "Accessible only during the warmer months (Akshaya Tritiya to Kartik Purnima); in winter, the deity is worshipped at Ukhimath."
+            ],
+            district: "Rudraprayag",
+            state: "Uttarakhand",
+            pincode: "246445",
+            importance_rating: 10,
+            wiki_link: "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706"
+          }
+        },
+        {
+          type: "Feature",
+          geometry: { type: "Point", coordinates: [79.3174, 9.2881] },
+          properties: {
+            temple_id: 7,
+            temple_name: "Ramanathaswamy Temple",
+            temple_name_in_local_lang: "அருள்மிகு இராமநாதசுவாமி திருக்கோயில்",
+            god_name: "Lord Ramanathaswamy",
+            primary_deity: "Lord Shiva",
+            description:
+              "Located on Rameswaram Island in Tamil Nadu, Ramanathaswamy Temple is the southernmost of the twelve Jyotirlingas and a premier Char Dham pilgrimage site. According to the Ramayana, Lord Rama worshipped Shiva here to absolve the sin of Brahmahatya after defeating Ravana.\n\nThe temple is celebrated worldwide for its monumental Dravidian architecture and its 1,212-pillared corridors—the longest temple corridors in the world.",
+            interesting_facts: [
+              "Features the longest temple corridor in the world, stretching over 1,200 meters and lined with 1,212 intricately carved granite pillars.",
+              "Houses 22 sacred theerthams (holy water wells) within the temple complex, each said to have distinct mineral taste and temperature.",
+              "Uniquely revered by both Shaivites and Vaishnavites due to its deep connection to Lord Rama."
+            ],
+            district: "Ramanathapuram",
+            state: "Tamil Nadu",
+            pincode: "623526",
+            importance_rating: 10,
+            wiki_link: "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+            category_name: "Jyotirlingas",
+            category_color: "#D97706"
+          }
+        }
+      ]
+    };
+
+    let allFeatures = [];
+    let filteredFeatures = [];
+    let activeTempleId = null;
+    let markersLayer = null;
+    let userCoords = null;
+    let userLocationLayer = null;
+
+    // Initialize Map centered on India
+    const map = L.map("map", { zoomControl: true }).setView([21.5, 78.9], 5);
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+      attribution: '&copy; OpenStreetMap &copy; CARTO',
+      maxZoom: 18
+    }).addTo(map);
+    markersLayer = L.layerGroup().addTo(map);
+    userLocationLayer = L.layerGroup().addTo(map);
+
+    // Elements
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const stateFilter = document.getElementById("stateFilter");
+    const deityFilter = document.getElementById("deityFilter");
+    const ratingRange = document.getElementById("ratingRange");
+    const ratingValue = document.getElementById("ratingValue");
+    const templeList = document.getElementById("templeList");
+    const countPill = document.getElementById("countPill");
+    const detailDrawer = document.getElementById("detailDrawer");
+    const activeFilterLabel = document.getElementById("activeFilterLabel");
+    const clearFiltersBtn = document.getElementById("clearFiltersBtn");
+    const legendCategories = document.getElementById("legendCategories");
+
+    function loadGeoJSON(geojson) {
+      allFeatures = geojson.features || [];
+      populateFilterDropdowns();
+      applyFilters();
+      if (allFeatures.length > 0 && !userCoords) {
+        const bounds = L.latLngBounds(
+          allFeatures.map((f) => [f.geometry.coordinates[1], f.geometry.coordinates[0]])
+        );
+        map.fitBounds(bounds, { padding: [40, 40] });
+      }
+    }
+
+    function populateFilterDropdowns() {
+      const categories = [...new Set(allFeatures.map((f) => f.properties.category_name).filter(Boolean))].sort();
+      const states = [...new Set(allFeatures.map((f) => f.properties.state).filter(Boolean))].sort();
+      const deities = [...new Set(allFeatures.map((f) => f.properties.primary_deity).filter(Boolean))].sort();
+
+      categoryFilter.innerHTML = '<option value="">All Categories</option>' +
+        categories.map((c) => `<option value="${c}">${c}</option>`).join("");
+
+      stateFilter.innerHTML = '<option value="">All States</option>' +
+        states.map((s) => `<option value="${s}">${s}</option>`).join("");
+
+      deityFilter.innerHTML = '<option value="">All Primary Deities</option>' +
+        deities.map((d) => `<option value="${d}">${d}</option>`).join("");
+    }
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      const category = categoryFilter.value;
+      const state = stateFilter.value;
+      const deity = deityFilter.value;
+      const minRating = Number(ratingRange.value);
+      ratingValue.textContent = minRating;
+
+      filteredFeatures = allFeatures.filter((f) => {
+        const p = f.properties;
+        const matchesQuery =
+          !q ||
+          (p.temple_name || "").toLowerCase().includes(q) ||
+          (p.temple_name_in_local_lang || "").toLowerCase().includes(q) ||
+          (p.god_name || "").toLowerCase().includes(q) ||
+          (p.district || "").toLowerCase().includes(q) ||
+          (p.state || "").toLowerCase().includes(q) ||
+          (p.category_name || "").toLowerCase().includes(q);
+        const matchesCategory = !category || p.category_name === category;
+        const matchesState = !state || p.state === state;
+        const matchesDeity = !deity || p.primary_deity === deity;
+        const matchesRating = (p.importance_rating || 0) >= minRating;
+        return matchesQuery && matchesCategory && matchesState && matchesDeity && matchesRating;
+      });
+
+      countPill.textContent = `${filteredFeatures.length} of ${allFeatures.length} Temples`;
+
+      const activeCount = [q, category, state, deity, minRating > 1 ? minRating : ""].filter(Boolean).length;
+      activeFilterLabel.textContent = `Filters (${activeCount} active)`;
+      clearFiltersBtn.classList.toggle("visible", activeCount > 0);
+
+      renderLegend();
+      renderList();
+      renderMarkers();
+    }
+
+    function renderLegend() {
+      const catMap = new Map();
+      allFeatures.forEach((f) => {
+        const name = f.properties.category_name;
+        if (name && !catMap.has(name)) {
+          catMap.set(name, f.properties.category_color || "#D97706");
+        }
+      });
+
+      const currentCat = categoryFilter.value;
+      legendCategories.innerHTML = [...catMap.entries()]
+        .map(([name, color]) => `
+          <div class="legend-cat-item ${currentCat === name ? "active" : ""}" onclick="toggleCategoryFilter('${name.replace(/'/g, "\\'")}')">
+            <span class="legend-swatch" style="background:${color}"></span>
+            <span>${name}</span>
+          </div>
+        `)
+        .join("");
+    }
+
+    window.toggleCategoryFilter = function (name) {
+      categoryFilter.value = categoryFilter.value === name ? "" : name;
+      applyFilters();
+    };
+
+    function renderList() {
+      if (filteredFeatures.length === 0) {
+        templeList.innerHTML =
+          '<div style="padding: 24px; text-align: center; color: var(--text-muted); font-size: 13px;">No temples match the current filters.</div>';
+        return;
+      }
+
+      templeList.innerHTML = filteredFeatures
+        .map((f) => {
+          const p = f.properties;
+          const [fLng, fLat] = f.geometry.coordinates;
+          const isActive = p.temple_id === activeTempleId;
+          const catColor = p.category_color || "#D97706";
+          const distTag = userCoords
+            ? `<span class="tag">~${Math.round(haversineKm(userCoords.lat, userCoords.lng, fLat, fLng))} km</span>`
+            : "";
+          return `
+            <div class="temple-card ${isActive ? "active" : ""}" onclick="selectTemple(${p.temple_id})">
+              <div class="card-top">
+                <div class="card-title">${p.temple_name}</div>
+                <span class="rating-badge">★ ${p.importance_rating || "-"}/10</span>
+              </div>
+              <div class="card-local">${p.temple_name_in_local_lang || ""}</div>
+              <div class="card-meta">
+                ${p.category_name ? `<span class="tag tag-category" style="background:${catColor}">${p.category_name}</span>` : ""}
+                <span class="tag">${p.district ? p.district + ", " : ""}${p.state}</span>
+                <span class="tag">${p.primary_deity}</span>
+                ${distTag}
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function renderMarkers() {
+      markersLayer.clearLayers();
+      filteredFeatures.forEach((f) => {
+        const [lng, lat] = f.geometry.coordinates;
+        const p = f.properties;
+        const color = p.category_color || "#D97706";
+        const rating = Math.max(1, Math.min(10, Number(p.importance_rating) || 5));
+        const size = Math.round(10 + rating * 2.2); // 12px (rating 1) to 32px (rating 10)
+        const isActive = p.temple_id === activeTempleId;
+
+        const icon = L.divIcon({
+          className: "",
+          html: `<div class="temple-dot ${isActive ? "active" : ""}" style="width:${size}px;height:${size}px;background:${color};"></div>`,
+          iconSize: [size, size],
+          iconAnchor: [size / 2, size / 2]
+        });
+
+        const marker = L.marker([lat, lng], { icon })
+          .bindTooltip(`<strong>${p.temple_name}</strong><br/>${p.state} • Rating ${rating}/10`, {
+            direction: "top",
+            offset: [0, -(size / 2 + 4)]
+          })
+          .on("click", () => selectTemple(p.temple_id));
+
+        markersLayer.addLayer(marker);
+      });
+    }
+
+    window.selectTemple = function (templeId) {
+      const feature = allFeatures.find((f) => f.properties.temple_id === templeId);
+      if (!feature) return;
+
+      activeTempleId = templeId;
+      renderList();
+      renderMarkers();
+
+      const [lng, lat] = feature.geometry.coordinates;
+      const p = feature.properties;
+
+      map.flyTo([lat, lng], 8, { duration: 0.7 });
+
+      const catColor = p.category_color || "#D97706";
+      document.getElementById("drawerBadges").innerHTML = `
+        ${p.category_name ? `<span class="tag tag-category" style="background:${catColor}">${p.category_name}</span>` : ""}
+        <span class="rating-badge">Importance ${p.importance_rating || "-"}/10</span>
+        <span class="tag">${p.primary_deity}</span>
+      `;
+      document.getElementById("drawerTitle").textContent = p.temple_name;
+      document.getElementById("drawerLocal").textContent = p.temple_name_in_local_lang || "";
+      document.getElementById("drawerSubmeta").innerHTML = `
+        <span>🙏 ${p.god_name}</span>
+        <span>📍 ${p.district ? p.district + ", " : ""}${p.state}${p.pincode ? " — " + p.pincode : ""}</span>
+      `;
+
+      const paragraphs = (p.description || "").split(/\n\n+/).filter(Boolean);
+      document.getElementById("drawerDescription").innerHTML = paragraphs
+        .map((para) => `<p>${para}</p>`)
+        .join("");
+
+      const facts = Array.isArray(p.interesting_facts) ? p.interesting_facts : [];
+      document.getElementById("drawerFacts").innerHTML = facts.length
+        ? facts.map((fact) => `<div class="fact-item">${fact}</div>`).join("")
+        : '<div class="fact-item">No additional facts recorded.</div>';
+
+      // Nearby Shrines (Haversine distance)
+      const nearby = allFeatures
+        .filter((f) => f.properties.temple_id !== templeId)
+        .map((f) => {
+          const [fLng, fLat] = f.geometry.coordinates;
+          return { feature: f, dist: haversineKm(lat, lng, fLat, fLng) };
+        })
+        .sort((a, b) => a.dist - b.dist)
+        .slice(0, 3);
+
+      document.getElementById("drawerNearby").innerHTML = nearby.length
+        ? nearby
+            .map(
+              ({ feature: nf, dist }) => `
+              <div class="nearby-item" onclick="selectTemple(${nf.properties.temple_id})">
+                <span><strong>${nf.properties.temple_name}</strong> <span style="color:var(--text-muted)">(${nf.properties.state})</span></span>
+                <span class="nearby-dist">~${Math.round(dist)} km</span>
+              </div>`
+            )
+            .join("")
+        : '<div style="font-size:12px;color:var(--text-muted)">No other shrines loaded.</div>';
+
+      const wikiBtn = document.getElementById("wikiBtn");
+      wikiBtn.href = p.wiki_link || "#";
+      wikiBtn.style.display = p.wiki_link ? "inline-flex" : "none";
+
+      document.getElementById("gmapsBtn").href = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+      detailDrawer.classList.add("open");
+    };
+
+    document.getElementById("closeDrawerBtn").addEventListener("click", () => {
+      detailDrawer.classList.remove("open");
+      activeTempleId = null;
+      renderList();
+      renderMarkers();
+    });
+
+    // Category Modal
+    const categoryModal = document.getElementById("categoryModal");
+    document.getElementById("categoryInfoBtn").addEventListener("click", () => {
+      const selectedCat = categoryFilter.value;
+      const sample = allFeatures.find((f) =>
+        selectedCat
+          ? f.properties.category_name === selectedCat
+          : f.properties.category_description || f.properties.category_name
+      );
+      if (!sample) return;
+      const p = sample.properties;
+      document.getElementById("modalCatTitle").textContent = p.category_name || "Category";
+      document.getElementById("modalCatMeta").textContent = p.category_believed_by
+        ? `Revered by: ${p.category_believed_by}`
+        : "";
+      const paras = (p.category_description || "No category description available.").split(/\n\n+/);
+      document.getElementById("modalCatDesc").innerHTML = paras.map((t) => `<p>${t}</p>`).join("");
+      const wiki = document.getElementById("modalCatWiki");
+      wiki.href = p.category_wiki_link || "#";
+      wiki.style.display = p.category_wiki_link ? "inline-flex" : "none";
+      categoryModal.classList.add("open");
+    });
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      categoryModal.classList.remove("open");
+    });
+
+    categoryModal.addEventListener("click", (e) => {
+      if (e.target === categoryModal) categoryModal.classList.remove("open");
+    });
+
+    // File Upload for full temples.geojson
+    document.getElementById("geojsonInput").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          loadGeoJSON(parsed);
+        } catch (err) {
+          alert("Could not parse GeoJSON file: " + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371;
+      const toRad = (deg) => (deg * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a =
+        Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    // Clear Filters & Surprise Me
+    clearFiltersBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      categoryFilter.value = "";
+      stateFilter.value = "";
+      deityFilter.value = "";
+      ratingRange.value = 1;
+      applyFilters();
+    });
+
+    document.getElementById("surpriseBtn").addEventListener("click", () => {
+      const pool = filteredFeatures.length ? filteredFeatures : allFeatures;
+      if (!pool.length) return;
+      const pick = pool[Math.floor(Math.random() * pool.length)];
+      selectTemple(pick.properties.temple_id);
+    });
+
+    // Filter listeners
+    searchInput.addEventListener("input", applyFilters);
+    categoryFilter.addEventListener("change", applyFilters);
+    stateFilter.addEventListener("change", applyFilters);
+    deityFilter.addEventListener("change", applyFilters);
+    ratingRange.addEventListener("input", applyFilters);
+
+    function locateAndZoom(zoomLevel = 9) {
+      const btn = document.getElementById("locateMeBtn");
+      if (!navigator.geolocation) {
+        btn.textContent = "📍 Location N/A";
+        return;
+      }
+
+      btn.textContent = "📍 Locating...";
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const lat = pos.coords.latitude;
+          const lng = pos.coords.longitude;
+          const accuracy = pos.coords.accuracy;
+          userCoords = { lat, lng };
+
+          userLocationLayer.clearLayers();
+          L.circle([lat, lng], {
+            radius: Math.min(accuracy, 5000),
+            color: "#2563eb",
+            fillColor: "#3b82f6",
+            fillOpacity: 0.12,
+            weight: 1
+          }).addTo(userLocationLayer);
+
+          const userIcon = L.divIcon({
+            className: "",
+            html: '<div class="user-location-dot"></div>',
+            iconSize: [16, 16],
+            iconAnchor: [8, 8]
+          });
+          L.marker([lat, lng], { icon: userIcon })
+            .bindTooltip("<strong>You are here</strong>", { direction: "top", offset: [0, -10] })
+            .addTo(userLocationLayer);
+
+          map.flyTo([lat, lng], zoomLevel, { duration: 1.0 });
+          btn.textContent = "📍 My Location";
+
+          // Sort list by nearest to user & re-render with distances
+          allFeatures.sort((a, b) => {
+            const [aLng, aLat] = a.geometry.coordinates;
+            const [bLng, bLat] = b.geometry.coordinates;
+            return haversineKm(lat, lng, aLat, aLng) - haversineKm(lat, lng, bLat, bLng);
+          });
+          applyFilters();
+        },
+        () => {
+          btn.textContent = "📍 My Location";
+        },
+        { enableHighAccuracy: true, timeout: 8000, maximumAge: 60000 }
+      );
+    }
+
+    document.getElementById("locateMeBtn").addEventListener("click", () => locateAndZoom(10));
+
+    // Boot with embedded sample data & request live location
+    loadGeoJSON(SAMPLE_GEOJSON);
+    locateAndZoom(8);
+  </script>
+</body>
+</html>

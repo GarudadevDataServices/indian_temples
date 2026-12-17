@@ -1,0 +1,37 @@
+# Local environment credentials (DO NOT COMMIT)
+.env
+
+# SQLite Database (Global and database folder)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# IDE files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Next.js / Web
+web/node_modules/
+web/.next/
+web/out/

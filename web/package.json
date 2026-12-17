@@ -1,0 +1,30 @@
+{
+  "name": "indian-temples-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-db.mjs",
+    "prebuild": "node scripts/sync-db.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/leaflet.markercluster": "^1.5.6",
+    "better-sqlite3": "^11.7.0",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^2.0.0",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "category_id": 1,
+  "temples": [
+    {
+      "name": "Somnath Temple",
+      "place": "Prabhas Patan, Veraval, Gujarat",
+      "lat": 20.888028,
+      "lng": 70.401278
+    },
+    {
+      "name": "Mallikarjuna Temple",
+      "place": "Srisailam, Andhra Pradesh",
+      "lat": 16.074167,
+      "lng": 78.868056
+    },
+    {
+      "name": "Mahakaleshwar Jyotirlinga Temple",
+      "place": "Ujjain, Madhya Pradesh",
+      "lat": 23.182778,
+      "lng": 75.768333
+    },
+    {
+      "name": "Omkareshwar Temple",
+      "place": "Khandwa district, Madhya Pradesh",
+      "lat": 22.245583,
+      "lng": 76.151056
+    },
+    {
+      "name": "Baidyanath Temple",
+      "place": "Deoghar, Jharkhand",
+      "lat": 24.492361,
+      "lng": 86.700174
+    },
+    {
+      "name": "Bhimashankar Temple",
+      "place": "Khed taluka, Pune district, Maharashtra",
+      "lat": 19.0722,
+      "lng": 73.5359
+    },
+    {
+      "name": "Ramanathaswamy Temple",
+      "place": "Rameswaram, Tamil Nadu",
+      "lat": 9.288106,
+      "lng": 79.317282
+    },
+    {
+      "name": "Nageshwar Jyotirlinga Temple",
+      "place": "Dwarka, Gujarat",
+      "lat": 22.3359,
+      "lng": 69.0869
+    },
+    {
+      "name": "Kashi Vishwanath Temple",
+      "place": "Varanasi, Uttar Pradesh",
+      "lat": 25.310775,
+      "lng": 83.010614
+    },
+    {
+      "name": "Trimbakeshwar Shiva Temple",
+      "place": "Trimbak, Nashik district, Maharashtra",
+      "lat": 19.932222,
+      "lng": 73.530833
+    },
+    {
+      "name": "Kedarnath Temple",
+      "place": "Kedarnath, Rudraprayag district, Uttarakhand",
+      "lat": 30.735194,
+      "lng": 79.066917
+    },
+    {
+      "name": "Grishneshwar Temple",
+      "place": "Ellora, Chhatrapati Sambhajinagar district, Maharashtra",
+      "lat": 20.024972,
+      "lng": 75.169917
+    }
+  ]
+}

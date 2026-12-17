@@ -1,0 +1,112 @@
+Goal : 
+-----
+
+To Create a data rich db of below schema
+
+
+so, we need a pipeline to construct this data
+
+
+=================================================
+
+
+
+-- Categories Table
+// Table: Holds structured groupings (e.g., Jyotirlingas, Pancharama Kshetras) along with category-level descriptions, counts etc
+
+CREATE TABLE categories (
+    category_id SERIAL PRIMARY KEY,
+    category_name VARCHAR(100) NOT NULL UNIQUE,
+    icon_url VARCHAR(255),
+    color_code VARCHAR(7),
+    description TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Temples Table
+// Captures detailed temple attributes including temple_name, local_name, god_name, precise spatial coordinates (latitude/longitude or native GIS POINT types) etc
+
+CREATE TABLE temples (
+    temple_id SERIAL PRIMARY KEY,
+    temple_name VARCHAR(150) NOT NULL,
+    temple_name_in_local_lang VARCHAR(150),
+    god_name VARCHAR(100) NOT NULL,
+    category_id , foriegn key
+    description TEXT, // this should not retell the details of the categories temple
+    intresting_facts,
+    
+    -- Address Details
+    district VARCHAR(100),
+    state VARCHAR(100) NOT NULL,
+    pincode VARCHAR(10),
+    
+    -- Map & Spatial Data
+    latitude DECIMAL(10, 8) NOT NULL,
+    longitude DECIMAL(11, 8) NOT NULL,
+    min_zoom INT DEFAULT 8,
+    
+    importance_rating INT CHECK (importance_rating BETWEEN 1 AND 10),
+
+    -- Media & External Links
+    thumbnail_url VARCHAR(255),
+    wiki_link VARCHAR(255),
+    
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+==============================================================================
+
+The Pipeline (2 items)
+----------------------
+
+Item 1 (categories):
+=======
+ Input : will give you a single item of basic category info in json like {name:'Jyotirlingas', count:12,...} which I already know or geathered with internet and this schema is purly dynamic.
+
+ process :
+ ------- 
+ step 1 : there should be a LLM call with gemini flash 3.5 lite , with structured API and search internet enabled. we will force LLM to look internet and get the structured format of categories table info. 
+ step 2 : we will show it to the user, if he want to save it , he will type 'Y' or else 'N'. so, he want to save it, you will save it in db and give the category_id
+
+
+Item 2 (temples):
+==============
+ Input : will give you the array of basic temple info's in json like [{name:'somanath temple, somanath',state: 'gujarat',... }] , where the temple json (which are my known things about temple) schema is purly dynamic , but array of temples and a category_id (which is optional but if it provided the whole array indicates to that category id)
+
+ process:
+ -------
+ iterate accross the list of temples
+    step 1: with all the specific temple json provided , give it to the google maps API and extract relavent info , mainly the lat,lng
+    step 2: provide the specific temple json and google maps API result , give it to the LLM call with gemini flash 3.5 lite , with structured API and search internet enabled. we will force LLM to look internet and get the structured format of temple table info. if category id is provided , then add it
+
+
+so, I will run these pipelines with python script when ever needed indivually
+
+Note : so, I will include the google API key and google map API in project repo
+
+==============================================================================
+
+project structure:
+
+- data
+- data entry (pipeline) // rename it to correct name
+- visualization or app // we will do this later
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
