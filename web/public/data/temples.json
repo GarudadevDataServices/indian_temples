@@ -739,6 +739,34 @@
       ]
     },
     {
+      "temple_id": 961,
+      "temple_name": "Mahalakshmi Temple (Kolhapur) (Sade Teen Shakti Peetha)",
+      "temple_name_in_local_lang": "करवीर निवासिनी अंबाबाई (महालक्ष्मी मंदिर, कोल्हापूर)",
+      "god_name": "Goddess Mahalakshmi (Ambabai)",
+      "primary_deity": "Goddess Lakshmi",
+      "category_id": 102,
+      "description": "One of the three full (Purna) Shakti Peethas in Maharashtra's Sade Teen Shakti Peethas circuit, Kolhapur's Mahalakshmi (Ambabai) Temple is celebrated for its ancient Chalukyan architecture and the Kirnotsav sun-ray phenomenon.",
+      "intresting_facts": "[\"First of Maharashtra's Sade Teen (3.5) Shakti Peethas.\", \"Sun rays fall directly on the Goddess's idol twice a year during Kirnotsav.\", \"Enshrines a 3-foot black-stone idol of Goddess Mahalakshmi.\"]",
+      "district": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 16.694859,
+      "longitude": 74.222643,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
+      "created_at": "2026-12-18 05:38:29",
+      "category_name": "Sade Teen Shakti Peethas",
+      "category_color": "#EC4899",
+      "category_description": "The three-and-a-half sacred Shakti Peethas of Maharashtra: Kolhapur (Mahalakshmi), Tuljapur (Tulja Bhavani), Mahur (Renuka Mata), and Vani/Saptashrungi (half peetha).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shakti_Peetha",
+      "interesting_facts": [
+        "First of Maharashtra's Sade Teen (3.5) Shakti Peethas.",
+        "Sun rays fall directly on the Goddess's idol twice a year during Kirnotsav.",
+        "Enshrines a 3-foot black-stone idol of Goddess Mahalakshmi."
+      ]
+    },
+    {
       "temple_id": 284,
       "temple_name": "Mathura",
       "temple_name_in_local_lang": "मथुरा",
@@ -1588,6 +1616,34 @@
         "Fresh flowers used inside the sanctum are never discarded through the main exits; instead, they are placed into a small waterfall behind the idol, and tradition holds they resurface miles away at Yerpedu.",
         "The temple's daily liturgy still strictly follows the Vaikhanasa Agama codified by Saint Ramanujacharya in the 12th century, and the Tirupati Laddu prasadam holds an official Geographical Indication (GI) tag.",
         "At 202 pasurams across ten Alvars, Thiruvenkadam receives more Divya Prabandham verses than any other temple in the canon except Srirangam."
+      ]
+    },
+    {
+      "temple_id": 962,
+      "temple_name": "Tulja Bhavani Temple (Tuljapur) (Sade Teen Shakti Peetha)",
+      "temple_name_in_local_lang": "तुळजाभवानी मंदिर (तुळजापूर)",
+      "god_name": "Goddess Tulja Bhavani",
+      "primary_deity": "Goddess Durga",
+      "category_id": 102,
+      "description": "Perched atop the Balaghat hills in Dharashiv district, Tulja Bhavani Temple is the second full Shakti Peetha in the Sade Teen Shakti Peethas circuit and the revered Kuladevata of Chhatrapati Shivaji Maharaj.",
+      "intresting_facts": "[\"Second of Maharashtra's Sade Teen Shakti Peethas.\", \"Kuladevata of Chhatrapati Shivaji Maharaj, who received the Bhavani sword from the Goddess.\", \"Draws lakhs of pilgrims during Navaratri and Ashwin Purnima.\"]",
+      "district": "Dharashiv",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.011386,
+      "longitude": 76.125641,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Tulja_Bhavani_Temple",
+      "created_at": "2026-12-18 05:38:29",
+      "category_name": "Sade Teen Shakti Peethas",
+      "category_color": "#EC4899",
+      "category_description": "The three-and-a-half sacred Shakti Peethas of Maharashtra: Kolhapur (Mahalakshmi), Tuljapur (Tulja Bhavani), Mahur (Renuka Mata), and Vani/Saptashrungi (half peetha).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shakti_Peetha",
+      "interesting_facts": [
+        "Second of Maharashtra's Sade Teen Shakti Peethas.",
+        "Kuladevata of Chhatrapati Shivaji Maharaj, who received the Bhavani sword from the Goddess.",
+        "Draws lakhs of pilgrims during Navaratri and Ashwin Purnima."
       ]
     },
     {
@@ -4481,6 +4537,34 @@
       ]
     },
     {
+      "temple_id": 963,
+      "temple_name": "Renuka Mata Temple (Mahur) (Sade Teen Shakti Peetha)",
+      "temple_name_in_local_lang": "रेणुका माता मंदिर (माहूर)",
+      "god_name": "Goddess Renuka Mata",
+      "primary_deity": "Goddess Parvati",
+      "category_id": 102,
+      "description": "Located on a forested hill in Mahur (Nanded district), Renuka Mata Temple is the third full Shakti Peetha in Maharashtra's Sade Teen Shakti Peethas circuit and the revered abode of Lord Parashurama's mother.",
+      "intresting_facts": "[\"Third full Shakti Peetha of Maharashtra's Sade Teen Shakti Peethas.\", \"Birthplace and sacred abode associated with Goddess Renuka and Sage Jamadagni.\", \"Site where Devi Gita was revealed to Himalaya according to Devi Bhagavatam.\"]",
+      "district": "Nanded",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.832593,
+      "longitude": 77.923314,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mahur,_Maharashtra",
+      "created_at": "2026-12-18 05:38:29",
+      "category_name": "Sade Teen Shakti Peethas",
+      "category_color": "#EC4899",
+      "category_description": "The three-and-a-half sacred Shakti Peethas of Maharashtra: Kolhapur (Mahalakshmi), Tuljapur (Tulja Bhavani), Mahur (Renuka Mata), and Vani/Saptashrungi (half peetha).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shakti_Peetha",
+      "interesting_facts": [
+        "Third full Shakti Peetha of Maharashtra's Sade Teen Shakti Peethas.",
+        "Birthplace and sacred abode associated with Goddess Renuka and Sage Jamadagni.",
+        "Site where Devi Gita was revealed to Himalaya according to Devi Bhagavatam."
+      ]
+    },
+    {
       "temple_id": 904,
       "temple_name": "Renuka Yellamma Temple (Saundatti)",
       "temple_name_in_local_lang": "ಶ್ರೀ ರೇಣುಕಾ ಯಲ್ಲಮ್ಮ ದೇವಸ್ಥಾನ (ಸವದತ್ತಿ)",
@@ -4590,6 +4674,34 @@
         "Established in Varanasi by 16th-century poet-saint Goswami Tulsidas, author of the Ramcharitmanas.",
         "Enshrines a clay-and-vermilion Hanuman idol facing directly toward Tulsidas's Rama shrine.",
         "Hosts the renowned annual Sankat Mochan Sangeet Samaroh classical music festival every April."
+      ]
+    },
+    {
+      "temple_id": 964,
+      "temple_name": "Saptashrungi Temple (Vani) (Sade Teen Shakti Peetha)",
+      "temple_name_in_local_lang": "सप्तशृंगी देवी मंदिर (वणी)",
+      "god_name": "Goddess Saptashrungi Nivasini",
+      "primary_deity": "Goddess Durga",
+      "category_id": 102,
+      "description": "Nestled amid seven steep Sahyadri peaks near Vani in Nashik district, Saptashrungi Devi represents the half (Ardha) Peetha completing Maharashtra's Sade Teen Shakti Peethas pilgrimage.",
+      "intresting_facts": "[\"Completes Maharashtra's Sade Teen (3.5) Shakti Peethas as the sacred half-peetha.\", \"Enshrines an 8-foot, 18-armed Swayambhu idol carved into the mountain cliff.\", \"Accessible via 510 steps or funicular trolley.\"]",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 20.390278,
+      "longitude": 73.908611,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Saptashrungi",
+      "created_at": "2026-12-18 05:38:29",
+      "category_name": "Sade Teen Shakti Peethas",
+      "category_color": "#EC4899",
+      "category_description": "The three-and-a-half sacred Shakti Peethas of Maharashtra: Kolhapur (Mahalakshmi), Tuljapur (Tulja Bhavani), Mahur (Renuka Mata), and Vani/Saptashrungi (half peetha).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shakti_Peetha",
+      "interesting_facts": [
+        "Completes Maharashtra's Sade Teen (3.5) Shakti Peethas as the sacred half-peetha.",
+        "Enshrines an 8-foot, 18-armed Swayambhu idol carved into the mountain cliff.",
+        "Accessible via 510 steps or funicular trolley."
       ]
     },
     {
@@ -15691,6 +15803,15 @@
       "believed_by": "Hindus of Rajasthan and North India",
       "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+    },
+    {
+      "category_id": 102,
+      "category_name": "Sade Teen Shakti Peethas",
+      "color_code": "#EC4899",
+      "description": "The three-and-a-half sacred Shakti Peethas of Maharashtra: Kolhapur (Mahalakshmi), Tuljapur (Tulja Bhavani), Mahur (Renuka Mata), and Vani/Saptashrungi (half peetha).",
+      "believed_by": "Hindus",
+      "temple_count": 4,
+      "wiki_link": "https://en.wikipedia.org/wiki/Shakti_Peetha"
     },
     {
       "category_id": 98,
