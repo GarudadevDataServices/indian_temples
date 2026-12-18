@@ -1454,6 +1454,34 @@
       ]
     },
     {
+      "temple_id": 902,
+      "temple_name": "Akkalkot Sri Swami Samarth Maharaj Temple",
+      "temple_name_in_local_lang": "अक्कलकोट श्री स्वामी समर्थ महाराज मंदिर",
+      "god_name": "Sri Swami Samarth (Dattatreya)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Located in Akkalkot in Solapur district, Maharashtra, this major pilgrimage complex centers around the Vatavriksha (sacred banyan tree) where Sri Swami Samarth Maharaj—revered as the fourth incarnation of Lord Dattatreya—gave darshan and blessed devotees for 22 years.",
+      "intresting_facts": "[\"Centered around the sacred Vatavriksha (banyan tree) where Swami Samarth meditated.\", \"Swami Samarth is revered in Maharashtra and Karnataka as an incarnation of Lord Dattatreya.\", \"Supported by massive Annachhatra dining halls serving thousands of pilgrims daily.\"]",
+      "district": "Solapur",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 17.519135,
+      "longitude": 76.209185,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Swami_Samarth",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Centered around the sacred Vatavriksha (banyan tree) where Swami Samarth meditated.",
+        "Swami Samarth is revered in Maharashtra and Karnataka as an incarnation of Lord Dattatreya.",
+        "Supported by massive Annachhatra dining halls serving thousands of pilgrims daily."
+      ]
+    },
+    {
       "temple_id": 705,
       "temple_name": "Ambaji Temple (Banaskantha)",
       "temple_name_in_local_lang": "શ્રી અંબાજી માતા મંદિર, બનાસકાંઠા",
@@ -1479,6 +1507,34 @@
         "Situated at the foot of Gabbar Hill in Banaskantha district, Gujarat; one of Gujarat's supreme Shakta centers.",
         "Uniquely houses no anthropomorphic idol—devotees worship the sacred triangular 'Shree Visa Yantra' gilded in gold.",
         "Hosts the massive Bhadarvi Poonam fair drawing millions of walking pilgrims across Gujarat and Rajasthan."
+      ]
+    },
+    {
+      "temple_id": 915,
+      "temple_name": "Baba Gorakhnath Temple (Gorakhpur)",
+      "temple_name_in_local_lang": "गोरखनाथ मंदिर (गोरखपुर)",
+      "god_name": "Guru Gorakhnath",
+      "primary_deity": "Lord Shiva",
+      "category_id": 69,
+      "description": "Located in Gorakhpur, Uttar Pradesh, the Gorakhnath Math and Temple is the spiritual headquarters of the Nath monastic order founded by Yogi Matsyendranath and Guru Gorakhnath. Its sprawling 52-acre complex hosts the famous month-long Khichdi Mela starting on Makar Sankranti.",
+      "intresting_facts": "[\"Headquarters of the Nath Sampradaya (monastic yogic tradition).\", \"Hosts the grand annual Khichdi Mela on Makar Sankranti drawing lakhs of devotees.\", \"Features an Akhand Jyoti (eternal flame) burning continuously inside the sanctum.\"]",
+      "district": "Gorakhpur",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 26.773952,
+      "longitude": 83.357746,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Gorakhnath_Math",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Uttar Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#C62828",
+      "category_description": "Major living Krishna, Hanuman, and Rama shrines in Vrindavan, Varanasi, and Ayodhya outside Sapta Puri anchor entries.",
+      "category_believed_by": "Hindus of Uttar Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple",
+      "interesting_facts": [
+        "Headquarters of the Nath Sampradaya (monastic yogic tradition).",
+        "Hosts the grand annual Khichdi Mela on Makar Sankranti drawing lakhs of devotees.",
+        "Features an Akhand Jyoti (eternal flame) burning continuously inside the sanctum."
       ]
     },
     {
@@ -2361,6 +2417,34 @@
       ]
     },
     {
+      "temple_id": 903,
+      "temple_name": "Girnar Guru Dattatreya Temple",
+      "temple_name_in_local_lang": "ગિરનાર ગુરુ દત્તાત્રેય મંદિર",
+      "god_name": "Lord Dattatreya",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Crowning the highest peak of Mount Girnar (nearly 10,000 stone steps above Junagadh, Gujarat), the Guru Dattatreya Paduka shrine is one of India's most arduous and revered hilltop pilgrimages, where Lord Dattatreya is believed to have performed eternal penance.",
+      "intresting_facts": "[\"Perched at the summit of Mount Girnar (~3,666 ft) reached via nearly 10,000 stone steps.\", \"Enshrines the sacred Padukas of Lord Dattatreya overlooking the Saurashtra plains.\", \"Mount Girnar is simultaneously sacred to Hindus (Ambaji & Dattatreya) and Jains (Neminath temples).\"]",
+      "district": "Junagadh",
+      "state": "Gujarat",
+      "pincode": null,
+      "latitude": 21.527146,
+      "longitude": 70.533237,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Girnar",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Perched at the summit of Mount Girnar (~3,666 ft) reached via nearly 10,000 stone steps.",
+        "Enshrines the sacred Padukas of Lord Dattatreya overlooking the Saurashtra plains.",
+        "Mount Girnar is simultaneously sacred to Hindus (Ambaji & Dattatreya) and Jains (Neminath temples)."
+      ]
+    },
+    {
       "temple_id": 663,
       "temple_name": "Gommateshwara Temple (Shravanabelagola)",
       "temple_name_in_local_lang": "ಗೊಮ್ಮಟೇಶ್ವರ ದೇವಸ್ಥಾನ, ಶ್ರವಣಬೆಳಗೊಳ",
@@ -2386,6 +2470,34 @@
         "Perched atop Vindhyagiri Hill in Hassan district, Karnataka; one of the world's foremost Jain pilgrimage centers.",
         "Features a colossal 57-foot (17.4-meter) freestanding monolithic granite statue carved in 981 CE by Chavundaraya.",
         "Hosts the iconic Mahamastakabhisheka festival once every 12 years, anointing Bahubali with milk, saffron, and gold."
+      ]
+    },
+    {
+      "temple_id": 911,
+      "temple_name": "Govind Dev Ji Temple (Jaipur)",
+      "temple_name_in_local_lang": "गोविंद देव जी मंदिर (जयपुर)",
+      "god_name": "Lord Govind Dev Ji (Krishna)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 63,
+      "description": "Located inside the City Palace complex in Jaipur, Govind Dev Ji Temple enshrines the revered Krishna idol originally carved by Bajranabh (Krishna's great-grandson) and brought from Vrindavan by Maharaja Sawai Jai Singh II. It is the spiritual heart of Jaipur.",
+      "intresting_facts": "[\"The presiding idol was brought from Vrindavan to Jaipur by Maharaja Sawai Jai Singh II.\", \"Revered as the true royal ruler of Jaipur by the Kachwaha Rajput dynasty.\", \"Famous for its seven daily Jhanki darshans and vibrant Janmashtami celebrations.\"]",
+      "district": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": null,
+      "latitude": 26.92883,
+      "longitude": 75.823955,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Govind_Dev_Ji_Temple",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Rajasthan - Major Pilgrimage Icons - unlisted",
+      "category_color": "#D84315",
+      "category_description": "Major living Krishna, Hanuman, Devi, and Brahma pilgrimage shrines across Rajasthan outside Panch Dwarka.",
+      "category_believed_by": "Hindus of Rajasthan and North India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple",
+      "interesting_facts": [
+        "The presiding idol was brought from Vrindavan to Jaipur by Maharaja Sawai Jai Singh II.",
+        "Revered as the true royal ruler of Jaipur by the Kachwaha Rajput dynasty.",
+        "Famous for its seven daily Jhanki darshans and vibrant Janmashtami celebrations."
       ]
     },
     {
@@ -3242,6 +3354,34 @@
       ]
     },
     {
+      "temple_id": 910,
+      "temple_name": "Mehandipur Balaji Temple",
+      "temple_name_in_local_lang": "मेहंदीपुर बालाजी मंदिर",
+      "god_name": "Lord Balaji (Hanuman), Pretraj Sarkar & Bhairav",
+      "primary_deity": "Lord Hanuman",
+      "category_id": 63,
+      "description": "Located in Dausa district of Rajasthan, Mehandipur Balaji Temple is one of North India's most famous and intensely visited Hanuman shrines, renowned for its centuries-old traditions of healing spiritual afflictions and its massive Tuesday and Saturday congregations.",
+      "intresting_facts": "[\"Houses shrines to Lord Hanuman (Balaji), Pretraj Sarkar, and Kotwal Bhairav.\", \"Famous across North India for unique spiritual healing rituals and Chhappan Bhog offerings.\", \"Attracts lakhs of devotees on Hanuman Jayanti, Tuesdays, and Saturdays.\"]",
+      "district": "Dausa",
+      "state": "Rajasthan",
+      "pincode": null,
+      "latitude": 26.948278,
+      "longitude": 76.794004,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mehandipur_Balaji_Temple",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Rajasthan - Major Pilgrimage Icons - unlisted",
+      "category_color": "#D84315",
+      "category_description": "Major living Krishna, Hanuman, Devi, and Brahma pilgrimage shrines across Rajasthan outside Panch Dwarka.",
+      "category_believed_by": "Hindus of Rajasthan and North India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple",
+      "interesting_facts": [
+        "Houses shrines to Lord Hanuman (Balaji), Pretraj Sarkar, and Kotwal Bhairav.",
+        "Famous across North India for unique spiritual healing rituals and Chhappan Bhog offerings.",
+        "Attracts lakhs of devotees on Hanuman Jayanti, Tuesdays, and Saturdays."
+      ]
+    },
+    {
       "temple_id": 283,
       "temple_name": "Naimisaranya",
       "temple_name_in_local_lang": "नैमिषारण्य",
@@ -3295,6 +3435,34 @@
         "UNESCO World Heritage Site (2016) in Nalanda district, Bihar; world's foremost ancient residential university.",
         "Founded in the 5th century CE by Gupta Emperor Kumaragupta I and flourished for 800 years until c. 1200 CE.",
         "Excavated red-brick complex spans 11 monasteries, 6 temples, and the colossal Great Stupa of Sariputta."
+      ]
+    },
+    {
+      "temple_id": 898,
+      "temple_name": "Narsobawadi Datta Mandir",
+      "temple_name_in_local_lang": "नरसोबावाडी दत्त मंदिर",
+      "god_name": "Lord Dattatreya (Narasimha Saraswati)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Situated at the confluence of the Krishna and Panchaganga rivers in Kolhapur district, Maharashtra, Narsobawadi (Narasimha Wadi) is one of the foremost Datta Kshetras. Sri Narasimha Saraswati Swami resided here for twelve years and consecrated the Manohar Padukas beneath an Audumbar tree.",
+      "intresting_facts": "[\"Sri Narasimha Saraswati Swami lived here for 12 years and installed his Manohar Padukas.\", \"Located at the scenic confluence of the Krishna and Panchaganga rivers.\", \"Famous for evening Shejarati, Palakhi processions, and Datta Jayanti celebrations.\"]",
+      "district": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 16.69,
+      "longitude": 74.6,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Narsobawadi",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Sri Narasimha Saraswati Swami lived here for 12 years and installed his Manohar Padukas.",
+        "Located at the scenic confluence of the Krishna and Panchaganga rivers.",
+        "Famous for evening Shejarati, Palakhi processions, and Datta Jayanti celebrations."
       ]
     },
     {
@@ -3528,6 +3696,34 @@
       ]
     },
     {
+      "temple_id": 901,
+      "temple_name": "Pithapuram Sripada Srivallabha Mahasamsthanam",
+      "temple_name_in_local_lang": "శ్రీపాద శ్రీవల్లభ మహాసంస్థానం, పిఠాపురం",
+      "god_name": "Sri Sripada Srivallabha (Dattatreya)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Situated in Pithapuram in Kakinada district, Andhra Pradesh, the Sripada Srivallabha Mahasamsthanam marks the birthplace of Sri Sripada Srivallabha (1320 CE), revered as the first Kali Yuga incarnation of Lord Dattatreya.",
+      "intresting_facts": "[\"Marks the exact birthplace of Sri Sripada Srivallabha, first Kali Yuga avatar of Dattatreya.\", \"Located in Pithapuram, which also houses the Puruhutika Devi Shakti Peetha and Kukkuteswara Swamy Temple.\", \"Draws thousands of Datta devotees for Parayanam of Sripada Srivallabha Charitamrutam.\"]",
+      "district": "Kakinada",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 17.11275,
+      "longitude": 82.25229,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sripada_Sri_Vallabha",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Marks the exact birthplace of Sri Sripada Srivallabha, first Kali Yuga avatar of Dattatreya.",
+        "Located in Pithapuram, which also houses the Puruhutika Devi Shakti Peetha and Kukkuteswara Swamy Temple.",
+        "Draws thousands of Datta devotees for Parayanam of Sripada Srivallabha Charitamrutam."
+      ]
+    },
+    {
       "temple_id": 716,
       "temple_name": "Prem Mandir (Vrindavan)",
       "temple_name_in_local_lang": "प्रेम मंदिर, वृंदावन",
@@ -3553,6 +3749,34 @@
         "Consecrated in 2012 by Jagadguru Shri Kripalu Ji Maharaj across 54 acres in Vrindavan, Uttar Pradesh.",
         "Crafted entirely from 30,000 tons of Italian Carrara marble with intricate Nagara and Rajasthani carvings.",
         "World-famous for its evening color-changing LED illumination and musical fountains narrating Krishna Lila."
+      ]
+    },
+    {
+      "temple_id": 914,
+      "temple_name": "Radha Rani Temple (Barsana)",
+      "temple_name_in_local_lang": "राधा रानी मंदिर (बरसाना)",
+      "god_name": "Goddess Radha Rani (Ladli Ji)",
+      "primary_deity": "Goddess Lakshmi",
+      "category_id": 69,
+      "description": "Crowning Bhanugarh hill in Barsana (Mathura district, Uttar Pradesh), Sri Radha Rani Temple—affectionately called 'Ladli Ji Mahal'—is the foremost shrine dedicated to Goddess Radha. It is globally famous for Barsana's Lathmar Holi and Radhashtami.",
+      "intresting_facts": "[\"Affectionately known as Ladli Ji Mahal atop Bhanugarh hill in Radha's birthplace Barsana.\", \"Epicenter of the world-famous Lathmar Holi festival.\", \"Offers sweeping views over the sacred Braj countryside.\"]",
+      "district": "Mathura",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 27.650137,
+      "longitude": 77.373134,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Barsana",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Uttar Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#C62828",
+      "category_description": "Major living Krishna, Hanuman, and Rama shrines in Vrindavan, Varanasi, and Ayodhya outside Sapta Puri anchor entries.",
+      "category_believed_by": "Hindus of Uttar Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple",
+      "interesting_facts": [
+        "Affectionately known as Ladli Ji Mahal atop Bhanugarh hill in Radha's birthplace Barsana.",
+        "Epicenter of the world-famous Lathmar Holi festival.",
+        "Offers sweeping views over the sacred Braj countryside."
       ]
     },
     {
@@ -3697,6 +3921,34 @@
       ]
     },
     {
+      "temple_id": 904,
+      "temple_name": "Renuka Yellamma Temple (Saundatti)",
+      "temple_name_in_local_lang": "ಶ್ರೀ ರೇಣುಕಾ ಯಲ್ಲಮ್ಮ ದೇವಸ್ಥಾನ (ಸವದತ್ತಿ)",
+      "god_name": "Goddess Renuka Yellamma",
+      "primary_deity": "Goddess Parvati",
+      "category_id": 37,
+      "description": "Situated atop Siddhachal (Yellamma Gudda) near Saundatti in Belagavi district, this historic hill temple dedicated to Goddess Renuka Yellamma is one of North Karnataka's largest pilgrimage centers, drawing millions of devotees from Karnataka and Maharashtra.",
+      "intresting_facts": "[\"One of the largest Shakta pilgrimage centers in North Karnataka and southern Maharashtra.\", \"Built in Chalukyan-Rashtrakuta style atop Yellamma Gudda hill.\", \"Hosts massive fairs on Banada Hunnime and Bharata Hunnime.\"]",
+      "district": "Belagavi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 15.754472,
+      "longitude": 75.153885,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Yellamma_Temple,_Saundatti",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Karnataka - Major Pilgrimage Icons - unlisted",
+      "category_color": "#283593",
+      "category_description": "Major living pilgrimage shrines across coastal, Malnad, and southern Karnataka outside existing scriptural circuits.",
+      "category_believed_by": "Hindus of Karnataka and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Karnataka",
+      "interesting_facts": [
+        "One of the largest Shakta pilgrimage centers in North Karnataka and southern Maharashtra.",
+        "Built in Chalukyan-Rashtrakuta style atop Yellamma Gudda hill.",
+        "Hosts massive fairs on Banada Hunnime and Bharata Hunnime."
+      ]
+    },
+    {
       "temple_id": 699,
       "temple_name": "Salasar Balaji Temple",
       "temple_name_in_local_lang": "सालासर बालाजी मंदिर, चूरू",
@@ -3722,6 +3974,34 @@
         "Located in Salasar town of Churu district, Rajasthan; famed alongside Khatu Shyamji in Shekhawati.",
         "Uniquely enshrines a Swayambhu idol of Lord Hanuman sporting a beard and moustache ('Dadhi-Munchh').",
         "Discovered in 1754 CE by a farmer in Asota and installed at Salasar by Saint Mohandas Maharaj."
+      ]
+    },
+    {
+      "temple_id": 909,
+      "temple_name": "Sammakka Saralamma Jatara (Medaram)",
+      "temple_name_in_local_lang": "మేడారం సమ్మక్క సారలమ్మ జాతర",
+      "god_name": "Goddesses Sammakka and Saralamma",
+      "primary_deity": "Goddess Durga",
+      "category_id": 33,
+      "description": "Deep inside the Eturnagaram forest of Mulugu district, Telangana, Medaram hosts the biennial Sammakka Saralamma Jatara—Asia's largest tribal religious gathering—honoring the 12th-century Koya tribal mother-daughter heroines Sammakka and Saralamma.",
+      "intresting_facts": "[\"Biennial Medaram Jatara is Asia's largest tribal pilgrimage festival, drawing over 1 crore devotees.\", \"Devotees offer 'Bangaram' (jaggery equal to their body weight) at the sacred Gaddes.\", \"Honors Koya tribal heroines who fought the Kakatiya rulers against unjust taxes.\"]",
+      "district": "Mulugu",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 18.24194,
+      "longitude": 80.08528,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sammakka_Saralamma_Jatara",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Telangana - Major Pilgrimage Icons - unlisted",
+      "category_color": "#AD1457",
+      "category_description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Telangana and South India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana",
+      "interesting_facts": [
+        "Biennial Medaram Jatara is Asia's largest tribal pilgrimage festival, drawing over 1 crore devotees.",
+        "Devotees offer 'Bangaram' (jaggery equal to their body weight) at the sacred Gaddes.",
+        "Honors Koya tribal heroines who fought the Kakatiya rulers against unjust taxes."
       ]
     },
     {
@@ -3979,6 +4259,62 @@
         "Architecturally older than Thiruvananthapuram's Padmanabhaswamy Temple, Thiruvattaru served as its structural prototype, complete with three viewing doors and a monolithic Otraikkal Mandapam.",
         "Before defeating the Dutch at the Battle of Colachel in 1741 CE, Travancore King Marthanda Varma laid his royal sword at Adikesava Perumal's feet to seek divine victory.",
         "Around fifty stone and copper-plate inscriptions in Tamil, Vatteluttu, and Sanskrit line the outer corridors, alongside Sangam-era references in the Purananuru."
+      ]
+    },
+    {
+      "temple_id": 897,
+      "temple_name": "Sri Dattatreya Temple (Deval Ganagapur)",
+      "temple_name_in_local_lang": "ಶ್ರೀ ದತ್ತಾತ್ರೇಯ ದೇವಸ್ಥಾನ (ದೇವಲ್ ಗಾಣಗಾಪುರ)",
+      "god_name": "Lord Dattatreya (Narasimha Saraswati)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Located at the confluence (Sangam) of the Bhima and Amarja rivers in Kalaburagi district, Karnataka, Deval Ganagapur is one of the holiest pilgrimage centers of the Datta Sampradaya. Sri Narasimha Saraswati Swami—the second incarnation of Lord Dattatreya—spent 23 years here and left behind his sacred Nirguna Padukas.",
+      "intresting_facts": "[\"Enshrines the sacred Nirguna Padukas of Sri Narasimha Saraswati Swami, second incarnation of Lord Dattatreya.\", \"Located near the Bhima–Amarja Sangam where devotees take a holy dip before Madhukari (bhiksha) and darshan.\", \"Attracts lakhs of pilgrims from Karnataka, Maharashtra, Telangana, and Andhra Pradesh, especially on Guru Purnima and Datta Jayanti.\"]",
+      "district": "Kalaburagi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 17.178853,
+      "longitude": 76.534656,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Ganagapura",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Enshrines the sacred Nirguna Padukas of Sri Narasimha Saraswati Swami, second incarnation of Lord Dattatreya.",
+        "Located near the Bhima–Amarja Sangam where devotees take a holy dip before Madhukari (bhiksha) and darshan.",
+        "Attracts lakhs of pilgrims from Karnataka, Maharashtra, Telangana, and Andhra Pradesh, especially on Guru Purnima and Datta Jayanti."
+      ]
+    },
+    {
+      "temple_id": 905,
+      "temple_name": "Sri Kshetra Horanadu Annapoorneshwari Temple",
+      "temple_name_in_local_lang": "ಶ್ರೀ ಕ್ಷೇತ್ರ ಹೊರನಾಡು ಅನ್ನಪೂರ್ಣೇಶ್ವರಿ ದೇವಸ್ಥಾನ",
+      "god_name": "Goddess Annapoorneshwari",
+      "primary_deity": "Goddess Parvati",
+      "category_id": 37,
+      "description": "Set amidst the lush Western Ghats coffee valleys on the banks of the Bhadra River in Chikkamagaluru district, Sri Kshetra Horanadu is renowned for its golden-adorned Goddess Annapoorneshwari idol and its unwavering tradition of free Annadana (sacred meals) for every visitor.",
+      "intresting_facts": "[\"Dedicated to Goddess Annapoorneshwari, the Goddess of nourishment and food.\", \"Renowned for providing free, continuous Annadana meals to all pilgrims regardless of caste or creed.\", \"Surrounded by scenic Western Ghats hills along the Bhadra River.\"]",
+      "district": "Chikkamagaluru",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.27671,
+      "longitude": 75.343769,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Hornadu",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Karnataka - Major Pilgrimage Icons - unlisted",
+      "category_color": "#283593",
+      "category_description": "Major living pilgrimage shrines across coastal, Malnad, and southern Karnataka outside existing scriptural circuits.",
+      "category_believed_by": "Hindus of Karnataka and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Karnataka",
+      "interesting_facts": [
+        "Dedicated to Goddess Annapoorneshwari, the Goddess of nourishment and food.",
+        "Renowned for providing free, continuous Annadana meals to all pilgrims regardless of caste or creed.",
+        "Surrounded by scenic Western Ghats hills along the Bhadra River."
       ]
     },
     {
@@ -4755,6 +5091,34 @@
       ]
     },
     {
+      "temple_id": 913,
+      "temple_name": "Vindhyavasini Devi Temple (Vindhyachal)",
+      "temple_name_in_local_lang": "विंध्यवासिनी देवी मंदिर (विंध्याचल)",
+      "god_name": "Goddess Vindhyavasini (Durga)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 69,
+      "description": "Located on the banks of the Ganga in Mirzapur district, Uttar Pradesh, Vindhyavasini Devi Temple is one of the most revered Shakti shrines in North India, forming the famous Vindhya Trikona pilgrimage alongside Ashtabhuja Devi and Kali Khoh.",
+      "intresting_facts": "[\"Centerpiece of the sacred Vindhyachal Trikona Yatra (Vindhyavasini, Ashtabhuja, Kali Khoh).\", \"Mentioned in the Devi Mahatmya (Durga Saptashati) as the Goddess residing in the Vindhya mountains.\", \"Draws millions of pilgrims during Chaitra and Sharad Navaratri.\"]",
+      "district": "Mirzapur",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 25.166667,
+      "longitude": 82.5,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Vindhyachal",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Uttar Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#C62828",
+      "category_description": "Major living Krishna, Hanuman, and Rama shrines in Vrindavan, Varanasi, and Ayodhya outside Sapta Puri anchor entries.",
+      "category_believed_by": "Hindus of Uttar Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple",
+      "interesting_facts": [
+        "Centerpiece of the sacred Vindhyachal Trikona Yatra (Vindhyavasini, Ashtabhuja, Kali Khoh).",
+        "Mentioned in the Devi Mahatmya (Durga Saptashati) as the Goddess residing in the Vindhya mountains.",
+        "Draws millions of pilgrims during Chaitra and Sharad Navaratri."
+      ]
+    },
+    {
       "temple_id": 657,
       "temple_name": "Virupaksha Temple (Hampi)",
       "temple_name_in_local_lang": "ವಿರೂಪಾಕ್ಷ ದೇವಸ್ಥಾನ, ಹಂಪಿ",
@@ -5182,6 +5546,34 @@
       ]
     },
     {
+      "temple_id": 899,
+      "temple_name": "Audumbar Datta Mandir",
+      "temple_name_in_local_lang": "औदुंबर दत्त मंदिर",
+      "god_name": "Lord Dattatreya",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Nestled along the banks of the Krishna River near Bhilawadi in Sangli district, Maharashtra, Shreekshetra Audumbar is revered as the sacred spot where Sri Narasimha Saraswati Swami spent Chaturmas beneath an Audumbar (cluster fig) tree.",
+      "intresting_facts": "[\"Built at the exact spot where Sri Narasimha Saraswati observed Chaturmas on the Krishna riverbanks.\", \"Named after the sacred Audumbar tree closely associated with Lord Dattatreya.\", \"Enshrines the Vimala Padukas inside a peaceful riverside sanctum.\"]",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 17.010249,
+      "longitude": 74.484036,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Shreekshetra_Audumbar",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "Built at the exact spot where Sri Narasimha Saraswati observed Chaturmas on the Krishna riverbanks.",
+        "Named after the sacred Audumbar tree closely associated with Lord Dattatreya.",
+        "Enshrines the Vimala Padukas inside a peaceful riverside sanctum."
+      ]
+    },
+    {
       "temple_id": 415,
       "temple_name": "Azhagiya Manavala Perumal Temple",
       "temple_name_in_local_lang": "உறையூர் அழகிய மணவாளர் கோயில்",
@@ -5236,6 +5628,34 @@
         "Features a 58-foot-tall Gangadhareswara Shiva statue—one of Kerala's tallest Shiva sculptures.",
         "Dramatically positioned on a coastal cliff overlooking the Arabian Sea.",
         "Houses a 3,500-sq-ft meditation cave beneath the sculpture."
+      ]
+    },
+    {
+      "temple_id": 917,
+      "temple_name": "Baba Balak Nath Temple (Deotsidh)",
+      "temple_name_in_local_lang": "बाबा बालक नाथ मंदिर (दियोटसिद्ध)",
+      "god_name": "Baba Balak Nath",
+      "primary_deity": "Lord Shiva",
+      "category_id": 59,
+      "description": "Carved into a natural hillside cave at Deotsidh in Hamirpur district, Himachal Pradesh, Baba Balak Nath Temple is one of the most heavily visited pilgrimage shrines in Himachal and Punjab, dedicated to the ascetic Siddha saint Baba Balak Nath.",
+      "intresting_facts": "[\"Natural cave shrine in the Shivalik hills of Hamirpur district.\", \"Devotees offer 'Rot' (sweet wheat-jaggery flatbread) as prasad.\", \"Draws massive pilgrimages from Himachal Pradesh, Punjab, and Haryana during Chaitra.\"]",
+      "district": "Hamirpur",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 31.454819,
+      "longitude": 76.540002,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Baba_Balak_Nath",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Himachal Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#2E7D32",
+      "category_description": "Major Himalayan Devi and Hanuman pilgrimage centers in Himachal Pradesh outside existing Shakti Peethas.",
+      "category_believed_by": "Hindus of Himachal Pradesh and North India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Chintpurni",
+      "interesting_facts": [
+        "Natural cave shrine in the Shivalik hills of Hamirpur district.",
+        "Devotees offer 'Rot' (sweet wheat-jaggery flatbread) as prasad.",
+        "Draws massive pilgrimages from Himachal Pradesh, Punjab, and Haryana during Chaitra."
       ]
     },
     {
@@ -6538,6 +6958,34 @@
       ]
     },
     {
+      "temple_id": 906,
+      "temple_name": "Kalubai Devi Temple (Mandhardevi)",
+      "temple_name_in_local_lang": "काळूबाई देवी मंदिर (मांढरदेव)",
+      "god_name": "Goddess Kalubai (Kaleshwari)",
+      "primary_deity": "Goddess Kali",
+      "category_id": 41,
+      "description": "Perched at 4,650 feet atop Mandhardevi hill near Wai in Satara district, Mandhardevi Kalubai Temple is one of Maharashtra's most fiercely revered Gramadevata hill shrines, attracting lakhs of devotees during the Paush Purnima yatra.",
+      "intresting_facts": "[\"Situated at ~4,650 feet elevation in the Sahyadri hills overlooking Wai.\", \"Goddess Kalubai is deeply revered as a protective Kuladevata across western Maharashtra.\", \"Hosts a massive annual pilgrimage fair on Paush Purnima.\"]",
+      "district": "Satara",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.0468,
+      "longitude": 73.876,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Wai,_Maharashtra",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Maharashtra - Major Pilgrimage Icons - unlisted",
+      "category_color": "#4E342E",
+      "category_description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
+      "category_believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shirdi",
+      "interesting_facts": [
+        "Situated at ~4,650 feet elevation in the Sahyadri hills overlooking Wai.",
+        "Goddess Kalubai is deeply revered as a protective Kuladevata across western Maharashtra.",
+        "Hosts a massive annual pilgrimage fair on Paush Purnima."
+      ]
+    },
+    {
       "temple_id": 625,
       "temple_name": "Kanipakam Vinayaka Temple",
       "temple_name_in_local_lang": "శ్రీ వరసిద్ధి వినాయక స్వామి దేవస్థానం, కాణిపాకం",
@@ -6622,6 +7070,34 @@
       ]
     },
     {
+      "temple_id": 907,
+      "temple_name": "Kasapuram Nettikanti Anjaneya Swamy Temple",
+      "temple_name_in_local_lang": "కసాపురం నెట్టికంటి ఆంజనేయ స్వామి దేవాలయం",
+      "god_name": "Lord Nettikanti Anjaneya Swamy (Hanuman)",
+      "primary_deity": "Lord Hanuman",
+      "category_id": 31,
+      "description": "Located near Guntakal in Anantapur district, Andhra Pradesh, Kasapuram Nettikanti Anjaneya Swamy Temple is one of Rayalaseema's most famous Hanuman shrines. Consecrated by Sri Vyasaraja Tirtha, the idol is uniquely depicted in profile with one visible eye ('Nettikanti').",
+      "intresting_facts": "[\"Consecrated by Dvaita saint Sri Vyasaraja Tirtha of the Vijayanagara Empire.\", \"Named 'Nettikanti' because the relief idol faces sideways with one prominent eye.\", \"Draws huge crowds every Saturday and Tuesday from Andhra Pradesh and Karnataka.\"]",
+      "district": "Anantapur",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 15.1944,
+      "longitude": 77.3941,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Guntakal",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#E65100",
+      "category_description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh",
+      "interesting_facts": [
+        "Consecrated by Dvaita saint Sri Vyasaraja Tirtha of the Vijayanagara Empire.",
+        "Named 'Nettikanti' because the relief idol faces sideways with one prominent eye.",
+        "Draws huge crowds every Saturday and Tuesday from Andhra Pradesh and Karnataka."
+      ]
+    },
+    {
       "temple_id": 707,
       "temple_name": "Kashtabhanjan Dev Hanuman Temple (Sarangpur)",
       "temple_name_in_local_lang": "શ્રી કષ્ટભંજન દેવ હનુમાનજી મંદિર, સાળંગપુર",
@@ -6647,6 +7123,34 @@
         "Located in Salangpur (Sarangpur) in Botad district, Gujarat; established in 1849 CE by Sadguru Gopalanand Swami.",
         "Enshrines a fierce, regal Hanuman idol crushing a female demoness beneath his foot, famed for healing distress.",
         "Boasts a monumental 54-foot 'King of Salangpur' Panchdhatu Hanuman statue visible across the plains."
+      ]
+    },
+    {
+      "temple_id": 908,
+      "temple_name": "Keesaragutta Ramalingeswara Swamy Temple",
+      "temple_name_in_local_lang": "కీసరగుట్ట శ్రీ రామలింగేశ్వర స్వామి దేవాలయం",
+      "god_name": "Lord Ramalingeswara Swamy (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 33,
+      "description": "Perched on a scenic rocky hillock in Medchal-Malkajgiri district near Hyderabad, Keesaragutta is a historic Shaivite shrine where Lord Rama is believed to have installed a Shiva lingam to atone for slaying Ravana. It hosts one of Telangana's largest Maha Shivaratri celebrations.",
+      "intresting_facts": "[\"According to Sthala Purana, Lord Rama installed the main Shiva lingam here.\", \"Over 101 ancient Shiva lingams are scattered across the surrounding rocky hills.\", \"Major Maha Shivaratri pilgrimage center for the Hyderabad–Secunderabad region.\"]",
+      "district": "Medchal-Malkajgiri",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 17.528977,
+      "longitude": 78.689033,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Keesaragutta_Temple",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Telangana - Major Pilgrimage Icons - unlisted",
+      "category_color": "#AD1457",
+      "category_description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Telangana and South India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana",
+      "interesting_facts": [
+        "According to Sthala Purana, Lord Rama installed the main Shiva lingam here.",
+        "Over 101 ancient Shiva lingams are scattered across the surrounding rocky hills.",
+        "Major Maha Shivaratri pilgrimage center for the Hyderabad–Secunderabad region."
       ]
     },
     {
@@ -6787,6 +7291,34 @@
         "Located in the lush Western Ghats valley beside the Kumaradhara River in Dakshina Kannada, Karnataka.",
         "Revered as India's foremost sanctuary for Naga/Serpent worship, where Vasuki took refuge under Kartikeya.",
         "Famed for Sarpa Samskara, Ashlesha Bali, and the towering silver-plated Garuda Pillar inside the courtyard."
+      ]
+    },
+    {
+      "temple_id": 900,
+      "temple_name": "Kuruvapur Sri Dattatreya Swamy Temple",
+      "temple_name_in_local_lang": "కురువపురం శ్రీ దత్తాತ್ರೇಯ స్వామి దేవాలయం",
+      "god_name": "Lord Dattatreya (Sripada Srivallabha)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 94,
+      "description": "Located on a serene river island in the Krishna River in Raichur district, Karnataka (accessible from both Karnataka and Telangana), Kuruvapur is the sacred tapasya-bhumi where Sri Sripada Srivallabha—the first incarnation of Lord Dattatreya—performed intense penance and miracles.",
+      "intresting_facts": "[\"River-island shrine in the Krishna River where Sri Sripada Srivallabha performed penance.\", \"Also houses the ancient cave of Sri Tembe Swami (Vasudevananda Saraswati).\", \"Pilgrims cross the Krishna River by coracle or boat to reach the island temple.\"]",
+      "district": "Raichur",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 16.3584,
+      "longitude": 77.5418,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kuruvapur",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Dattatreya Kshetras",
+      "category_color": "#D97706",
+      "category_description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dattatreya",
+      "interesting_facts": [
+        "River-island shrine in the Krishna River where Sri Sripada Srivallabha performed penance.",
+        "Also houses the ancient cave of Sri Tembe Swami (Vasudevananda Saraswati).",
+        "Pilgrims cross the Krishna River by coracle or boat to reach the island temple."
       ]
     },
     {
@@ -7810,6 +8342,34 @@
       ]
     },
     {
+      "temple_id": 916,
+      "temple_name": "Salkanpur Vindhyavasini Beejasan Devi Temple",
+      "temple_name_in_local_lang": "सलकनपुर बिजासन माता मंदिर",
+      "god_name": "Goddess Vindhyavasini Beejasan Devi",
+      "primary_deity": "Goddess Durga",
+      "category_id": 67,
+      "description": "Perched atop an 800-foot hill in Salkanpur of Sehore district near Bhopal, the Beejasan Mata Temple is one of central Madhya Pradesh's most popular Shakti shrines, reached via over 1,400 stone steps or a scenic ropeway.",
+      "intresting_facts": "[\"Atop an 800-foot hill in Sehore district overlooking the Narmada valley.\", \"Worshipped as Vindhyavasini Beejasan Mata, a fierce yet protective form of Durga.\", \"Connected by both 1,400+ steps and an aerial ropeway.\"]",
+      "district": "Sehore",
+      "state": "Madhya Pradesh",
+      "pincode": null,
+      "latitude": 22.739196,
+      "longitude": 77.484022,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Salkanpur",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Madhya Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#6A1B9A",
+      "category_description": "Major living Rama, Shakti, and Tantric pilgrimage shrines in Madhya Pradesh outside Jyotirlinga and Sapta Puri listings.",
+      "category_believed_by": "Hindus of Madhya Pradesh and Central India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Orchha",
+      "interesting_facts": [
+        "Atop an 800-foot hill in Sehore district overlooking the Narmada valley.",
+        "Worshipped as Vindhyavasini Beejasan Mata, a fierce yet protective form of Durga.",
+        "Connected by both 1,400+ steps and an aerial ropeway."
+      ]
+    },
+    {
       "temple_id": 666,
       "temple_name": "Samayapuram Mariamman Temple",
       "temple_name_in_local_lang": "சமயபுரம் மாரியம்மன் கோவில்",
@@ -8490,6 +9050,34 @@
       ]
     },
     {
+      "temple_id": 912,
+      "temple_name": "Tanot Mata Temple",
+      "temple_name_in_local_lang": "तनोट माता मंदिर",
+      "god_name": "Goddess Tanot Mata (Hinglaj Mata)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 63,
+      "description": "Situated in the Thar Desert near the India–Pakistan border in Jaisalmer district, Tanot Mata Temple is revered as an incarnation of Hinglaj Mata and is famously maintained by India's Border Security Force (BSF) after surviving heavy shelling during the 1965 and 1971 wars.",
+      "intresting_facts": "[\"Maintained and worshipped daily by the Border Security Force (BSF).\", \"Famous for unexploded 1965 war shells preserved inside the temple museum.\", \"Considered a manifestation of Goddess Hinglaj Mata in the Thar Desert.\"]",
+      "district": "Jaisalmer",
+      "state": "Rajasthan",
+      "pincode": null,
+      "latitude": 27.798388,
+      "longitude": 70.354458,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Tanot_Mata_Temple",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Rajasthan - Major Pilgrimage Icons - unlisted",
+      "category_color": "#D84315",
+      "category_description": "Major living Krishna, Hanuman, Devi, and Brahma pilgrimage shrines across Rajasthan outside Panch Dwarka.",
+      "category_believed_by": "Hindus of Rajasthan and North India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple",
+      "interesting_facts": [
+        "Maintained and worshipped daily by the Border Security Force (BSF).",
+        "Famous for unexploded 1965 war shells preserved inside the temple museum.",
+        "Considered a manifestation of Goddess Hinglaj Mata in the Thar Desert."
+      ]
+    },
+    {
       "temple_id": 270,
       "temple_name": "Tara Tarini Temple",
       "temple_name_in_local_lang": "ତାରାତାରିଣୀ ମନ୍ଦିର",
@@ -8544,6 +9132,34 @@
         "Located beside the Dwarka River in Birbhum district, West Bengal; Bengal's foremost Tantric Siddha Peetha.",
         "Enshrines a silver-clad motherly form of Maa Tara cradling baby Shiva, linked to Sage Vashistha and Bamakhepa.",
         "Adjacent Mahashmashan (sacred cremation ground) remains a living center of Tantric sadhana."
+      ]
+    },
+    {
+      "temple_id": 918,
+      "temple_name": "Thawe Durga Mandir",
+      "temple_name_in_local_lang": "थावे दुर्गा मंदिर",
+      "god_name": "Goddess Thawewali (Durga)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 70,
+      "description": "Located in Thawe of Gopalganj district, Bihar, Thawe Durga Mandir is one of North Bihar's most revered Shakti temples, famed for the legend of devotee Rahushu and King Manan Sen, and bustling during Chaitra and Sharad Navaratri.",
+      "intresting_facts": "[\"One of the foremost Shakta pilgrimage centers in North Bihar and eastern Uttar Pradesh.\", \"Linked to the popular folk legend of devotee Rahushu calling Goddess Durga from Kamakhya.\", \"Hosts vibrant Navaratri melas twice every year.\"]",
+      "district": "Gopalganj",
+      "state": "Bihar",
+      "pincode": null,
+      "latitude": 26.429167,
+      "longitude": 84.394444,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thawe_Mandir",
+      "created_at": "2026-12-18 05:27:55",
+      "category_name": "Bihar - Major Pilgrimage Icons - unlisted",
+      "category_color": "#5D4037",
+      "category_description": "Major living ancestral Pitru-tirtha and Hanuman shrines in Bihar outside Surya and Shakti Peetha listings.",
+      "category_believed_by": "Hindus of Bihar and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Vishnupad_Temple,_Gaya",
+      "interesting_facts": [
+        "One of the foremost Shakta pilgrimage centers in North Bihar and eastern Uttar Pradesh.",
+        "Linked to the popular folk legend of devotee Rahushu calling Goddess Durga from Kamakhya.",
+        "Hosts vibrant Navaratri melas twice every year."
       ]
     },
     {
@@ -13375,7 +13991,7 @@
       "color_code": "#E65100",
       "description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
       "believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
-      "temple_count": 11,
+      "temple_count": 12,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh"
     },
     {
@@ -13447,7 +14063,7 @@
       "color_code": "#5D4037",
       "description": "Major living ancestral Pitru-tirtha and Hanuman shrines in Bihar outside Surya and Shakti Peetha listings.",
       "believed_by": "Hindus of Bihar and Pan-India pilgrims",
-      "temple_count": 2,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Vishnupad_Temple,_Gaya"
     },
     {
@@ -13494,6 +14110,15 @@
       "believed_by": "Hindus of Diu, Gujarat, and coastal pilgrims",
       "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple"
+    },
+    {
+      "category_id": 94,
+      "category_name": "Dattatreya Kshetras",
+      "color_code": "#D97706",
+      "description": "Major pilgrimage shrines sacred to Lord Dattatreya and his incarnations (Sripada Srivallabha, Narasimha Saraswati, and Swami Samarth) across Karnataka, Maharashtra, Andhra Pradesh, and Gujarat.",
+      "believed_by": "Hindus",
+      "temple_count": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Dattatreya"
     },
     {
       "category_id": 58,
@@ -13582,7 +14207,7 @@
       "color_code": "#2E7D32",
       "description": "Major Himalayan Devi and Hanuman pilgrimage centers in Himachal Pradesh outside existing Shakti Peethas.",
       "believed_by": "Hindus of Himachal Pradesh and North India",
-      "temple_count": 4,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Chintpurni"
     },
     {
@@ -13627,7 +14252,7 @@
       "color_code": "#283593",
       "description": "Major living pilgrimage shrines across coastal, Malnad, and southern Karnataka outside existing scriptural circuits.",
       "believed_by": "Hindus of Karnataka and Pan-India pilgrims",
-      "temple_count": 7,
+      "temple_count": 9,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Karnataka"
     },
     {
@@ -13672,7 +14297,7 @@
       "color_code": "#6A1B9A",
       "description": "Major living Rama, Shakti, and Tantric pilgrimage shrines in Madhya Pradesh outside Jyotirlinga and Sapta Puri listings.",
       "believed_by": "Hindus of Madhya Pradesh and Central India",
-      "temple_count": 3,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Orchha"
     },
     {
@@ -13690,7 +14315,7 @@
       "color_code": "#4E342E",
       "description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
       "believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
-      "temple_count": 7,
+      "temple_count": 8,
       "wiki_link": "https://en.wikipedia.org/wiki/Shirdi"
     },
     {
@@ -13834,7 +14459,7 @@
       "color_code": "#D84315",
       "description": "Major living Krishna, Hanuman, Devi, and Brahma pilgrimage shrines across Rajasthan outside Panch Dwarka.",
       "believed_by": "Hindus of Rajasthan and North India",
-      "temple_count": 4,
+      "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
     },
     {
@@ -13924,7 +14549,7 @@
       "color_code": "#AD1457",
       "description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
       "believed_by": "Hindus of Telangana and South India",
-      "temple_count": 8,
+      "temple_count": 10,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana"
     },
     {
@@ -13960,7 +14585,7 @@
       "color_code": "#C62828",
       "description": "Major living Krishna, Hanuman, and Rama shrines in Vrindavan, Varanasi, and Ayodhya outside Sapta Puri anchor entries.",
       "believed_by": "Hindus of Uttar Pradesh and Pan-India pilgrims",
-      "temple_count": 4,
+      "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
     },
     {
