@@ -314,6 +314,34 @@
       ]
     },
     {
+      "temple_id": 955,
+      "temple_name": "Dhamek Stupa (Sarnath - Ashta Mahasthana)",
+      "temple_name_in_local_lang": "धमेख स्तूप (सारनाथ)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Situated in Deer Park (Isipatana), Sarnath near Varanasi, Dhamek Stupa marks the exact spot where Gautama Buddha delivered his first sermon (Dhammacakkappavattana Sutta) to his five disciples.",
+      "intresting_facts": "[\"Marks where the Buddha preached his first sermon after Enlightenment.\", \"Third of the Eight Great Places (Ashta Mahasthana) of Buddhism.\", \"Originally erected by Emperor Ashoka in 249 BCE.\"]",
+      "district": "Varanasi",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 25.380833,
+      "longitude": 83.024444,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Dhamek_Stupa",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Marks where the Buddha preached his first sermon after Enlightenment.",
+        "Third of the Eight Great Places (Ashta Mahasthana) of Buddhism.",
+        "Originally erected by Emperor Ashoka in 249 BCE."
+      ]
+    },
+    {
       "temple_id": 683,
       "temple_name": "Harmandir Sahib (Golden Temple)",
       "temple_name_in_local_lang": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ (ਅੰਮ੍ਰਿਤਸਰ)",
@@ -598,6 +626,34 @@
       ]
     },
     {
+      "temple_id": 954,
+      "temple_name": "Mahabodhi Temple (Ashta Mahasthana)",
+      "temple_name_in_local_lang": "महाबोधि मंदिर (बोधगया)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Located in Bodh Gaya, Bihar, the Mahabodhi Temple stands beside the sacred Bodhi Tree where Gautama Buddha attained supreme Enlightenment.",
+      "intresting_facts": "[\"Site of Gautama Buddha's Enlightenment beneath the Bodhi Tree.\", \"UNESCO World Heritage Site originally built by Emperor Ashoka.\", \"Second of the Eight Great Places of Buddhism.\"]",
+      "district": "Gaya",
+      "state": "Bihar",
+      "pincode": null,
+      "latitude": 24.695922,
+      "longitude": 84.991419,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Site of Gautama Buddha's Enlightenment beneath the Bodhi Tree.",
+        "UNESCO World Heritage Site originally built by Emperor Ashoka.",
+        "Second of the Eight Great Places of Buddhism."
+      ]
+    },
+    {
       "temple_id": 762,
       "temple_name": "Mahabodhi Temple Complex (Bodh Gaya)",
       "temple_name_in_local_lang": "महाबोधि मंदिर परिसर, बोधगया",
@@ -711,6 +767,62 @@
       ]
     },
     {
+      "temple_id": 953,
+      "temple_name": "Maya Devi Temple (Lumbini)",
+      "temple_name_in_local_lang": "माया देवी मन्दिर (लुम्बिनी)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Located in Lumbini, Nepal, the UNESCO-listed Maya Devi Temple marks the exact birthplace of Prince Siddhartha Gautama (the Buddha) in 623 BCE, featuring the Marker Stone and Ashoka Pillar.",
+      "intresting_facts": "[\"UNESCO World Heritage Site marking the exact birthplace of Gautama Buddha.\", \"Contains the 3rd-century BCE Ashoka Pillar and sacred Marker Stone.\", \"First of the Eight Great Places (Ashta Mahasthana) of Buddhism.\"]",
+      "district": "Lumbini Province",
+      "state": "Lumbini Province",
+      "pincode": null,
+      "latitude": 27.469634,
+      "longitude": 83.27586,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Lumbini",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "UNESCO World Heritage Site marking the exact birthplace of Gautama Buddha.",
+        "Contains the 3rd-century BCE Ashoka Pillar and sacred Marker Stone.",
+        "First of the Eight Great Places (Ashta Mahasthana) of Buddhism."
+      ]
+    },
+    {
+      "temple_id": 925,
+      "temple_name": "Meenakshi Amman Temple (Madurai - Velli Sabhai)",
+      "temple_name_in_local_lang": "மீனாட்சி அம்மன் கோவில் (வெள்ளி சபை)",
+      "god_name": "Goddess Meenakshi & Sundareswarar",
+      "primary_deity": "Lord Shiva",
+      "category_id": 96,
+      "description": "Within the grand Meenakshi-Sundareswarar complex in Madurai stands the Velli Sabhai (Silver Hall), where Lord Shiva is uniquely depicted dancing with his right leg raised instead of the left.",
+      "intresting_facts": "[\"Houses the Velli Sabhai (Silver Hall) of the Pancha Sabhai.\", \"Lord Nataraja is uniquely depicted dancing with his right leg raised at the request of Pandya king Rajasekhara.\", \"One of India's grandest Dravidian temple complexes.\"]",
+      "district": "Madurai",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 9.919505,
+      "longitude": 78.119342,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Sabhai",
+      "category_color": "#8B5CF6",
+      "category_description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "interesting_facts": [
+        "Houses the Velli Sabhai (Silver Hall) of the Pancha Sabhai.",
+        "Lord Nataraja is uniquely depicted dancing with his right leg raised at the request of Pandya king Rajasekhara.",
+        "One of India's grandest Dravidian temple complexes."
+      ]
+    },
+    {
       "temple_id": 664,
       "temple_name": "Meenakshi Amman Temple (Madurai)",
       "temple_name_in_local_lang": "மதுரை மீனாட்சி அம்மன் கோவில்",
@@ -736,6 +848,34 @@
         "Historic 14-acre walled temple complex in Madurai with 14 towering, vibrantly painted gopurams.",
         "Celebrated for the Hall of a Thousand Pillars, Golden Lotus Tank, and Tirumalai Nayak's expansions.",
         "Hosts the grand Chithirai Thiruvizha celebrating the celestial wedding of Meenakshi and Sundareswarar."
+      ]
+    },
+    {
+      "temple_id": 940,
+      "temple_name": "Mount Kailash",
+      "temple_name_in_local_lang": "कैलाश पर्वत",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 99,
+      "description": "Rising to 6,638 meters in the Ngari Prefecture of Tibet, Mount Kailash is the supreme sacred peak of the Pancha Kailash circuit, revered across Hinduism, Buddhism, Jainism, and Bon as the eternal abode of Lord Shiva.",
+      "intresting_facts": "[\"Foremost and highest spiritual peak of the Pancha Kailash circuit (6,638 m).\", \"Sacred to Hindus, Buddhists, Jains (Ashtapada), and Bon followers.\", \"Surrounded by the 52-km sacred Kailash Kora circumambulation trail.\"]",
+      "district": "Ngari Prefecture",
+      "state": "China",
+      "pincode": null,
+      "latitude": 31.066667,
+      "longitude": 81.3125,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mount_Kailash",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Kailash",
+      "category_color": "#3B82F6",
+      "category_description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash",
+      "interesting_facts": [
+        "Foremost and highest spiritual peak of the Pancha Kailash circuit (6,638 m).",
+        "Sacred to Hindus, Buddhists, Jains (Ashtapada), and Bon followers.",
+        "Surrounded by the 52-km sacred Kailash Kora circumambulation trail."
       ]
     },
     {
@@ -793,6 +933,34 @@
         "World's largest cluster of Jain temples—over 863–900 marble temples atop Shatrunjaya Hill in Bhavnagar, Gujarat.",
         "Reached by climbing 3,800 stone steps; strictly no one (not even priests) stays overnight on the sacred mountain.",
         "Main hilltop Adinatha Temple dates from 11th–16th centuries, revered as the supreme Jain Siddha Kshetra."
+      ]
+    },
+    {
+      "temple_id": 956,
+      "temple_name": "Parinirvana Stupa (Kushinagar)",
+      "temple_name_in_local_lang": "परिनिर्वाण स्तूप (कुशीनगर)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Located in Kushinagar, Uttar Pradesh, the Parinirvana Stupa and Temple mark the sacred site where Gautama Buddha attained Mahaparinirvana (final liberation), housing a 6-meter reclining sandstone Buddha.",
+      "intresting_facts": "[\"Marks where Gautama Buddha attained Mahaparinirvana at age 80.\", \"Houses a 6.1-meter-long monolithic reclining Buddha statue from the 5th century CE.\", \"Fourth of the Eight Great Places of Buddhism.\"]",
+      "district": "Kushinagar",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 26.741,
+      "longitude": 83.888,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Parinirvana_Stupa",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Marks where Gautama Buddha attained Mahaparinirvana at age 80.",
+        "Houses a 6.1-meter-long monolithic reclining Buddha statue from the 5th century CE.",
+        "Fourth of the Eight Great Places of Buddhism."
       ]
     },
     {
@@ -1081,6 +1249,34 @@
       ]
     },
     {
+      "temple_id": 919,
+      "temple_name": "Sri Akal Takht Sahib",
+      "temple_name_in_local_lang": "ਸ੍ਰੀ ਅਕਾਲ ਤਖ਼ਤ ਸਾਹਿਬ",
+      "god_name": "Guru Granth Sahib",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 95,
+      "description": "Facing the Harmandir Sahib in Amritsar, Sri Akal Takht Sahib ('Throne of the Timeless One') is the highest seat of temporal and spiritual authority in Sikhism, established by Guru Hargobind Sahib in 1606.",
+      "intresting_facts": "[\"First and supreme of the Five Takhts of Sikhism, founded by Guru Hargobind Sahib.\", \"Houses historic Sikh weapons (Shastars) and serves as the seat of Hukamnamas.\", \"Stands directly opposite the Darshani Deori of the Golden Temple.\"]",
+      "district": "Amritsar",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 31.620556,
+      "longitude": 74.875278,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Akal_Takht",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Panch Takht",
+      "category_color": "#F59E0B",
+      "category_description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "category_believed_by": "Sikhs",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht",
+      "interesting_facts": [
+        "First and supreme of the Five Takhts of Sikhism, founded by Guru Hargobind Sahib.",
+        "Houses historic Sikh weapons (Shastars) and serves as the seat of Hukamnamas.",
+        "Stands directly opposite the Darshani Deori of the Golden Temple."
+      ]
+    },
+    {
       "temple_id": 613,
       "temple_name": "Sri Ranganathaswamy Temple (Srirangam - Pancha Ranga)",
       "temple_name_in_local_lang": "ஸ்ரீரங்கம் ரங்கநாதசுவாமி கோவில்",
@@ -1222,6 +1418,118 @@
         "Every year during the Brahmotsavam of Tirupati Venkateswara and Madurai Kallazhagar, sacred flower garlands first worn by Andal at Srivilliputhur are ceremonially sent and adorned by the deities.",
         "Inside the Andal sanctum, Garuda stands immediately beside Rangamannar and Andal, commemorating his role in swiftly escorting Periyalvar and Andal to Srirangam for the divine wedding.",
         "A giant mirror inside the sanctum allows devotees to view Vatapatrasayi's traditional reclining posture alongside the floral offerings presented during special worship hours."
+      ]
+    },
+    {
+      "temple_id": 923,
+      "temple_name": "Takht Sachkhand Sri Hazur Sahib",
+      "temple_name_in_local_lang": "तख़्त सचखंड श्री हुज़ूर साहिब",
+      "god_name": "Guru Granth Sahib",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 95,
+      "description": "Standing on the banks of the Godavari River in Nanded, Maharashtra, Takht Sachkhand Sri Hazur Sahib marks the site where Guru Gobind Singh Ji left for his heavenly abode in 1708 and bestowed eternal Guruship upon the Guru Granth Sahib.",
+      "intresting_facts": "[\"Site where Guru Gobind Singh Ji passed the eternal Guruship to Sri Guru Granth Sahib Ji in 1708.\", \"Built on the banks of the Godavari River by Maharaja Ranjit Singh.\", \"Famous for its evening laser/sound traditions and unique Khalsa Maryada.\"]",
+      "district": "Nanded",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 19.152778,
+      "longitude": 77.318611,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Hazur_Sahib",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Panch Takht",
+      "category_color": "#F59E0B",
+      "category_description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "category_believed_by": "Sikhs",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht",
+      "interesting_facts": [
+        "Site where Guru Gobind Singh Ji passed the eternal Guruship to Sri Guru Granth Sahib Ji in 1708.",
+        "Built on the banks of the Godavari River by Maharaja Ranjit Singh.",
+        "Famous for its evening laser/sound traditions and unique Khalsa Maryada."
+      ]
+    },
+    {
+      "temple_id": 920,
+      "temple_name": "Takht Sri Keshgarh Sahib",
+      "temple_name_in_local_lang": "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ",
+      "god_name": "Guru Granth Sahib",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 95,
+      "description": "Located in Anandpur Sahib, Punjab, Takht Sri Keshgarh Sahib is the sacred birthplace of the Khalsa Panth, where Guru Gobind Singh Ji initiated the Panj Pyare on Vaisakhi in 1699.",
+      "intresting_facts": "[\"Birthplace of the Khalsa order on Vaisakhi Day in 1699.\", \"Preserves sacred weapons of Guru Gobind Singh Ji including the Khanda used for Amrit Sanchar.\", \"Center of the grand annual Hola Mohalla festival.\"]",
+      "district": "Rupnagar",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 31.235,
+      "longitude": 76.498889,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Takht_Kesgarh_Sahib",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Panch Takht",
+      "category_color": "#F59E0B",
+      "category_description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "category_believed_by": "Sikhs",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht",
+      "interesting_facts": [
+        "Birthplace of the Khalsa order on Vaisakhi Day in 1699.",
+        "Preserves sacred weapons of Guru Gobind Singh Ji including the Khanda used for Amrit Sanchar.",
+        "Center of the grand annual Hola Mohalla festival."
+      ]
+    },
+    {
+      "temple_id": 922,
+      "temple_name": "Takht Sri Patna Sahib",
+      "temple_name_in_local_lang": "तख़्त श्री पटना साहिब",
+      "god_name": "Guru Granth Sahib",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 95,
+      "description": "Located in Patna City, Bihar, Takht Sri Harmandir Ji Patna Sahib marks the sacred birthplace of the tenth Sikh Guru, Guru Gobind Singh Ji, in 1666 CE.",
+      "intresting_facts": "[\"Birthplace of Guru Gobind Singh Ji, tenth Guru of Sikhism (1666 CE).\", \"Built originally by Maharaja Ranjit Singh in white marble.\", \"Preserves relics including Guru Gobind Singh's childhood cradle and arrows.\"]",
+      "district": "Patna",
+      "state": "Bihar",
+      "pincode": null,
+      "latitude": 25.595983,
+      "longitude": 85.230002,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Takht_Sri_Patna_Sahib",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Panch Takht",
+      "category_color": "#F59E0B",
+      "category_description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "category_believed_by": "Sikhs",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht",
+      "interesting_facts": [
+        "Birthplace of Guru Gobind Singh Ji, tenth Guru of Sikhism (1666 CE).",
+        "Built originally by Maharaja Ranjit Singh in white marble.",
+        "Preserves relics including Guru Gobind Singh's childhood cradle and arrows."
+      ]
+    },
+    {
+      "temple_id": 924,
+      "temple_name": "Thillai Nataraja Temple (Chidambaram - Kanaka Sabhai)",
+      "temple_name_in_local_lang": "தில்லை நடராஜர் கோவில் (கனக சபை)",
+      "god_name": "Lord Nataraja (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 96,
+      "description": "Renowned as the Kanaka Sabhai (Golden Hall) among the Pancha Sabhai, the Thillai Nataraja Temple in Chidambaram celebrates Lord Shiva's cosmic Ananda Tandava dance and the famous 'Chidambara Rahasyam' (Akasha Lingam).",
+      "intresting_facts": "[\"Represents the Kanaka Sabhai (Golden Hall) of the Pancha Sabhai.\", \"Sanctifies the 'Chidambara Rahasyam'—worship of Shiva as formless ether (Akasha).\", \"Famous for its 108 Bharatanatyam karanas carved on the gopurams.\"]",
+      "district": "Cuddalore",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.399444,
+      "longitude": 79.693333,
+      "importance_rating": 10,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nataraja_Temple,_Chidambaram",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Sabhai",
+      "category_color": "#8B5CF6",
+      "category_description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "interesting_facts": [
+        "Represents the Kanaka Sabhai (Golden Hall) of the Pancha Sabhai.",
+        "Sanctifies the 'Chidambara Rahasyam'—worship of Shiva as formless ether (Akasha).",
+        "Famous for its 108 Bharatanatyam karanas carved on the gopurams."
       ]
     },
     {
@@ -1426,6 +1734,34 @@
       ]
     },
     {
+      "temple_id": 941,
+      "temple_name": "Adi Kailash (Chhota Kailash)",
+      "temple_name_in_local_lang": "आदि कैलाश",
+      "god_name": "Lord Shiva & Parvati",
+      "primary_deity": "Lord Shiva",
+      "category_id": 99,
+      "description": "Located in the Darma/Vyans valley of Pithoragarh district, Uttarakhand near the Indo-Tibet border, Adi Kailash (5,945 m) is revered as the earthly replica of Mount Kailash alongside the sacred Parvati Sarovar.",
+      "intresting_facts": "[\"Second peak in the Pancha Kailash pilgrimage, located in Pithoragarh, Uttarakhand.\", \"Overlooks the sacred emerald Parvati Sarovar and Gauri Kund.\", \"Now accessible via motorable road through Dharchula and Gunji.\"]",
+      "district": "Pithoragarh",
+      "state": "Uttarakhand",
+      "pincode": null,
+      "latitude": 30.319137,
+      "longitude": 80.632568,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Adi_Kailash",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Kailash",
+      "category_color": "#3B82F6",
+      "category_description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash",
+      "interesting_facts": [
+        "Second peak in the Pancha Kailash pilgrimage, located in Pithoragarh, Uttarakhand.",
+        "Overlooks the sacred emerald Parvati Sarovar and Gauri Kund.",
+        "Now accessible via motorable road through Dharchula and Gunji."
+      ]
+    },
+    {
       "temple_id": 876,
       "temple_name": "Aihole Group of Monuments",
       "temple_name_in_local_lang": "ಐಹೊಳೆ ದೇವಾಲಯ ಸಮೂಹ",
@@ -1507,6 +1843,62 @@
         "Situated at the foot of Gabbar Hill in Banaskantha district, Gujarat; one of Gujarat's supreme Shakta centers.",
         "Uniquely houses no anthropomorphic idol—devotees worship the sacred triangular 'Shree Visa Yantra' gilded in gold.",
         "Hosts the massive Bhadarvi Poonam fair drawing millions of walking pilgrims across Gujarat and Rajasthan."
+      ]
+    },
+    {
+      "temple_id": 945,
+      "temple_name": "Amritaghateswarar Temple (Thirukadaiyur)",
+      "temple_name_in_local_lang": "திருக்கடையூர் அமிர்தகடேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Kalasamhara) & Abhirami",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Located in Thirukadaiyur (Mayiladuthurai district, Tamil Nadu), this premier Ashta Veeratta Sthalam marks where Lord Shiva vanquished Yama (God of Death) to save young devotee Markandeya, making it famous for 60th/80th birthday longevity rituals.",
+      "intresting_facts": "[\"Marks Shiva's victory over Yama (Kalasamhara Murthy) to protect Markandeya.\", \"One of the eight Ashta Veeratta Sthalams of Tamil Nadu.\", \"Renowned across India for Shashtiabdapoorthi (60th) and Sadabhishekam (80th) ceremonies.\"]",
+      "district": "Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.073988,
+      "longitude": 79.805353,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Amritaghateswarar-Abirami_Temple,_Thirukkadaiyur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's victory over Yama (Kalasamhara Murthy) to protect Markandeya.",
+        "One of the eight Ashta Veeratta Sthalams of Tamil Nadu.",
+        "Renowned across India for Shashtiabdapoorthi (60th) and Sadabhishekam (80th) ceremonies."
+      ]
+    },
+    {
+      "temple_id": 959,
+      "temple_name": "Ashoka Pillar & Relic Stupa (Vaishali)",
+      "temple_name_in_local_lang": "अशोक स्तंभ एवं स्तूप (वैशाली)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Located in Vaishali, Bihar, this sacred complex marks where the Buddha preached his last sermon, announced his approaching Mahaparinirvana, and established the Bhikkhuni Sangha (order of nuns).",
+      "intresting_facts": "[\"Site where the Buddha announced his approaching Mahaparinirvana and admitted women into the Sangha.\", \"Features an intact lion-topped Ashoka Pillar and Buddha Relic Stupa.\", \"One of the Eight Great Places (Ashta Mahasthana) of Buddhism.\"]",
+      "district": "Vaishali",
+      "state": "Bihar",
+      "pincode": null,
+      "latitude": 26.0137,
+      "longitude": 85.109,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Site where the Buddha announced his approaching Mahaparinirvana and admitted women into the Sangha.",
+        "Features an intact lion-topped Ashoka Pillar and Buddha Relic Stupa.",
+        "One of the Eight Great Places (Ashta Mahasthana) of Buddhism."
       ]
     },
     {
@@ -2445,6 +2837,34 @@
       ]
     },
     {
+      "temple_id": 939,
+      "temple_name": "Gokarna Mahabaleshwar Temple (Sapta Mukti)",
+      "temple_name_in_local_lang": "ಗೋಕರ್ಣ ಮಹಾಬಲೇಶ್ವರ ದೇವಸ್ಥಾನ",
+      "god_name": "Lord Mahabaleshwar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 98,
+      "description": "Standing beside the Arabian Sea in Uttara Kannada, Gokarna Mahabaleshwar enshrines the sacred Atmalinga of Lord Shiva and is one of the seven Sapta Mukti Sthalas of coastal Karnataka.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.\", \"Enshrines the Atmalinga of Lord Shiva brought by Ravana.\", \"Revered as 'Kashi of the South' along the Karwar coast.\"]",
+      "district": "Uttara Kannada",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 14.541944,
+      "longitude": 74.316389,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mahabaleshwar_Temple,_Gokarna",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.",
+        "Enshrines the Atmalinga of Lord Shiva brought by Ravana.",
+        "Revered as 'Kashi of the South' along the Karwar coast."
+      ]
+    },
+    {
       "temple_id": 663,
       "temple_name": "Gommateshwara Temple (Shravanabelagola)",
       "temple_name_in_local_lang": "ಗೊಮ್ಮಟೇಶ್ವರ ದೇವಸ್ಥಾನ, ಶ್ರವಣಬೆಳಗೊಳ",
@@ -2725,6 +3145,34 @@
         "Every year just before Maha Shivaratri, priests carefully lower the metallic Panchshuls from the temple spires for ceremonial purification, allowing devotees to perform 'Panchshul Sparsh' (sacred touching) before they are re-installed.",
         "The spires of the main Baidyanath Shiva shrine and the adjacent Maa Jayadurga (Parvati) temple are physically linked by massive red silk ropes in a ritual called Gathbandhan, symbolizing eternal Shiva-Shakti union.",
         "Unlike smooth cylindrical lingas, the Baidyanath Jyotirlinga sits recessed in the floor with a distinctly indented top, attributed in legend to Ravana's thumb pressing down when he failed to uproot it."
+      ]
+    },
+    {
+      "temple_id": 957,
+      "temple_name": "Jetavana Monastery (Shravasti)",
+      "temple_name_in_local_lang": "जेतवन महाविहार (श्रावस्ती)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Situated in Shravasti, Uttar Pradesh, Jetavana was the Buddha's foremost monastic residence where he spent 24 rainy-season retreats (Vassa) and performed the Twin Miracle.",
+      "intresting_facts": "[\"Buddha spent 24 monsoon retreats here—more than at any other monastery.\", \"Purchased by merchant Anathapindika by covering the ground with gold coins.\", \"One of the Eight Great Places (Ashta Mahasthana) of Buddhism.\"]",
+      "district": "Shravasti",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 27.509466,
+      "longitude": 82.040073,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Jetavana",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Buddha spent 24 monsoon retreats here—more than at any other monastery.",
+        "Purchased by merchant Anathapindika by covering the ground with gold coins.",
+        "One of the Eight Great Places (Ashta Mahasthana) of Buddhism."
       ]
     },
     {
@@ -3041,6 +3489,34 @@
       ]
     },
     {
+      "temple_id": 937,
+      "temple_name": "Kollur Mookambika Temple (Sapta Mukti)",
+      "temple_name_in_local_lang": "ಕೊಲ್ಲೂರು ಮೂಕಾಂಬಿಕಾ ದೇವಸ್ಥಾನ",
+      "god_name": "Goddess Mookambika",
+      "primary_deity": "Goddess Parvati",
+      "category_id": 98,
+      "description": "Nestled in the Western Ghats foothills on the banks of the Souparnika River, Kollur Mookambika Temple is a revered Sapta Mukti Sthala consecrated by Adi Shankaracharya.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of coastal Karnataka.\", \"Enshrines a Swayambhu Jyotirlinga with a golden line dividing Shiva and Shakti.\", \"Major pilgrimage center for Vidyarambham (initiation of learning).\"]",
+      "district": "Udupi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.86344,
+      "longitude": 74.81475,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Mookambika_Temple,_Kollur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of coastal Karnataka.",
+        "Enshrines a Swayambhu Jyotirlinga with a golden line dividing Shiva and Shakti.",
+        "Major pilgrimage center for Vidyarambham (initiation of learning)."
+      ]
+    },
+    {
       "temple_id": 492,
       "temple_name": "Konark Sun Temple",
       "temple_name_in_local_lang": "କୋଣାର୍କ ସୂର୍ଯ୍ୟ ମନ୍ଦିର",
@@ -3128,6 +3604,34 @@
       ]
     },
     {
+      "temple_id": 930,
+      "temple_name": "Koodalmanikyam Temple (Irinjalakuda)",
+      "temple_name_in_local_lang": "കൂടൽമാണിക്യം ക്ഷേത്രം",
+      "god_name": "Lord Bharata (Sangameswara)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 97,
+      "description": "Located in Irinjalakuda in Thrissur district, Koodalmanikyam Temple is one of the very few ancient temples in India dedicated to Lord Bharata, brother of Sri Rama, forming the second stop of the Nalambalam circuit.",
+      "intresting_facts": "[\"One of the rarest major temples in India dedicated to Lord Bharata.\", \"Second stop in the Karkidakam Nalambalam pilgrimage.\", \"Uniquely, no camphor or deeparadhana bells are used inside the sanctum.\"]",
+      "district": "Thrissur",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 10.352938,
+      "longitude": 76.201981,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Koodalmanikyam_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Nalambalam",
+      "category_color": "#10B981",
+      "category_description": "The four sacred temples in Kerala dedicated to Lord Rama and his three brothers (Bharata, Lakshmana, and Shatrughna).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Nalambalam",
+      "interesting_facts": [
+        "One of the rarest major temples in India dedicated to Lord Bharata.",
+        "Second stop in the Karkidakam Nalambalam pilgrimage.",
+        "Uniquely, no camphor or deeparadhana bells are used inside the sanctum."
+      ]
+    },
+    {
       "temple_id": 586,
       "temple_name": "Krishna Janmasthan Temple (Mathura)",
       "temple_name_in_local_lang": "श्री कृष्ण जन्मस्थान मंदिर, मथुरा",
@@ -3153,6 +3657,34 @@
         "Second of the seven Sapta Puris, revered as the exact prison-cell birthplace of Lord Krishna.",
         "Original temple built by Krishna's great-grandson Vajranabha; the modern complex includes the Garbha Griha and Bhagavata Bhavan.",
         "Draws millions of pilgrims during Janmashtami and Braj Holi celebrations."
+      ]
+    },
+    {
+      "temple_id": 938,
+      "temple_name": "Kukke Subramanya Temple (Sapta Mukti)",
+      "temple_name_in_local_lang": "ಕುಕ್ಕೆ ಸುಬ್ರಹ್ಮಣ್ಯ ದೇವಸ್ಥಾನ",
+      "god_name": "Lord Subramanya (Kartikeya)",
+      "primary_deity": "Lord Murugan",
+      "category_id": 98,
+      "description": "Located in Subramanya village amidst the Western Ghats of Dakshina Kannada, Kukke Subramanya is a premier Sapta Mukti Sthala revered for Sarpa Dosha and Ashlesha Bali rituals.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.\", \"Revered as the abode where Lord Subramanya sheltered the serpent king Vasuki.\", \"Major center for Ashlesha Bali and Sarpa Samskara pujas.\"]",
+      "district": "Dakshina Kannada",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 12.66342,
+      "longitude": 75.615833,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.",
+        "Revered as the abode where Lord Subramanya sheltered the serpent king Vasuki.",
+        "Major center for Ashlesha Bali and Sarpa Samskara pujas."
       ]
     },
     {
@@ -3463,6 +3995,34 @@
         "Sri Narasimha Saraswati Swami lived here for 12 years and installed his Manohar Padukas.",
         "Located at the scenic confluence of the Krishna and Panchaganga rivers.",
         "Famous for evening Shejarati, Palakhi processions, and Datta Jayanti celebrations."
+      ]
+    },
+    {
+      "temple_id": 927,
+      "temple_name": "Nellaiappar Temple (Tirunelveli - Tamira Sabhai)",
+      "temple_name_in_local_lang": "நெல்லையப்பர் கோவில் (தாமிர சபை)",
+      "god_name": "Lord Nellaiappar (Shiva) & Kanthimathi",
+      "primary_deity": "Lord Shiva",
+      "category_id": 96,
+      "description": "Situated in Tirunelveli on the banks of the Tamirabarani River, Nellaiappar Temple is the Tamira Sabhai (Copper Hall) of the Pancha Sabhai, celebrated for its musical pillars and massive twin-temple complex.",
+      "intresting_facts": "[\"Houses the Tamira Sabhai (Copper Hall) of the Pancha Sabhai.\", \"Famous for its Mani Mandapam musical pillars carved from single granite blocks.\", \"One of Tamil Nadu's largest Shiva temples spanning 14 acres.\"]",
+      "district": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 8.728444,
+      "longitude": 77.688722,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nellaiappar_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Sabhai",
+      "category_color": "#8B5CF6",
+      "category_description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "interesting_facts": [
+        "Houses the Tamira Sabhai (Copper Hall) of the Pancha Sabhai.",
+        "Famous for its Mani Mandapam musical pillars carved from single granite blocks.",
+        "One of Tamil Nadu's largest Shiva temples spanning 14 acres."
       ]
     },
     {
@@ -4546,6 +5106,34 @@
       ]
     },
     {
+      "temple_id": 921,
+      "temple_name": "Takht Sri Damdama Sahib",
+      "temple_name_in_local_lang": "ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ",
+      "god_name": "Guru Granth Sahib",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 95,
+      "description": "Situated in Talwandi Sabo (Bathinda district, Punjab), Takht Sri Damdama Sahib is where Guru Gobind Singh Ji compiled the final authoritative recension of the Guru Granth Sahib in 1705–1706.",
+      "intresting_facts": "[\"Known as 'Guru Ki Kashi', where Guru Gobind Singh Ji completed the Damdama Bir of Guru Granth Sahib.\", \"One of the Five Takhts of Sikhism, officially recognized in 1966.\", \"Major pilgrimage hub during Vaisakhi.\"]",
+      "district": "Bathinda",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 29.9869,
+      "longitude": 75.0786,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Takht_Sri_Damdama_Sahib",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Panch Takht",
+      "category_color": "#F59E0B",
+      "category_description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "category_believed_by": "Sikhs",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht",
+      "interesting_facts": [
+        "Known as 'Guru Ki Kashi', where Guru Gobind Singh Ji completed the Damdama Bir of Guru Granth Sahib.",
+        "One of the Five Takhts of Sikhism, officially recognized in 1966.",
+        "Major pilgrimage hub during Vaisakhi."
+      ]
+    },
+    {
       "temple_id": 753,
       "temple_name": "Tawang Monastery (Galden Namgey Lhatse)",
       "temple_name_in_local_lang": "तवांग मठ (गाल्डेन नामग्ये ल्हात्से)",
@@ -4864,6 +5452,34 @@
       ]
     },
     {
+      "temple_id": 929,
+      "temple_name": "Triprayar Sri Rama Temple",
+      "temple_name_in_local_lang": "തൃപ്രയാർ ശ്രീരാമസ്വാമി ക്ഷേത്രം",
+      "god_name": "Lord Sri Rama",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 97,
+      "description": "Standing on the banks of the Kurumali/Theevra River in Thrissur district, Triprayar Sri Rama Temple is the foremost shrine of Kerala's Nalambalam pilgrimage, housing a Chaturbhuja (four-armed) idol of Lord Rama.",
+      "intresting_facts": "[\"First and principal shrine in Kerala's sacred Nalambalam pilgrimage.\", \"Enshrines a rare four-armed idol of Lord Rama holding conch, discus, bow, and garland.\", \"Famous for Meenootu (ritual feeding of river fish).\"]",
+      "district": "Thrissur",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 10.414159,
+      "longitude": 76.115486,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thriprayar_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Nalambalam",
+      "category_color": "#10B981",
+      "category_description": "The four sacred temples in Kerala dedicated to Lord Rama and his three brothers (Bharata, Lakshmana, and Shatrughna).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Nalambalam",
+      "interesting_facts": [
+        "First and principal shrine in Kerala's sacred Nalambalam pilgrimage.",
+        "Enshrines a rare four-armed idol of Lord Rama holding conch, discus, bow, and garland.",
+        "Famous for Meenootu (ritual feeding of river fish)."
+      ]
+    },
+    {
       "temple_id": 676,
       "temple_name": "Tulja Bhavani Temple (Tuljapur)",
       "temple_name_in_local_lang": "श्री तुळजाभवानी मंदिर, तुळजापूर",
@@ -4917,6 +5533,34 @@
         "Founded in the 13th century by Dvaita Vedanta philosopher Sri Madhvacharya in Udupi, Karnataka.",
         "Devotees famously view Krishna through the nine-holed silver 'Kanakana Kindi' window celebrating saint Kanakadasa.",
         "Administered rotationally every two years by the Ashta Mathas ('Paryaya' system) and famed for free Udupi prasada."
+      ]
+    },
+    {
+      "temple_id": 936,
+      "temple_name": "Udupi Sri Krishna Matha (Sapta Mukti)",
+      "temple_name_in_local_lang": "ಉಡುಪಿ ಶ್ರೀ ಕೃಷ್ಣ ಮಠ",
+      "god_name": "Lord Bala Krishna",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 98,
+      "description": "Founded by Dvaita philosopher Sri Madhvacharya in the 13th century, Udupi Sri Krishna Matha is one of the seven Sapta Mukti Sthalas of coastal Karnataka, famous for darshan through the Kanakana Kindi window.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.\", \"Founded by Sri Madhvacharya with eight monastic Mathas (Ashta Mathas).\", \"Devotees view Lord Krishna through the silver-plated Kanakana Kindi window.\"]",
+      "district": "Udupi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.341174,
+      "longitude": 74.752005,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.",
+        "Founded by Sri Madhvacharya with eight monastic Mathas (Ashta Mathas).",
+        "Devotees view Lord Krishna through the silver-plated Kanakana Kindi window."
       ]
     },
     {
@@ -4974,6 +5618,34 @@
         "Colossal 7th–9th century rock-cut Shaiva pilgrimage site near Kailashahar in Unakoti district, Tripura.",
         "UNESCO World Heritage Tentative site famed for its 30-foot 'Unakotiswara Kal Bhairava' cliff relief.",
         "Name 'Unakoti' means 'one less than a crore' (9,999,999), rooted in Shiva's Kashi-journey legend."
+      ]
+    },
+    {
+      "temple_id": 926,
+      "temple_name": "Vadaranyeswarar Temple (Tiruvalangadu - Ratna Sabhai)",
+      "temple_name_in_local_lang": "திருவாலங்காடு வடாரண்யேஸ்வரர் கோவில் (ரத்தின சபை)",
+      "god_name": "Lord Vadaranyeswarar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 96,
+      "description": "Located in Tiruvalangadu in Tiruvallur district, Vadaranyeswarar Temple is the Ratna Sabhai (Gem Hall) of the Pancha Sabhai, famous for the cosmic dance contest between Lord Shiva and Goddess Kali (Urdhva Tandava).",
+      "intresting_facts": "[\"Represents the Ratna Sabhai (Ruby/Gem Hall) of the Pancha Sabhai.\", \"Site of Shiva's Urdhva Tandava dance contest with Goddess Bhadrakali.\", \"Deeply associated with Shaivite saint Karaikkal Ammaiyar.\"]",
+      "district": "Tiruvallur",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 13.130033,
+      "longitude": 79.774867,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Vadaranyeswarar_Temple,_Thiruvalangadu",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Sabhai",
+      "category_color": "#8B5CF6",
+      "category_description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "interesting_facts": [
+        "Represents the Ratna Sabhai (Ruby/Gem Hall) of the Pancha Sabhai.",
+        "Site of Shiva's Urdhva Tandava dance contest with Goddess Bhadrakali.",
+        "Deeply associated with Shaivite saint Karaikkal Ammaiyar."
       ]
     },
     {
@@ -5200,6 +5872,34 @@
         "Located on the banks of the Falgu River in Gaya, Bihar; India's supreme sanctuary for ancestral Shraddha (Pind Daan).",
         "Enshrines a 40-cm (16-inch) footprint of Lord Vishnu ('Dharmashila') pressed into solid basalt rock.",
         "Present octagonal grey-granite temple was rebuilt in 1787 CE by Maharani Ahilyabai Holkar of Indore."
+      ]
+    },
+    {
+      "temple_id": 958,
+      "temple_name": "Vulture Peak (Griddhakuta, Rajgir)",
+      "temple_name_in_local_lang": "गृद्धकूट पर्वत (राजगीर)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Rising above Rajgir in Nalanda district, Bihar, Vulture Peak (Griddhakuta) was a favorite meditation retreat of the Buddha where he delivered the Lotus Sutra and Heart Sutra.",
+      "intresting_facts": "[\"Site where the Buddha taught the Lotus Sutra and Prajnaparamita (Heart Sutra).\", \"One of the Eight Great Places of Buddhism.\", \"Crowned by the modern Vishwa Shanti Stupa accessible via ropeway.\"]",
+      "district": "Nalanda",
+      "state": "Bihar",
+      "pincode": null,
+      "latitude": 25.001667,
+      "longitude": 85.446389,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Vulture_Peak",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Site where the Buddha taught the Lotus Sutra and Prajnaparamita (Heart Sutra).",
+        "One of the Eight Great Places of Buddhism.",
+        "Crowned by the modern Vishwa Shanti Stupa accessible via ropeway."
       ]
     },
     {
@@ -6363,6 +7063,34 @@
       ]
     },
     {
+      "temple_id": 928,
+      "temple_name": "Chitra Sabhai (Courtallam)",
+      "temple_name_in_local_lang": "குற்றாலம் சித்திர சபை",
+      "god_name": "Lord Nataraja (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 96,
+      "description": "Located near Kutralanathar Temple in Courtallam (Tenkasi district), the Chitra Sabhai (Hall of Pictures) is adorned with intricate heritage murals depicting Shiva's cosmic dances and Puranic legends.",
+      "intresting_facts": "[\"Represents the Chitra Sabhai (Hall of Paintings) of the Pancha Sabhai.\", \"Walls are covered in vivid natural-pigment murals of Shiva and Puranic tales.\", \"Nestled beside the famous Courtallam waterfalls in the Western Ghats.\"]",
+      "district": "Tenkasi",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 8.929167,
+      "longitude": 77.269167,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thirukutralam",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Sabhai",
+      "category_color": "#8B5CF6",
+      "category_description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "interesting_facts": [
+        "Represents the Chitra Sabhai (Hall of Paintings) of the Pancha Sabhai.",
+        "Walls are covered in vivid natural-pigment murals of Shiva and Puranic tales.",
+        "Nestled beside the famous Courtallam waterfalls in the Western Ghats."
+      ]
+    },
+    {
       "temple_id": 642,
       "temple_name": "Chottanikkara Bhagavathy Temple",
       "temple_name_in_local_lang": "ചോറ്റാനിക്കര ഭഗവതി ക്ഷേത്രം",
@@ -7182,6 +7910,34 @@
       ]
     },
     {
+      "temple_id": 942,
+      "temple_name": "Kinnaur Kailash",
+      "temple_name_in_local_lang": "किन्नौर कैलाश",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 99,
+      "description": "Towering at 6,050 meters in Kinnaur district, Himachal Pradesh, Kinnaur Kailash is famous for its 79-foot vertical rock pillar resembling a natural Shiva Lingam that changes hues with the sun.",
+      "intresting_facts": "[\"Features a dramatic 79-foot natural rock Shiva Lingam near the summit.\", \"Third sacred peak of the Pancha Kailash pilgrimage.\", \"Revered by both Hindus and Kinnauri Buddhists.\"]",
+      "district": "Kinnaur",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 31.520556,
+      "longitude": 78.363611,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kinnaur_Kailash",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Kailash",
+      "category_color": "#3B82F6",
+      "category_description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash",
+      "interesting_facts": [
+        "Features a dramatic 79-foot natural rock Shiva Lingam near the summit.",
+        "Third sacred peak of the Pancha Kailash pilgrimage.",
+        "Revered by both Hindus and Kinnauri Buddhists."
+      ]
+    },
+    {
       "temple_id": 755,
       "temple_name": "Kirateshwar Mahadev Temple (Legship)",
       "temple_name_in_local_lang": "किरातेश्वर महादेव मंदिर, लेगशिप (सिक्किम)",
@@ -7266,6 +8022,34 @@
       ]
     },
     {
+      "temple_id": 934,
+      "temple_name": "Koteshwara Kotilingeshwara Temple",
+      "temple_name_in_local_lang": "ಕೋಟೇಶ್ವರ ಕೋಟಿಲಿಂಗೇಶ್ವರ ದೇವಸ್ಥಾನ",
+      "god_name": "Lord Kotilingeshwara (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 98,
+      "description": "Situated in Koteshwara near Kundapura in Udupi district, this ancient coastal Shiva temple is one of the Sapta Mukti Sthalas of Parashurama Kshetra, featuring a grand four-acre temple tank (Koti Teertha).",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.\", \"Features the sprawling 4-acre Koti Teertha temple tank.\", \"Famous for its annual Koteshwara Kodihabba car festival.\"]",
+      "district": "Udupi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.588753,
+      "longitude": 74.693473,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Koteshwara,_Karnataka",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of Parashurama Kshetra.",
+        "Features the sprawling 4-acre Koti Teertha temple tank.",
+        "Famous for its annual Koteshwara Kodihabba car festival."
+      ]
+    },
+    {
       "temple_id": 654,
       "temple_name": "Kukke Subramanya Temple",
       "temple_name_in_local_lang": "ಕುಕ್ಕೆ ಸುಬ್ರಹ್ಮಣ್ಯ ದೇವಸ್ಥಾನ",
@@ -7291,6 +8075,34 @@
         "Located in the lush Western Ghats valley beside the Kumaradhara River in Dakshina Kannada, Karnataka.",
         "Revered as India's foremost sanctuary for Naga/Serpent worship, where Vasuki took refuge under Kartikeya.",
         "Famed for Sarpa Samskara, Ashlesha Bali, and the towering silver-plated Garuda Pillar inside the courtyard."
+      ]
+    },
+    {
+      "temple_id": 933,
+      "temple_name": "Kumbhashi Anegudde Vinayaka Temple",
+      "temple_name_in_local_lang": "ಕುಂಬಾಶಿ ಆನೆಗುಡ್ಡೆ ವಿನಾಯಕ ದೇವಸ್ಥಾನ",
+      "god_name": "Lord Ganesha (Siddhi Vinayaka)",
+      "primary_deity": "Lord Ganesha",
+      "category_id": 98,
+      "description": "Located in Kumbhashi near Kundapura in Udupi district, Anegudde Vinayaka Temple is one of coastal Karnataka's seven Sapta Mukti Sthalas (Parashurama Kshetras), famed for its towering standing Ganesha idol.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of coastal Karnataka.\", \"Name 'Anegudde' derives from 'Ane' (elephant) and 'Gudde' (hillock).\", \"Revered by devotees seeking relief from obstacles and drought.\"]",
+      "district": "Udupi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.569266,
+      "longitude": 74.704666,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kumbashi",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of coastal Karnataka.",
+        "Name 'Anegudde' derives from 'Ane' (elephant) and 'Gudde' (hillock).",
+        "Revered by devotees seeking relief from obstacles and drought."
       ]
     },
     {
@@ -7573,6 +8385,34 @@
         "Goddess Manikyamba's idol displays a subtle leftward tilt in posture and gaze, preserving rare archaeological evidence of Vama Marga Tantric worship alongside a Sri Chakra installed by Adi Shankaracharya.",
         "The temple's stone walls serve as one of Andhra Pradesh's richest epigraphical archives, bearing roughly 800 inscriptions in Telugu, Sanskrit, and Tamil spanning from the Eastern Chalukyas to the Vijayanagara Empire.",
         "The adjacent Sapta Godavari Kundam tank is revered as having been filled by the Saptarishis (Seven Sages) who channeled sacred waters from seven tributaries of the Godavari River."
+      ]
+    },
+    {
+      "temple_id": 943,
+      "temple_name": "Manimahesh Kailash",
+      "temple_name_in_local_lang": "मणिमहेश कैलाश",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 99,
+      "description": "Located in the Bharmour subdivision of Chamba district, Himachal Pradesh, Manimahesh Kailash (5,653 m) overlooks the sacred Manimahesh Lake and hosts the grand annual Manimahesh Yatra in August–September.",
+      "intresting_facts": "[\"Sacred 5,653 m peak in Chamba district overlooking Manimahesh Lake.\", \"Fourth abode of the Pancha Kailash circuit.\", \"Local belief holds that the peak remains unclimbed out of reverence for Shiva.\"]",
+      "district": "Chamba",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 32.395,
+      "longitude": 76.637222,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Manimahesh_Lake",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Kailash",
+      "category_color": "#3B82F6",
+      "category_description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash",
+      "interesting_facts": [
+        "Sacred 5,653 m peak in Chamba district overlooking Manimahesh Lake.",
+        "Fourth abode of the Pancha Kailash circuit.",
+        "Local belief holds that the peak remains unclimbed out of reverence for Shiva."
       ]
     },
     {
@@ -8087,6 +8927,34 @@
       ]
     },
     {
+      "temple_id": 932,
+      "temple_name": "Payammal Shatrughna Swamy Temple",
+      "temple_name_in_local_lang": "പായമ്മൽ ശത്രുഘ്നസ്വാമി ക്ഷേത്രം",
+      "god_name": "Lord Shatrughna",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 97,
+      "description": "Located in Payammal near Irinjalakuda in Thrissur district, this tranquil temple is dedicated to Lord Shatrughna, youngest brother of Sri Rama, completing the sacred one-day Nalambalam pilgrimage.",
+      "intresting_facts": "[\"Dedicated to Lord Shatrughna, fourth and final stop of the Nalambalam circuit.\", \"Known for its Sudarshana Chakra Pushpanjali offering.\", \"Peaceful heritage Kerala shrine in Thrissur district.\"]",
+      "district": "Thrissur",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 10.311821,
+      "longitude": 76.189301,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Payammal_Shatrughna_Temple",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Nalambalam",
+      "category_color": "#10B981",
+      "category_description": "The four sacred temples in Kerala dedicated to Lord Rama and his three brothers (Bharata, Lakshmana, and Shatrughna).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Nalambalam",
+      "interesting_facts": [
+        "Dedicated to Lord Shatrughna, fourth and final stop of the Nalambalam circuit.",
+        "Known for its Sudarshana Chakra Pushpanjali offering.",
+        "Peaceful heritage Kerala shrine in Thrissur district."
+      ]
+    },
+    {
       "temple_id": 453,
       "temple_name": "Pazhamudircholai Murugan Temple",
       "temple_name_in_local_lang": "பழமுதிர்சோலை சோலைமலை முருகன் திருக்கோயில்",
@@ -8398,6 +9266,34 @@
       ]
     },
     {
+      "temple_id": 960,
+      "temple_name": "Sankassa (Sankisa Basantapur)",
+      "temple_name_in_local_lang": "संकिसा (संकास्य)",
+      "god_name": "Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 101,
+      "description": "Located in Farrukhabad district, Uttar Pradesh, Sankassa marks the site where Gautama Buddha descended from Tavatimsa Heaven after preaching the Abhidhamma to his mother Maya Devi.",
+      "intresting_facts": "[\"Marks the Buddha's miraculous descent from Tavatimsa Heaven.\", \"Features an elephant-capital Ashoka Pillar and ancient brick stupa.\", \"Completes the Eight Great Places (Ashta Mahasthana) of Buddhism.\"]",
+      "district": "Farrukhabad",
+      "state": "Uttar Pradesh",
+      "pincode": null,
+      "latitude": 27.333889,
+      "longitude": 79.271111,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sankissa",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "category_color": "#EAB308",
+      "category_description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "category_believed_by": "Buddhists",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places",
+      "interesting_facts": [
+        "Marks the Buddha's miraculous descent from Tavatimsa Heaven.",
+        "Features an elephant-capital Ashoka Pillar and ancient brick stupa.",
+        "Completes the Eight Great Places (Ashta Mahasthana) of Buddhism."
+      ]
+    },
+    {
       "temple_id": 614,
       "temple_name": "Sarangapani Temple (Kumbakonam - Pancha Ranga)",
       "temple_name_in_local_lang": "கும்பகோணம் சாரங்கபாணி கோவில்",
@@ -8451,6 +9347,34 @@
         "Located in Nevasa taluka of Ahilyanagar district, Maharashtra; globally famous as the 'village without doors or locks.'",
         "Enshrines a 5.5-foot Swayambhu black stone standing open to the sky without any temple roof or walls.",
         "Devotees offer mustard/sesame oil ('Tailabhishekam') to Shanidev praying for justice and protection."
+      ]
+    },
+    {
+      "temple_id": 935,
+      "temple_name": "Shankaranarayana Temple",
+      "temple_name_in_local_lang": "ಶಂಕರನಾರಾಯಣ ದೇವಸ್ಥಾನ",
+      "god_name": "Lord Shankaranarayana (Shiva & Vishnu)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 98,
+      "description": "Nestled in Shankaranarayana village of Udupi district, this sacred Sapta Mukti Sthala enshrines a rare Udbhava (self-manifested) twin lingam representing the unified Harihara form of Shiva and Vishnu.",
+      "intresting_facts": "[\"One of the seven Sapta Mukti Sthalas of coastal Karnataka.\", \"Enshrines a Swayambhu twin lingam symbolizing the unity of Shiva and Vishnu.\", \"Located beside the sacred Koti Teertha pond in Kundapura taluk.\"]",
+      "district": "Udupi",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.605822,
+      "longitude": 74.860192,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Shankaranarayana",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Sapta Mukti Sthalas",
+      "category_color": "#06B6D4",
+      "category_description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra",
+      "interesting_facts": [
+        "One of the seven Sapta Mukti Sthalas of coastal Karnataka.",
+        "Enshrines a Swayambhu twin lingam symbolizing the unity of Shiva and Vishnu.",
+        "Located beside the sacred Koti Teertha pond in Kundapura taluk."
       ]
     },
     {
@@ -8563,6 +9487,34 @@
         "Situated at Kavlem in Ponda taluka, Goa; built in the 1730s under Maratha Chhatrapati Shahu's patronage.",
         "Honors Goddess Durga as the peaceful mediator ('Shantadurga') who reconciled a cosmic duel between Shiva and Vishnu.",
         "Features distinctive red-and-white Konkani-Maratha pyramidal roofs, Belgian chandeliers, and a golden palkhi."
+      ]
+    },
+    {
+      "temple_id": 944,
+      "temple_name": "Shrikhand Mahadev",
+      "temple_name_in_local_lang": "श्रीखंड महादेव",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 99,
+      "description": "Standing at 5,227 meters in Kullu district, Himachal Pradesh, Shrikhand Mahadev is revered as one of the toughest high-altitude Pancha Kailash treks, culminating at a towering 72-foot natural rock Shiva Lingam.",
+      "intresting_facts": "[\"Culminates at a colossal 72-foot natural rock Shiva Lingam at 5,227 meters.\", \"Considered the most challenging trek of the Pancha Kailash circuit.\", \"Overlooks the Great Himalayan National Park in Kullu district.\"]",
+      "district": "Kullu",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 31.659363,
+      "longitude": 77.644072,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Shrikhand_Mahadev",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Pancha Kailash",
+      "category_color": "#3B82F6",
+      "category_description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash",
+      "interesting_facts": [
+        "Culminates at a colossal 72-foot natural rock Shiva Lingam at 5,227 meters.",
+        "Considered the most challenging trek of the Pancha Kailash circuit.",
+        "Overlooks the Great Himalayan National Park in Kullu district."
       ]
     },
     {
@@ -9192,6 +10144,34 @@
       ]
     },
     {
+      "temple_id": 931,
+      "temple_name": "Thirumoozhikkulam Lakshmana Perumal Temple (Nalambalam)",
+      "temple_name_in_local_lang": "തിരുമൂഴിക്കുളം ലക്ഷ്മണ പെരുമാൾ ക്ഷേത്രം",
+      "god_name": "Lord Lakshmana",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 97,
+      "description": "Situated on the banks of the Chalakudy River in Ernakulam district, Thirumoozhikkulam Temple is dedicated to Lord Lakshmana and serves as both a Divya Desam and the third stop of Kerala's Nalambalam pilgrimage.",
+      "intresting_facts": "[\"Dedicated to Lord Lakshmana, third stop of the Nalambalam circuit.\", \"Simultaneously revered as one of the 108 Vaishnava Divya Desams.\", \"Situated on the banks of the Chalakudy River.\"]",
+      "district": "Ernakulam",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 10.1743,
+      "longitude": 76.3389,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thirumoozhikkulam",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Nalambalam",
+      "category_color": "#10B981",
+      "category_description": "The four sacred temples in Kerala dedicated to Lord Rama and his three brothers (Bharata, Lakshmana, and Shatrughna).",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Nalambalam",
+      "interesting_facts": [
+        "Dedicated to Lord Lakshmana, third stop of the Nalambalam circuit.",
+        "Simultaneously revered as one of the 108 Vaishnava Divya Desams.",
+        "Situated on the banks of the Chalakudy River."
+      ]
+    },
+    {
       "temple_id": 882,
       "temple_name": "Thirunelli Temple",
       "temple_name_in_local_lang": "തിരുനെല്ലി മഹാവിഷ്ണു ക്ഷേത്രം",
@@ -9618,6 +10598,146 @@
         "A classic Hoysala trikuta (three-sanctum) temple built in 1200 CE.",
         "Houses shrines to Veeranarayana, Venugopala, and Yoga-Narasimha.",
         "Famous for its mirror-polished lathe-turned soapstone pillars."
+      ]
+    },
+    {
+      "temple_id": 946,
+      "temple_name": "Veerattaneswarar Temple (Thirukovilur)",
+      "temple_name_in_local_lang": "திருக்கோவிலூர் வீரட்டானேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Andakasura Samhara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Situated on the banks of the Thenpennai River in Thirukovilur (Kallakurichi district), this ancient Ashta Veeratta Sthalam commemorates Lord Shiva's victory over the demon Andhakasura.",
+      "intresting_facts": "[\"Marks Shiva's destruction of the demon Andhakasura.\", \"One of the eight Ashta Veeratta Sthalams sung by the Nayanmar saints.\", \"Located on the banks of the Thenpennai River.\"]",
+      "district": "Kallakurichi",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.971302,
+      "longitude": 79.210802,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Veerattaneswarar_Temple,_Tirukoilur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's destruction of the demon Andhakasura.",
+        "One of the eight Ashta Veeratta Sthalams sung by the Nayanmar saints.",
+        "Located on the banks of the Thenpennai River."
+      ]
+    },
+    {
+      "temple_id": 950,
+      "temple_name": "Veeratteswarar Temple (Kandiyur)",
+      "temple_name_in_local_lang": "கண்டியூர் பிரம்மசிரக்கண்டீஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Brahmasirasrkandeswarar)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Situated in Kandiyur near Thanjavur, this Ashta Veeratta Sthalam marks where Lord Shiva severed the fifth head of Lord Brahma to humble his pride.",
+      "intresting_facts": "[\"Marks where Shiva severed Brahma's fifth head (Brahma Sirakandeeswarar).\", \"One of the eight Ashta Veeratta Sthalams.\", \"Located along the Kudamurutti river near Thanjavur.\"]",
+      "district": "Thanjavur",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 10.861755,
+      "longitude": 79.109276,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Brahmasirasrkandeswarar_Temple,_Kandiyur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks where Shiva severed Brahma's fifth head (Brahma Sirakandeeswarar).",
+        "One of the eight Ashta Veeratta Sthalams.",
+        "Located along the Kudamurutti river near Thanjavur."
+      ]
+    },
+    {
+      "temple_id": 948,
+      "temple_name": "Veeratteswarar Temple (Thiruppariyalur)",
+      "temple_name_in_local_lang": "திருப்பறியலூர் வீரட்டேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Dakshapureeswarar)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Situated in Keelaparasalur near Sembanarkoil in Mayiladuthurai district, Thiruppariyalur Veeratteswarar Temple marks where Lord Shiva (as Veerabhadra) destroyed King Daksha's arrogant yajna.",
+      "intresting_facts": "[\"Marks Shiva's destruction of Daksha's sacrifice (Daksha Yajna).\", \"One of the eight Ashta Veeratta Sthalams in the Cauvery delta.\", \"Also known as Dakshapureeswarar Temple.\"]",
+      "district": "Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.090815,
+      "longitude": 79.725804,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thiruppariyalur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's destruction of Daksha's sacrifice (Daksha Yajna).",
+        "One of the eight Ashta Veeratta Sthalams in the Cauvery delta.",
+        "Also known as Dakshapureeswarar Temple."
+      ]
+    },
+    {
+      "temple_id": 952,
+      "temple_name": "Veeratteswarar Temple (Thiruvadigai)",
+      "temple_name_in_local_lang": "திருவதிகை வீரட்டானேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Tripurantaka)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Situated in Thiruvadigai near Panruti in Cuddalore district, this grand Ashta Veeratta Sthalam marks Lord Shiva's destruction of the three flying cities of Tripurasura and is deeply linked to Saint Appar (Thirunavukkarasar).",
+      "intresting_facts": "[\"Marks Shiva's victory over Tripurasura (Tripurantaka Murthy).\", \"Site where Shaivite saint Appar (Thirunavukkarasar) was cured and sang his first Tevaram.\", \"Features a towering Pallava-Chola vimana.\"]",
+      "district": "Cuddalore",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.764203,
+      "longitude": 79.562321,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Veerattaneswarar_Temple,_Thiruvathigai",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's victory over Tripurasura (Tripurantaka Murthy).",
+        "Site where Shaivite saint Appar (Thirunavukkarasar) was cured and sang his first Tevaram.",
+        "Features a towering Pallava-Chola vimana."
+      ]
+    },
+    {
+      "temple_id": 947,
+      "temple_name": "Veeratteswarar Temple (Vazhuvoor)",
+      "temple_name_in_local_lang": "வழுவூர் வீரட்டேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Gajasamhara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Located in Vazhuvoor near Mayiladuthurai, this Ashta Veeratta Sthalam celebrates Lord Shiva's victory over the elephant-demon Gajasura (Gajasamhara Murthy), housing a famous bronze icon of Gajasamhara.",
+      "intresting_facts": "[\"Marks Shiva's victory over the elephant demon Gajasura.\", \"Home to an extraordinary Chola-era bronze of Gajasamhara Murthy.\", \"Birthplace of the renowned Vazhuvoor style of Bharatanatyam.\"]",
+      "district": "Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.045016,
+      "longitude": 79.637737,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Vazhuvur",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's victory over the elephant demon Gajasura.",
+        "Home to an extraordinary Chola-era bronze of Gajasamhara Murthy.",
+        "Birthplace of the renowned Vazhuvoor style of Bharatanatyam."
       ]
     },
     {
@@ -11993,6 +13113,62 @@
       ]
     },
     {
+      "temple_id": 951,
+      "temple_name": "Veeratteswarar Temple (Korukkai)",
+      "temple_name_in_local_lang": "திருக்கொருக்கை வீரட்டேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Kamasamhara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Located in Thirukkurukkai near Mayiladuthurai, this Ashta Veeratta Sthalam marks where Lord Shiva opened his third eye to burn Kamadeva (God of Love) to ashes during deep meditation.",
+      "intresting_facts": "[\"Marks where Shiva reduced Kamadeva to ashes with his third eye.\", \"One of the eight Ashta Veeratta Sthalams of Tamil Nadu.\", \"Features a sacred tank known as Soolapushkarini.\"]",
+      "district": "Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 11.148801,
+      "longitude": 79.606701,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thirukkurukkai",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks where Shiva reduced Kamadeva to ashes with his third eye.",
+        "One of the eight Ashta Veeratta Sthalams of Tamil Nadu.",
+        "Features a sacred tank known as Soolapushkarini."
+      ]
+    },
+    {
+      "temple_id": 949,
+      "temple_name": "Veeratteswarar Temple (Thiruvirkudi)",
+      "temple_name_in_local_lang": "திருவிற்குடி வீரட்டேஸ்வரர் கோவில்",
+      "god_name": "Lord Shiva (Jalandharasura Samhara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 100,
+      "description": "Located in Thiruvirkudi in Tiruvarur district, this Ashta Veeratta Sthalam commemorates Lord Shiva slaying the invincible demon Jalandhara using a wheel drawn from the earth.",
+      "intresting_facts": "[\"Marks Shiva's victory over the demon Jalandhara.\", \"One of the eight Ashta Veeratta Sthalams of Tamil Nadu.\", \"Praised in the Tevaram hymns of Thirugnanasambandar.\"]",
+      "district": "Tiruvarur",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 10.829372,
+      "longitude": 79.651319,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thiruvirkudi",
+      "created_at": "2026-12-18 05:35:00",
+      "category_name": "Ashta Veeratta Sthalams",
+      "category_color": "#EF4444",
+      "category_description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams",
+      "interesting_facts": [
+        "Marks Shiva's victory over the demon Jalandhara.",
+        "One of the eight Ashta Veeratta Sthalams of Tamil Nadu.",
+        "Praised in the Tevaram hymns of Thirugnanasambandar."
+      ]
+    },
+    {
       "temple_id": 490,
       "temple_name": "Vighneshwar Temple (Ozar)",
       "temple_name_in_local_lang": "श्री विघ्नेश्वर मंदिर, ओझर",
@@ -14022,6 +15198,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Six_Abodes_of_Murugan"
     },
     {
+      "category_id": 100,
+      "category_name": "Ashta Veeratta Sthalams",
+      "color_code": "#EF4444",
+      "description": "The eight ancient Shiva temples in Tamil Nadu marking Lord Shiva's eight heroic victories over demonic forces.",
+      "believed_by": "Hindus",
+      "temple_count": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Ashta_Veeratta_Sthalams"
+    },
+    {
       "category_id": 14,
       "category_name": "Ashta Vinayak",
       "color_code": "#E11D48",
@@ -14065,6 +15250,15 @@
       "believed_by": "Hindus of Bihar and Pan-India pilgrims",
       "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Vishnupad_Temple,_Gaya"
+    },
+    {
+      "category_id": 101,
+      "category_name": "Buddhist 8 Great Places (Ashta Mahasthana)",
+      "color_code": "#EAB308",
+      "description": "The eight foremost pilgrimage sites of Buddhism marking the major events in Gautama Buddha's life.",
+      "believed_by": "Buddhists",
+      "temple_count": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Eight_Great_Places"
     },
     {
       "category_id": 7,
@@ -14328,6 +15522,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple"
     },
     {
+      "category_id": 97,
+      "category_name": "Nalambalam",
+      "color_code": "#10B981",
+      "description": "The four sacred temples in Kerala dedicated to Lord Rama and his three brothers (Bharata, Lakshmana, and Shatrughna).",
+      "believed_by": "Hindus",
+      "temple_count": 4,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nalambalam"
+    },
+    {
       "category_id": 12,
       "category_name": "Nava Narasimha Kshetras",
       "color_code": "#B45309",
@@ -14400,6 +15603,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Panch_Prayag"
     },
     {
+      "category_id": 95,
+      "category_name": "Panch Takht",
+      "color_code": "#F59E0B",
+      "description": "The five seats of temporal authority (Takhts) in Sikhism across Punjab, Bihar, and Maharashtra.",
+      "believed_by": "Sikhs",
+      "temple_count": 5,
+      "wiki_link": "https://en.wikipedia.org/wiki/Panj_Takht"
+    },
+    {
       "category_id": 10,
       "category_name": "Pancha Bhoota Sthalams",
       "color_code": "#0891B2",
@@ -14409,6 +15621,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Pancha_Bhoota_Sthalam"
     },
     {
+      "category_id": 99,
+      "category_name": "Pancha Kailash",
+      "color_code": "#3B82F6",
+      "description": "The five sacred Himalayan peaks and shrines revered as the celestial abodes of Lord Shiva.",
+      "believed_by": "Hindus",
+      "temple_count": 5,
+      "wiki_link": "https://en.wikipedia.org/wiki/Panch_Kailash"
+    },
+    {
       "category_id": 22,
       "category_name": "Pancha Ranga Kshetras",
       "color_code": "#1565C0",
@@ -14416,6 +15637,15 @@
       "believed_by": "Sri Vaishnava",
       "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ranga_Kshetras"
+    },
+    {
+      "category_id": 96,
+      "category_name": "Pancha Sabhai",
+      "color_code": "#8B5CF6",
+      "description": "The five sacred cosmic dance halls (Sabhas) of Lord Nataraja in Tamil Nadu.",
+      "believed_by": "Hindus",
+      "temple_count": 5,
+      "wiki_link": "https://en.wikipedia.org/wiki/Pancha_Sabhai"
     },
     {
       "category_id": 9,
@@ -14461,6 +15691,15 @@
       "believed_by": "Hindus of Rajasthan and North India",
       "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
+    },
+    {
+      "category_id": 98,
+      "category_name": "Sapta Mukti Sthalas",
+      "color_code": "#06B6D4",
+      "description": "The seven salvation-granting pilgrimage centers of coastal Karnataka (Parashurama Kshetra).",
+      "believed_by": "Hindus",
+      "temple_count": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Parashurama_Kshetra"
     },
     {
       "category_id": 18,
