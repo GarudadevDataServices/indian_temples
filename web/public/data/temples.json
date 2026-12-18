@@ -2810,6 +2810,60 @@
       ]
     },
     {
+      "temple_id": 984,
+      "temple_name": "Gurdwara Darbar Sahib, Kartarpur",
+      "temple_name_in_local_lang": "گوردوارہ دربار صاحب کرتارپور",
+      "god_name": "Guru Nanak Dev Ji",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 106,
+      "description": "Situated on the banks of the Ravi River in Narowal district, Punjab, Pakistan, Gurdwara Darbar Sahib Kartarpur commemorates the place where Guru Nanak Dev Ji settled for the last 18 years of his life (1521–1539), established the first Sikh community, and passed away.\n\nConnected to India via the visa-free Kartarpur Corridor opened in 2019, it is one of the largest and most revered Sikh pilgrimage complexes in the world.",
+      "intresting_facts": "[\"Connected to Dera Baba Nanak in India via the 4.7 km visa-free Kartarpur Corridor opened in 2019.\", \"Guru Nanak Dev Ji spent his final 18 years farming and teaching here, establishing the tradition of Langar.\"]",
+      "district": "Narowal",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 32.0871753,
+      "longitude": 75.0165669,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Gurdwara_Darbar_Sahib_Kartarpur",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "Connected to Dera Baba Nanak in India via the 4.7 km visa-free Kartarpur Corridor opened in 2019.",
+        "Guru Nanak Dev Ji spent his final 18 years farming and teaching here, establishing the tradition of Langar."
+      ]
+    },
+    {
+      "temple_id": 983,
+      "temple_name": "Gurdwara Janam Asthan, Nankana Sahib",
+      "temple_name_in_local_lang": "گوردوارہ جنم استھان، ننکانہ صاحب",
+      "god_name": "Guru Nanak Dev Ji",
+      "primary_deity": "Guru Granth Sahib (Sikh)",
+      "category_id": 106,
+      "description": "Located in Nankana Sahib (formerly Rai Bhoi di Talwandi), Punjab, Pakistan, Gurdwara Janam Asthan marks the exact birthplace of Guru Nanak Dev Ji (1469 CE), the founder of Sikhism. Originally built by Baba Dharam Chand and later expanded by Maharaja Ranjit Singh in the early 19th century, it is one of the most sacred sites in Sikhism.\n\nEvery year on Guru Nanak Gurpurab, thousands of Sikh pilgrims from India and the global diaspora gather here.",
+      "intresting_facts": "[\"Marks the exact birthplace of Guru Nanak Dev Ji in 1469 CE.\", \"Its grand dome and complex were built under Maharaja Ranjit Singh in the early 1800s.\"]",
+      "district": "Nankana Sahib",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 31.4452593,
+      "longitude": 73.6962726,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Gurdwara_Janam_Asthan",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "Marks the exact birthplace of Guru Nanak Dev Ji in 1469 CE.",
+        "Its grand dome and complex were built under Maharaja Ranjit Singh in the early 1800s."
+      ]
+    },
+    {
       "temple_id": 641,
       "temple_name": "Guruvayur Sree Krishna Temple",
       "temple_name_in_local_lang": "ഗുരുവായൂർ ശ്രീകൃഷ്ണ ക്ഷേത്രം",
@@ -4966,6 +5020,33 @@
       ]
     },
     {
+      "temple_id": 978,
+      "temple_name": "Temple of the Sacred Tooth Relic (Sri Dalada Maligawa)",
+      "temple_name_in_local_lang": "ශ්‍රී දළදා මාලිගාව",
+      "god_name": "Sacred Tooth Relic of Gautama Buddha",
+      "primary_deity": "Gautama Buddha (Buddhist)",
+      "category_id": 105,
+      "description": "Located in the royal palace complex of the former Kingdom of Kandy, Sri Dalada Maligawa houses the sacred left canine tooth relic of Gautama Buddha. Brought to Sri Lanka in the 4th century CE, the relic historically symbolized sovereignty over the island.\n\nA UNESCO World Heritage site, it is the spiritual heart of Theravada Buddhism in Sri Lanka and hosts the world-famous Kandy Esala Perahera each year.",
+      "intresting_facts": "[\"Historically, whoever possessed the Sacred Tooth Relic held the divine right to rule Sri Lanka.\", \"Inscribed as a UNESCO World Heritage Site as part of the Sacred City of Kandy.\"]",
+      "district": "Kandy",
+      "state": "Central Province",
+      "pincode": null,
+      "latitude": 7.293609,
+      "longitude": 80.641325,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Temple_of_the_Tooth",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Sri Lanka - Major Pilgrimage & Heritage Icons",
+      "category_color": "#0F766E",
+      "category_description": "Major sacred Hindu, Ramayana-circuit, and Buddhist pilgrimage landmarks in Sri Lanka outside the Pancha Ishwarams and Shakti Peetha listings—spanning Nallur Kandaswamy Kovil in Jaffna, the multi-faith forest shrine of Kataragama, Seetha Amman Temple in the central highlands, and the UNESCO World Heritage Temple of the Sacred Tooth Relic in Kandy.",
+      "category_believed_by": "Hindus, Buddhists, and pilgrims across Sri Lanka and South Asia",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Sri_Lanka",
+      "interesting_facts": [
+        "Historically, whoever possessed the Sacred Tooth Relic held the divine right to rule Sri Lanka.",
+        "Inscribed as a UNESCO World Heritage Site as part of the Sacred City of Kandy."
+      ]
+    },
+    {
       "temple_id": 447,
       "temple_name": "Thillai Nataraja Temple (Akasha Lingam)",
       "temple_name_in_local_lang": "சிதம்பரம் தில்லை நடராசர் கோயில்",
@@ -6812,6 +6893,33 @@
       ]
     },
     {
+      "temple_id": 985,
+      "temple_name": "Dhakeshwari National Temple",
+      "temple_name_in_local_lang": "ঢাকেশ্বরী জাতীয় মন্দির",
+      "god_name": "Goddess Dhakeshwari (Durga)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 107,
+      "description": "Located in Old Dhaka, the Dhakeshwari National Temple is the most prominent Hindu temple in Bangladesh and holds the official designation of National Temple. Founded in the 12th century by Sena dynasty king Ballal Sena, it is also widely believed to have lent its name to the city of Dhaka ('Dhaka-Ishwari', Hidden Goddess).\n\nIn regional Bengali Shakta tradition, it is also revered as a Shakti Peetha where Sati's crown jewel fell. The complex serves as the central hub for Durga Puja and Janmashtami in Bangladesh.",
+      "intresting_facts": "[\"Officially designated as the National Temple of Bangladesh in 1996.\", \"Popular etymology traces the name of Dhaka city to 'Dhakeshwari' (Hidden Goddess).\"]",
+      "district": "Dhaka District",
+      "state": "Dhaka Division",
+      "pincode": null,
+      "latitude": 23.723311,
+      "longitude": 90.3901206,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Dhakeshwari_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "category_color": "#059669",
+      "category_description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "category_believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh",
+      "interesting_facts": [
+        "Officially designated as the National Temple of Bangladesh in 1996.",
+        "Popular etymology traces the name of Dhaka city to 'Dhakeshwari' (Hidden Goddess)."
+      ]
+    },
+    {
       "temple_id": 582,
       "temple_name": "Dharbaranyeswarar Temple (Thirunallar)",
       "temple_name_in_local_lang": "திருநள்ளாறு தர்ப்பாரண்யேஸ்வரர் கோவில்",
@@ -7406,6 +7514,33 @@
       ]
     },
     {
+      "temple_id": 986,
+      "temple_name": "Kantajew Temple",
+      "temple_name_in_local_lang": "কান্তজিউ মন্দির",
+      "god_name": "Lord Kantaji (Krishna & Rukmini)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 107,
+      "description": "Built between 1704 and 1752 by Maharaja Pran Nath and his son Ramnath in Dinajpur, the Kantajew (Kantanagar) Temple is celebrated as the finest example of terracotta temple architecture in Bengal. Dedicated to Lord Krishna (Kantaji) and Rukmini, its exterior walls are completely covered with thousands of intricate terracotta plaques depicting scenes from the Ramayana, Mahabharata, and Mughal-era court life.\n\nOriginally built as a nine-spired (Navaratna) temple, its spires collapsed in the 1897 Assam earthquake, leaving the exquisitely carved three-tiered square sanctum standing today.",
+      "intresting_facts": "[\"Every inch of its exterior brick facade is covered in storytelling terracotta plaques\\u2014no two panels are identical.\", \"Originally crowned with nine ornamental spires (Navaratna) before the 1897 earthquake.\"]",
+      "district": "Dinajpur District",
+      "state": "Rangpur Division",
+      "pincode": null,
+      "latitude": 25.7853976,
+      "longitude": 88.6740282,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kantajew_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "category_color": "#059669",
+      "category_description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "category_believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh",
+      "interesting_facts": [
+        "Every inch of its exterior brick facade is covered in storytelling terracotta plaques—no two panels are identical.",
+        "Originally crowned with nine ornamental spires (Navaratna) before the 1897 earthquake."
+      ]
+    },
+    {
       "temple_id": 665,
       "temple_name": "Kapaleeshwarar Temple (Mylapore)",
       "temple_name_in_local_lang": "மயிலாப்பூர் கபாலீஸ்வரர் கோவில்",
@@ -7515,6 +7650,60 @@
         "Located in Salangpur (Sarangpur) in Botad district, Gujarat; established in 1849 CE by Sadguru Gopalanand Swami.",
         "Enshrines a fierce, regal Hanuman idol crushing a female demoness beneath his foot, famed for healing distress.",
         "Boasts a monumental 54-foot 'King of Salangpur' Panchdhatu Hanuman statue visible across the plains."
+      ]
+    },
+    {
+      "temple_id": 976,
+      "temple_name": "Kataragama Temple",
+      "temple_name_in_local_lang": "கதிர்காமம் / කතරගම",
+      "god_name": "Lord Kataragama Deviyo (Skanda / Murugan)",
+      "primary_deity": "Lord Murugan",
+      "category_id": 105,
+      "description": "Located in southeastern Sri Lanka beside the Menik Ganga river, the Ruhunu Maha Kataragama Devalaya is one of the most sacred multi-faith pilgrimage centers in South Asia. Revered by Hindus as Lord Murugan (Skanda), by Buddhists as Kataragama Deviyo, and by local Vedda and Muslim communities, it is celebrated in the 15th-century Tiruppugazh.\n\nInside the sanctum, the deity is represented not by an anthropomorphic idol but by a sacred Yantra covered by a curtain.",
+      "intresting_facts": "[\"The inner sanctum contains a sacred Yantra rather than a sculpted idol, unveiled only to the chief Kapurala priest.\", \"Draws thousands of Pada Yatra pilgrims who walk for weeks from Jaffna through Yala forests to reach the shrine.\"]",
+      "district": "Moneragala",
+      "state": "Uva Province",
+      "pincode": "91400",
+      "latitude": 6.4185071,
+      "longitude": 81.3332777,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kataragama_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Sri Lanka - Major Pilgrimage & Heritage Icons",
+      "category_color": "#0F766E",
+      "category_description": "Major sacred Hindu, Ramayana-circuit, and Buddhist pilgrimage landmarks in Sri Lanka outside the Pancha Ishwarams and Shakti Peetha listings—spanning Nallur Kandaswamy Kovil in Jaffna, the multi-faith forest shrine of Kataragama, Seetha Amman Temple in the central highlands, and the UNESCO World Heritage Temple of the Sacred Tooth Relic in Kandy.",
+      "category_believed_by": "Hindus, Buddhists, and pilgrims across Sri Lanka and South Asia",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Sri_Lanka",
+      "interesting_facts": [
+        "The inner sanctum contains a sacred Yantra rather than a sculpted idol, unveiled only to the chief Kapurala priest.",
+        "Draws thousands of Pada Yatra pilgrims who walk for weeks from Jaffna through Yala forests to reach the shrine."
+      ]
+    },
+    {
+      "temple_id": 979,
+      "temple_name": "Katas Raj Temples",
+      "temple_name_in_local_lang": "کٹاس راج مندر",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 106,
+      "description": "Situated in the Potohar plateau near Chakwal in Punjab, Pakistan, Katas Raj (Qila Katas) is a monumental complex of seven ancient Hindu temples—known as Satgraha—clustered around a sacred turquoise pond.\n\nAccording to the Mahabharata and Puranic lore, the pond was formed from Lord Shiva's tears of grief after the passing of Sati, and it is here that the Pandava brothers spent years in exile and Yudhishthira answered the Yaksha Prashna. Built largely between the 6th and 10th centuries under the Hindu Shahi dynasty, it also served as the observatory where Al-Biruni measured the Earth's circumference.",
+      "intresting_facts": "[\"Al-Biruni stayed at Katas Raj in the 11th century and used nearby Nandana to calculate the radius of the Earth.\", \"Tradition identifies the sacred pond as the site of the Mahabharata's famous Yaksha Prashna dialogue.\"]",
+      "district": "Chakwal",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 32.7239886,
+      "longitude": 72.9516435,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Katas_Raj_Temples",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "Al-Biruni stayed at Katas Raj in the 11th century and used nearby Nandana to calculate the radius of the Earth.",
+        "Tradition identifies the sacred pond as the site of the Mahabharata's famous Yaksha Prashna dialogue."
       ]
     },
     {
@@ -7655,6 +7844,34 @@
         "Affectionately revered as Komuravelli Mallanna across Telangana.",
         "Famous for its three-month annual Jatara beginning around Sankranti.",
         "Devotees offer 'Patnam' designs and Agnigundalu (fire-walking) rituals."
+      ]
+    },
+    {
+      "temple_id": 970,
+      "temple_name": "Koneswaram Temple (Pancha Ishwaram)",
+      "temple_name_in_local_lang": "திருக்கோணேச்சரம்",
+      "god_name": "Lord Konesar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 104,
+      "description": "Perched dramatically atop Swami Rock overlooking the Indian Ocean in Trincomalee, Koneswaram (Thirukoneswaram) is the easternmost of Sri Lanka's five Pancha Ishwarams. Known as the 'Temple of the Thousand Pillars' before its destruction by Portuguese forces in 1622, it is praised in the 7th-century Tamil Tevaram hymns of Saint Sambandar.\n\nAccording to tradition, King Ravana and Sage Agastya worshipped Lord Shiva here; a famous cleft in the cliff known as Ravana's Cleft is tied to this lore. The temple was reconstructed in the mid-20th century around the surviving Chola-era bronze and stone icons recovered from the surrounding grounds and sea.",
+      "intresting_facts": "[\"Original Chola-era bronze statues were buried by priests before the 1622 Portuguese demolition and rediscovered in 1950.\", \"Situated on Swami Rock, a sheer 400-foot promontory jutting into Trincomalee Bay.\", \"Celebrated in the 7th-century Tamil Shaiva canon Tevaram as one of two Tevaram Paadal Petra Sthalams in Sri Lanka.\"]",
+      "district": "Trincomalee",
+      "state": "Eastern Province",
+      "pincode": null,
+      "latitude": 8.5824436,
+      "longitude": 81.2453556,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Koneswaram_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pancha Ishwarams",
+      "category_color": "#0E7490",
+      "category_description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "category_believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams",
+      "interesting_facts": [
+        "Original Chola-era bronze statues were buried by priests before the 1622 Portuguese demolition and rediscovered in 1950.",
+        "Situated on Swami Rock, a sheer 400-foot promontory jutting into Trincomalee Bay.",
+        "Celebrated in the 7th-century Tamil Shaiva canon Tevaram as one of two Tevaram Paadal Petra Sthalams in Sri Lanka."
       ]
     },
     {
@@ -8333,6 +8550,33 @@
         "The temple floor plan is designed according to Vastu 'Sayanam' proportions, mapping the Mahadwar to the feet, the Sabhamandapa to the chest, and the sunken Garbhagriha to the head.",
         "Outside the temple stands a colossal 80-foot (25-meter) tall seated statue of Lord Shiva overlooking a landscaped garden and pond, visible from kilometers away.",
         "The identity of the canonical 'Nagesha in Darukavana' is traditionally debated across India, with Aundha Nagnath (Maharashtra) and Jageshwar (Uttarakhand) also claiming the title alongside Dwarka's Nageshwar."
+      ]
+    },
+    {
+      "temple_id": 975,
+      "temple_name": "Nallur Kandaswamy Kovil",
+      "temple_name_in_local_lang": "நல்லூர் கந்தசுவாமி கோவில்",
+      "god_name": "Lord Murugan (Kandaswamy)",
+      "primary_deity": "Lord Murugan",
+      "category_id": 105,
+      "description": "Nallur Kandaswamy Kovil in Jaffna is the most iconic and widely revered Murugan temple in Sri Lanka. Originally founded in 948 CE and later patronized as the royal temple of the Jaffna Kingdom by King Bhuvanekabahu (15th century), the present grand golden-gopuram structure was rebuilt in 1734.\n\nIts annual 25-day Nallur Festival (August–September) draws hundreds of thousands of devotees from across Sri Lanka and the global Tamil diaspora.",
+      "intresting_facts": "[\"Features an iconic golden-ochre Rajagopuram and strict traditional dress/discipline rules inside the sanctum.\", \"Hosts Sri Lanka's largest annual Hindu temple festival lasting 25 consecutive days.\"]",
+      "district": "Jaffna",
+      "state": "Northern Province",
+      "pincode": "40000",
+      "latitude": 9.6745617,
+      "longitude": 80.0294083,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nallur_Kandaswamy_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Sri Lanka - Major Pilgrimage & Heritage Icons",
+      "category_color": "#0F766E",
+      "category_description": "Major sacred Hindu, Ramayana-circuit, and Buddhist pilgrimage landmarks in Sri Lanka outside the Pancha Ishwarams and Shakti Peetha listings—spanning Nallur Kandaswamy Kovil in Jaffna, the multi-faith forest shrine of Kataragama, Seetha Amman Temple in the central highlands, and the UNESCO World Heritage Temple of the Sacred Tooth Relic in Kandy.",
+      "category_believed_by": "Hindus, Buddhists, and pilgrims across Sri Lanka and South Asia",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Sri_Lanka",
+      "interesting_facts": [
+        "Features an iconic golden-ochre Rajagopuram and strict traditional dress/discipline rules inside the sanctum.",
+        "Hosts Sri Lanka's largest annual Hindu temple festival lasting 25 consecutive days."
       ]
     },
     {
@@ -10749,6 +10993,33 @@
       ]
     },
     {
+      "temple_id": 987,
+      "temple_name": "Chandranath Temple",
+      "temple_name_in_local_lang": "চন্দ্রনাথ মন্দির",
+      "god_name": "Lord Chandranath (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 107,
+      "description": "Perched atop the 1,150-foot Chandranath Hill in Sitakunda, Chattogram, the Chandranath Temple is one of the most important Shaiva and Shakta pilgrimage sites in Bangladesh. Revered as a Shakti Peetha (Chattal Peetha, where Sati's right arm fell), the shrine is reached via a steep climb of more than 1,100 stone steps through lush hills.\n\nDuring Shivaratri, hundreds of thousands of pilgrims ascend the hill in one of Bangladesh's largest religious gatherings.",
+      "intresting_facts": "[\"Located at the highest peak of the Sitakunda hill range (~1,150 ft), overlooking the Bay of Bengal.\", \"Also venerated in Shakta tradition as the Chattal Shakti Peetha.\"]",
+      "district": "Chittagong District",
+      "state": "Chittagong Division",
+      "pincode": null,
+      "latitude": 22.3752075,
+      "longitude": 91.8348606,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Chandranath_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "category_color": "#059669",
+      "category_description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "category_believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh",
+      "interesting_facts": [
+        "Located at the highest peak of the Sitakunda hill range (~1,150 ft), overlooking the Bay of Bengal.",
+        "Also venerated in Shakta tradition as the Chattal Shakti Peetha."
+      ]
+    },
+    {
       "temple_id": 636,
       "temple_name": "Chilkur Balaji Temple",
       "temple_name_in_local_lang": "చిల్కూరు బాలాజీ దేవాలయం",
@@ -11144,6 +11415,33 @@
         "Located at the Triveni Sangamam of the Godavari, Pranahita, and subterranean Saraswati rivers in Telangana.",
         "Uniquely houses two Shiva Lingams on a single stone pedestal (Panivattam): Kaleshwara (Yama) and Mukteswara (Shiva).",
         "Revered as one of the three ancient Trilingas that gave the Telugu land ('Trilinga Desam') its name."
+      ]
+    },
+    {
+      "temple_id": 971,
+      "temple_name": "Ketheeswaram Temple",
+      "temple_name_in_local_lang": "திருக்கேதீச்சரம்",
+      "god_name": "Lord Ketheeswarar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 104,
+      "description": "Located near the ancient port city of Mantai in Mannar district, Thiruketheeswaram is the northwestern shrine among the Pancha Ishwarams of Sri Lanka. Along with Koneswaram, it is one of the two Sri Lankan Shiva temples immortalized in the Tevaram hymns by saints Sambandar and Sundarar.\n\nLegend links the shrine to Ketu (the descending lunar node), Maya (the celestial architect), and Mandodari. Destroyed during Portuguese rule in the 16th century, the temple was revived in the late 19th and 20th centuries and remains one of the premier Shaiva pilgrimage centers in northern Sri Lanka.",
+      "intresting_facts": "[\"Mentioned in the 7th-8th century Tevaram hymns alongside the ancient port of Mathottam (Mantai).\", \"Adjacent to the Palavi Theertham, a sacred tank where pilgrims perform ancestral rites.\"]",
+      "district": "Mannar",
+      "state": "Northern Province",
+      "pincode": null,
+      "latitude": 8.9809743,
+      "longitude": 79.9044149,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Ketheeswaram_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pancha Ishwarams",
+      "category_color": "#0E7490",
+      "category_description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "category_believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams",
+      "interesting_facts": [
+        "Mentioned in the 7th-8th century Tevaram hymns alongside the ancient port of Mathottam (Mantai).",
+        "Adjacent to the Palavi Theertham, a sacred tank where pilgrims perform ancestral rites."
       ]
     },
     {
@@ -11605,6 +11903,33 @@
       ]
     },
     {
+      "temple_id": 972,
+      "temple_name": "Munneswaram Temple",
+      "temple_name_in_local_lang": "முன்னேஸ்வரம்",
+      "god_name": "Lord Munneswarar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 104,
+      "description": "Located near Chilaw in Sri Lanka's North Western Province, Munneswaram is the westernmost of the Pancha Ishwarams. According to the Ramayana tradition, Lord Rama prayed to Lord Shiva here after defeating Ravana to absolve himself of Brahmahatya dosha, giving the place the name Munneswaram ('First Shiva Shrine').\n\nThe temple complex comprises five shrines including a central Shiva sanctum, a Buddhist vihara, and shrines to Ganesha, Kali, and Ayyanar, making it a unique multi-faith pilgrimage hub patronized by Sinhala and Tamil devotees alike.",
+      "intresting_facts": "[\"Tradition holds that Lord Rama stopped here on his return from Lanka to worship Shiva before returning to Ayodhya.\", \"Historically patronized by the Sinhalese kings of Kotte, including Parakramabahu VI and IX, as recorded in stone inscriptions.\"]",
+      "district": "Puttalam",
+      "state": "North Western Province",
+      "pincode": "61000",
+      "latitude": 7.5808513,
+      "longitude": 79.8170108,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Munneswaram_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pancha Ishwarams",
+      "category_color": "#0E7490",
+      "category_description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "category_believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams",
+      "interesting_facts": [
+        "Tradition holds that Lord Rama stopped here on his return from Lanka to worship Shiva before returning to Ayodhya.",
+        "Historically patronized by the Sinhalese kings of Kotte, including Parakramabahu VI and IX, as recorded in stone inscriptions."
+      ]
+    },
+    {
       "temple_id": 583,
       "temple_name": "Naganathaswamy Temple (Thirunageswaram)",
       "temple_name_in_local_lang": "திருநாகேஸ்வரம் நாகநாதசுவாமி கோவில்",
@@ -11630,6 +11955,33 @@
         "Eighth Navagraha temple, dedicated to Rahu (the North Lunar Node), depicted here with a human face alongside his consorts.",
         "Famous for the Abhishekam miracle where milk poured over the Rahu idol turns visibly blue.",
         "Also known as Shenbagaranyam and associated with serpent kings Adishesha, Takshaka, and Karkotaka."
+      ]
+    },
+    {
+      "temple_id": 973,
+      "temple_name": "Naguleswaram Temple",
+      "temple_name_in_local_lang": "நகுலேஸ்வரம்",
+      "god_name": "Lord Naguleswarar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 104,
+      "description": "Situated at Keerimalai on the northern coast of the Jaffna Peninsula, Naguleswaram is the northernmost of the Pancha Ishwarams. The adjacent Keerimalai freshwater mineral springs—separated from the sea by only a narrow stone wall—are famous for their curative waters and ancestral Adi Amavasai rituals.\n\nLegend tells of Sage Nagula Muni, who had the face of a mongoose ('keeri') and was cured after bathing in the sacred springs, naming both the town (Keerimalai) and the temple (Naguleswaram).",
+      "intresting_facts": "[\"The Keerimalai fresh mineral water springs sit immediately beside the salty Indian Ocean.\", \"Rebuilt in the 19th century by Sri Lankan reformer Arumuka Navalar after centuries of colonial-era ruin.\"]",
+      "district": "Jaffna",
+      "state": "Northern Province",
+      "pincode": null,
+      "latitude": 9.660599,
+      "longitude": 80.0117023,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Naguleswaram_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pancha Ishwarams",
+      "category_color": "#0E7490",
+      "category_description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "category_believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams",
+      "interesting_facts": [
+        "The Keerimalai fresh mineral water springs sit immediately beside the salty Indian Ocean.",
+        "Rebuilt in the 19th century by Sri Lankan reformer Arumuka Navalar after centuries of colonial-era ruin."
       ]
     },
     {
@@ -11835,6 +12187,33 @@
       ]
     },
     {
+      "temple_id": 989,
+      "temple_name": "Puthia Temple Complex",
+      "temple_name_in_local_lang": "পুঠিয়া মন্দির কমপ্লেক্স",
+      "god_name": "Lord Shiva, Govinda (Krishna) & Jagannath",
+      "primary_deity": "Lord Shiva",
+      "category_id": 107,
+      "description": "Located in Puthia Upazila of Rajshahi district, the Puthia Temple Complex boasts the largest concentration of historic Hindu temples in Bangladesh. Built between the 16th and 19th centuries by the Rajas of Puthia, the ensemble includes the grand five-spired Pancharatna Govinda Temple, the imposing Pancharatna Boro Shiva Temple (1823), and the Dol Mancha.\n\nIts architecture blends classical Bengal terracotta ornamentation with Jor-Bangla, Do-Chala, and Ratna styles.",
+      "intresting_facts": "[\"Contains the largest collection of surviving historic Hindu temples in Bangladesh within a single town.\", \"The 1823 Boro Shiva Temple is the largest Shiva temple in Bangladesh.\"]",
+      "district": "Rajshahi District",
+      "state": "Rajshahi Division",
+      "pincode": null,
+      "latitude": 24.3638464,
+      "longitude": 88.8366628,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Puthia_Temple_Complex",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "category_color": "#059669",
+      "category_description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "category_believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh",
+      "interesting_facts": [
+        "Contains the largest collection of surviving historic Hindu temples in Bangladesh within a single town.",
+        "The 1823 Boro Shiva Temple is the largest Shiva temple in Bangladesh."
+      ]
+    },
+    {
       "temple_id": 601,
       "temple_name": "Raghunathji Temple (Devprayag)",
       "temple_name_in_local_lang": "रघुनाथजी मंदिर, देवप्रयाग",
@@ -11919,6 +12298,33 @@
       ]
     },
     {
+      "temple_id": 980,
+      "temple_name": "Sadh Belo Temple",
+      "temple_name_in_local_lang": "ساڌ ٻيلو",
+      "god_name": "Baba Bankhandi Maharaj (Udasi / Shiva & Hanuman)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 106,
+      "description": "Located on Menak Parbat, a serene island in the Indus River near Sukkur, Sindh, Sadh Belo is the largest and most famous active Hindu temple complex in Pakistan's Sindh province. Founded in 1823 by Udasi saint Baba Bankhandi Maharaj, the island houses eight temples, a library, and richly carved marble pavilions.\n\nAccessible only by boat, it draws thousands of Sindhi Hindu devotees for annual festivals and saintly commemorations.",
+      "intresting_facts": "[\"Built entirely on a small river island in the middle of the Indus River.\", \"Features intricate white marble carvings and eight shrines within a single walled island compound.\"]",
+      "district": "Sukkur",
+      "state": "Sindh",
+      "pincode": null,
+      "latitude": 27.69375,
+      "longitude": 68.87876,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sadh_Belo",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "Built entirely on a small river island in the middle of the Indus River.",
+        "Features intricate white marble carvings and eight shrines within a single walled island compound."
+      ]
+    },
+    {
       "temple_id": 120,
       "temple_name": "Saptashrungi Temple",
       "temple_name_in_local_lang": "सप्तशृंगी देवी मंदिर",
@@ -11945,6 +12351,33 @@
         "Every Chaitra Purnima, a hereditary flag-bearer (Dhwajadhari) from the Gavli community scales the perilous vertical rock face barefoot at night without safety gear to hoist the ceremonial saffron flag atop the summit.",
         "Continuous ritual offerings over generations have coated the colossal living-rock idol in thick layers of luminous saffron-red sindoor (vermilion), draped daily in a nine-yard Paithani sari and traditional Maharashtrian nath nose ring.",
         "Along the mountain slopes sit ancient rock-cut water cisterns such as Suryakund and Kalikund alongside Shitakada, a dramatic sheer precipice steeped in regional ascetic lore."
+      ]
+    },
+    {
+      "temple_id": 977,
+      "temple_name": "Seetha Amman Temple",
+      "temple_name_in_local_lang": "சீதை அம்மன் கோவில்",
+      "god_name": "Goddess Sita (with Rama, Lakshmana, Hanuman)",
+      "primary_deity": "Goddess Sita",
+      "category_id": 105,
+      "description": "Situated in Seetha Eliya near Nuwara Eliya in Sri Lanka's central highlands, the Seetha Amman Temple is the foremost shrine on the island's Ramayana Trail. Tradition identifies the surrounding forest and stream as Ashoka Vatika, where Goddess Sita was held captive by Ravana.\n\nCircular depressions in the rocks beside the stream are revered by devotees as the footprints of Lord Hanuman's giant form.",
+      "intresting_facts": "[\"Built beside a mountain stream identified in local lore as the site where Sita bathed in Ashoka Vatika.\", \"Rock impressions along the stream bank are venerated as Hanuman's footprints.\"]",
+      "district": "Nuwara Eliya",
+      "state": "Central Province",
+      "pincode": null,
+      "latitude": 6.9332262,
+      "longitude": 80.8105012,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Seetha_Amman_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Sri Lanka - Major Pilgrimage & Heritage Icons",
+      "category_color": "#0F766E",
+      "category_description": "Major sacred Hindu, Ramayana-circuit, and Buddhist pilgrimage landmarks in Sri Lanka outside the Pancha Ishwarams and Shakti Peetha listings—spanning Nallur Kandaswamy Kovil in Jaffna, the multi-faith forest shrine of Kataragama, Seetha Amman Temple in the central highlands, and the UNESCO World Heritage Temple of the Sacred Tooth Relic in Kandy.",
+      "category_believed_by": "Hindus, Buddhists, and pilgrims across Sri Lanka and South Asia",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Sri_Lanka",
+      "interesting_facts": [
+        "Built beside a mountain stream identified in local lore as the site where Sita bathed in Ashoka Vatika.",
+        "Rock impressions along the stream bank are venerated as Hanuman's footprints."
       ]
     },
     {
@@ -12835,6 +13268,33 @@
       ]
     },
     {
+      "temple_id": 988,
+      "temple_name": "Adinath Temple, Maheshkhali",
+      "temple_name_in_local_lang": "আদিনাথ মন্দির, মহেশখালী",
+      "god_name": "Lord Adinath (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 107,
+      "description": "Situated atop Mainak Hill on Maheshkhali Island off the coast of Cox's Bazar, the Adinath Temple is a historic Shiva shrine overlooking the Bay of Bengal. Local legend connects Mainak Hill to the Ramayana and a local king named Nur Mohammad Sikdar who established the shrine in the 17th century after a dream.\n\nThe annual 15-day Adinath Mela during Falgun Shivaratri draws pilgrims from across Bangladesh and neighboring regions.",
+      "intresting_facts": "[\"Stands on Mainak Hill on Maheshkhali Island, Bangladesh's only hilly island.\", \"Shares the hilltop with a Buddhist pagoda, reflecting centuries of coastal religious coexistence.\"]",
+      "district": "Cox's Bazar District",
+      "state": "Chittagong Division",
+      "pincode": null,
+      "latitude": 21.5280655,
+      "longitude": 91.9748347,
+      "importance_rating": 6,
+      "wiki_link": "https://en.wikipedia.org/wiki/Adinath_Temple,_Maheshkhali",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "category_color": "#059669",
+      "category_description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "category_believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh",
+      "interesting_facts": [
+        "Stands on Mainak Hill on Maheshkhali Island, Bangladesh's only hilly island.",
+        "Shares the hilltop with a Buddhist pagoda, reflecting centuries of coastal religious coexistence."
+      ]
+    },
+    {
       "temple_id": 581,
       "temple_name": "Agneeswarar Temple (Kanjanur)",
       "temple_name_in_local_lang": "கஞ்சனூர் அக்னீஸ்வரர் கோவில்",
@@ -12860,6 +13320,33 @@
         "Sixth Navagraha temple, dedicated to Shukra (Venus), worshipped directly within the main Shiva Lingam.",
         "Uniquely houses no separate Shukra idol; Shiva himself embodies Shukra's grace here.",
         "Celebrated as the site where Lord Shiva performed his cosmic wedding vision for Sage Parashara."
+      ]
+    },
+    {
+      "temple_id": 982,
+      "temple_name": "Amb Temples",
+      "temple_name_in_local_lang": "امب مندر",
+      "god_name": "Lord Shiva / Hindu Shahi Deities",
+      "primary_deity": "Lord Shiva",
+      "category_id": 106,
+      "description": "Situated atop Sakesar hill in the Salt Range of Khushab district, Punjab, Pakistan, the Amb Temples (Amb Sharif) are a striking 7th–9th century CE temple complex built by the Hindu Shahi dynasty. Constructed of brick and mortar in the Kashmiri-Nagara style, the main three-storeyed shikhara rises roughly 15–20 meters above a high stone plinth.\n\nTogether with Kafir Kot and Katas Raj, Amb represents the pinnacle of surviving pre-Islamic temple architecture in Pakistan.",
+      "intresting_facts": "[\"Features rare three-storeyed brick shikhara architecture with trefoil Kashmiri arches in the Salt Range.\", \"Built by the Hindu Shahi rulers between the 7th and 9th centuries CE.\"]",
+      "district": "Khushab",
+      "state": "Punjab",
+      "pincode": null,
+      "latitude": 32.5806165,
+      "longitude": 72.1494918,
+      "importance_rating": 6,
+      "wiki_link": "https://en.wikipedia.org/wiki/Amb_Temples",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "Features rare three-storeyed brick shikhara architecture with trefoil Kashmiri arches in the Salt Range.",
+        "Built by the Hindu Shahi rulers between the 7th and 9th centuries CE."
       ]
     },
     {
@@ -13635,6 +14122,33 @@
       ]
     },
     {
+      "temple_id": 981,
+      "temple_name": "Panchmukhi Hanuman Mandir",
+      "temple_name_in_local_lang": "پنج مکھی ہنومان مندر",
+      "god_name": "Lord Panchmukhi Hanuman",
+      "primary_deity": "Lord Hanuman",
+      "category_id": 106,
+      "description": "Located in Soldier Bazaar, Karachi, the Sri Panchmukhi Hanuman Mandir is one of the oldest and most active Hindu temples in Pakistan. Reputed to be over 1,500 years old in local tradition (with the present structure rebuilt in 1882), its natural five-faced (Panchmukhi) Hanuman idol is believed to be swayambhu—excavated from the site itself.\n\nDevotees believe that performing 11 or 21 parikramas around the sanctum fulfills heartfelt prayers.",
+      "intresting_facts": "[\"One of the very few temples in the world housing a naturally formed five-faced (Panchmukhi) Hanuman murti.\", \"Remains a vibrant center of daily worship for Karachi's Hindu community.\"]",
+      "district": "Karachi City",
+      "state": "Sindh",
+      "pincode": "71000",
+      "latitude": 24.8765067,
+      "longitude": 67.0323602,
+      "importance_rating": 6,
+      "wiki_link": "https://en.wikipedia.org/wiki/Panchmukhi_Hanuman_Temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "category_color": "#047857",
+      "category_description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "category_believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan",
+      "interesting_facts": [
+        "One of the very few temples in the world housing a naturally formed five-faced (Panchmukhi) Hanuman murti.",
+        "Remains a vibrant center of daily worship for Karachi's Hindu community."
+      ]
+    },
+    {
       "temple_id": 211,
       "temple_name": "Panchsagar Varahi Devi Temple",
       "temple_name_in_local_lang": "माँ वाराही देवी मंदिर (देवीधुरा)",
@@ -13945,6 +14459,33 @@
         "Fourth Navagraha temple, dedicated to Budha (Mercury), symbolizing intellect, speech, and scholarship.",
         "Houses a famed fierce manifestation of Shiva called Aghoramurthy, revered as an ancient Adi Kashi.",
         "Contains three sacred temple tanks: Surya, Chandra, and Agni Theerthams."
+      ]
+    },
+    {
+      "temple_id": 974,
+      "temple_name": "Tondeswaram Temple",
+      "temple_name_in_local_lang": "தொண்டீஸ்வரம்",
+      "god_name": "Lord Tondeswarar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 104,
+      "description": "Located at Devinuwara (Dondra) near Matara at the southernmost tip of Sri Lanka, Tondeswaram (Tennavaram) is the southernmost of the Pancha Ishwarams. Once one of the wealthiest and grandest temple complexes on the island—famed for its copper-roofed gopuram visible to passing ships—it was destroyed by the Portuguese in 1588.\n\nKnown in Sinhala tradition as the Devinuwara Upulvan (Vishnu) Devalaya complex, the historic site preserves ancient stone pillars, a reconstructed Shiva shrine, and a vibrant Esala Perahera festival.",
+      "intresting_facts": "[\"Situated at Dondra Head, the southernmost point of Sri Lanka.\", \"Arab traveler Ibn Battuta and medieval Chinese records noted the temple's immense wealth and gilded/copper roofs prior to 1588.\"]",
+      "district": "Matara",
+      "state": "Southern Province",
+      "pincode": null,
+      "latitude": 5.927383,
+      "longitude": 80.5888911,
+      "importance_rating": 6,
+      "wiki_link": "https://en.wikipedia.org/wiki/Tenavaram_temple",
+      "created_at": "2026-12-18 18:21:13",
+      "category_name": "Pancha Ishwarams",
+      "category_color": "#0E7490",
+      "category_description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "category_believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams",
+      "interesting_facts": [
+        "Situated at Dondra Head, the southernmost point of Sri Lanka.",
+        "Arab traveler Ibn Battuta and medieval Chinese records noted the temple's immense wealth and gilded/copper roofs prior to 1588."
       ]
     },
     {
@@ -14953,6 +15494,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Umananda_Temple"
     },
     {
+      "category_id": 107,
+      "category_name": "Bangladesh - Major Pilgrimage & Heritage Icons",
+      "color_code": "#059669",
+      "description": "Foremost Hindu pilgrimage and architectural heritage temples in Bangladesh outside the 51 Shakti Peetha listings. Includes the 12th-century Dhakeshwari National Temple in Dhaka, the celebrated 18th-century terracotta Kantajew Temple in Dinajpur, the hilltop Chandranath and Adinath Shiva shrines of Chattogram and Maheshkhali, and the historic Puthia Temple Complex in Rajshahi.",
+      "believed_by": "Hindus of Bangladesh and Bengal heritage admirers",
+      "temple_count": 5,
+      "wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Bangladesh"
+    },
+    {
       "category_id": 71,
       "category_name": "Bihar - Architectural & Heritage Icons - unlisted",
       "color_code": "#3E2723",
@@ -15277,6 +15827,15 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
     },
     {
+      "category_id": 106,
+      "category_name": "Pakistan - Major Pilgrimage & Heritage Icons",
+      "color_code": "#047857",
+      "description": "Prominent ancient Hindu and Sikh sacred sites in Pakistan outside the Shakti Peetha listings. This collection includes the Mahabharata-linked Katas Raj Shiva complex and Hindu Shahi Amb Temples in Punjab's Salt Range, the Indus island shrine of Sadh Belo in Sukkur, the ancient Panchmukhi Hanuman Mandir in Karachi, and two of Sikhism's holiest shrines—Gurdwara Janam Asthan at Nankana Sahib and Gurdwara Darbar Sahib at Kartarpur.",
+      "believed_by": "Hindus, Sikhs, and heritage travelers across South Asia and globally",
+      "temple_count": 6,
+      "wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Pakistan"
+    },
+    {
       "category_id": 19,
       "category_name": "Panch Badri",
       "color_code": "#0277BD",
@@ -15338,6 +15897,15 @@
       "believed_by": "Hindus globally (especially Shaivites across Andhra Pradesh and Tamil Nadu)",
       "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Pancha_Bhoota_Sthalam"
+    },
+    {
+      "category_id": 104,
+      "category_name": "Pancha Ishwarams",
+      "color_code": "#0E7490",
+      "description": "The Pancha Ishwarams (Five Abodes of Shiva) are five ancient, coastal Hindu temples dedicated to Lord Shiva located around the perimeter of Sri Lanka. Revered for over two millennia, these shrines—Koneswaram (Trincomalee), Ketheeswaram (Mannar), Munneswaram (Chilaw), Naguleswaram (Keerimalai, Jaffna), and Tondeswaram (Devinuwara)—form a sacred protective mandala around the island.\n\nMentioned in classical Tamil Shaiva devotional literature (Tevaram) by saints Thirugnana Sambandar and Sundarar, as well as in the Skanda Purana and Ramayana traditions, the Pancha Ishwarams were major centers of Chola, Pandya, and Jaffna Kingdom patronage. Despite destruction during the 16th-century Portuguese colonial period, all five shrines were subsequently rebuilt and remain active centers of pilgrimage.",
+      "believed_by": "Hindus of Sri Lanka and Tamil Shaivites globally",
+      "temple_count": 5,
+      "wiki_link": "https://en.wikipedia.org/wiki/Pancha_Ishwarams"
     },
     {
       "category_id": 99,
@@ -15473,6 +16041,15 @@
       "believed_by": "Hindus of Sikkim and Himalayan pilgrims",
       "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple"
+    },
+    {
+      "category_id": 105,
+      "category_name": "Sri Lanka - Major Pilgrimage & Heritage Icons",
+      "color_code": "#0F766E",
+      "description": "Major sacred Hindu, Ramayana-circuit, and Buddhist pilgrimage landmarks in Sri Lanka outside the Pancha Ishwarams and Shakti Peetha listings—spanning Nallur Kandaswamy Kovil in Jaffna, the multi-faith forest shrine of Kataragama, Seetha Amman Temple in the central highlands, and the UNESCO World Heritage Temple of the Sacred Tooth Relic in Kandy.",
+      "believed_by": "Hindus, Buddhists, and pilgrims across Sri Lanka and South Asia",
+      "temple_count": 4,
+      "wiki_link": "https://en.wikipedia.org/wiki/Hinduism_in_Sri_Lanka"
     },
     {
       "category_id": 15,
