@@ -1,0 +1,331 @@
+{
+  "audit_metadata": {
+    "generated_at": "2026-12-18",
+    "source_db": "database/temples.db",
+    "db_temple_count": 438,
+    "discovery_method": "Reddit community recommendations (r/andhra_pradesh, r/telangana, r/hyderabad, r/karnataka, r/Bengaluru, r/kerala, r/thrissur, r/Odisha, r/maharashtra, r/gujarat, r/rajasthan, r/india_tourism, r/hinduism) cross-checked against temples.db",
+    "total_missing_identified": 31
+  },
+  "state_coverage_gaps": [
+    {
+      "state": "Andhra Pradesh",
+      "current_count": 31,
+      "missing_temples": [
+        {
+          "temple_name": "Sri Trikoteswara Swamy Temple (Kotappakonda)",
+          "district": "Palnadu",
+          "suggested_category": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Major hill shrine near Narasaraopet famous for Maha Shivaratri Prabha festival",
+          "source": "User + r/andhra_pradesh"
+        },
+        {
+          "temple_name": "Kadiri Sri Lakshmi Narasimha Swamy Temple",
+          "district": "Sri Sathya Sai",
+          "suggested_category": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Famous Swayambhu Narasimha shrine in Rayalaseema",
+          "source": "User + r/andhra_pradesh"
+        },
+        {
+          "temple_name": "Bhairavakona Rock-Cut Cave Temples",
+          "district": "Prakasam",
+          "suggested_category": "Andhra Pradesh - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "7th-8th century monolithic rock-cut Shiva cave temples in Nallamala Hills",
+          "source": "r/andhra_pradesh / r/india_tourism"
+        },
+        {
+          "temple_name": "Vontimitta Kodandarama Swamy Temple",
+          "district": "YSR Kadapa",
+          "suggested_category": "Andhra Pradesh - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "16th-century Vijayanagara architectural icon",
+          "source": "r/andhra_pradesh"
+        },
+        {
+          "temple_name": "Sri Padmavathi Ammavari Temple (Tiruchanur)",
+          "district": "Tirupati",
+          "suggested_category": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Goddess Lakshmi",
+          "significance": "Primary consort temple of Tirumala Venkateswara",
+          "source": "r/andhra_pradesh"
+        },
+        {
+          "temple_name": "Sri Govindaraja Swamy Temple (Tirupati)",
+          "district": "Tirupati",
+          "suggested_category": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Historic 12th-century temple in Tirupati town consecrated by Ramanujacharya",
+          "source": "r/andhra_pradesh"
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "current_count": 12,
+      "missing_temples": [
+        {
+          "temple_name": "Balkampet Yellamma Temple",
+          "district": "Hyderabad",
+          "suggested_category": "Telangana - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Goddess Parvati",
+          "significance": "Major Bonalu festival shrine in Hyderabad",
+          "source": "r/hyderabad"
+        },
+        {
+          "temple_name": "Peddamma Thalli Temple (Jubilee Hills)",
+          "district": "Hyderabad",
+          "suggested_category": "Telangana - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Goddess Durga",
+          "significance": "Revered regional goddess temple in Hyderabad",
+          "source": "r/hyderabad"
+        },
+        {
+          "temple_name": "Birla Mandir (Hyderabad)",
+          "district": "Hyderabad",
+          "suggested_category": "Telangana - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Iconic white marble hilltop temple overlooking Hussain Sagar",
+          "source": "r/hyderabad"
+        },
+        {
+          "temple_name": "Komuravelli Mallikarjuna Swamy Temple",
+          "district": "Siddipet",
+          "suggested_category": "Telangana - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Major folk-Shaivite pilgrimage center in Telangana",
+          "source": "r/telangana"
+        }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "current_count": 22,
+      "missing_temples": [
+        {
+          "temple_name": "Aihole Group of Monuments",
+          "district": "Bagalkot",
+          "suggested_category": "Karnataka - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Cradle of Indian Temple Architecture (100+ early Chalukyan temples)",
+          "source": "r/india / r/travel"
+        },
+        {
+          "temple_name": "Bhoganandeeshwara Temple (Nandi)",
+          "district": "Chikkaballapur",
+          "suggested_category": "Karnataka - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "9th-century stone temple complex at base of Nandi Hills",
+          "source": "r/Bengaluru"
+        },
+        {
+          "temple_name": "Veeranarayana Temple (Belavadi)",
+          "district": "Chikkamagaluru",
+          "suggested_category": "Karnataka - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Tri-kuta Hoysala soapstone masterpiece",
+          "source": "r/karnataka"
+        },
+        {
+          "temple_name": "Lakshmi Narasimha Temple (Nuggehalli)",
+          "district": "Hassan",
+          "suggested_category": "Karnataka - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "13th-century Hoysala temple celebrated for intricate carvings",
+          "source": "r/karnataka"
+        },
+        {
+          "temple_name": "Begur Panchalingeshwara Temple",
+          "district": "Bengaluru",
+          "suggested_category": "Karnataka - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "1,200-year-old Chola/Ganga era temple in Bengaluru",
+          "source": "r/Bengaluru"
+        }
+      ]
+    },
+    {
+      "state": "Keralam",
+      "current_count": 21,
+      "missing_temples": [
+        {
+          "temple_name": "Parassinikadavu Muthappan Temple",
+          "district": "Kannur",
+          "suggested_category": "Kerala - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Famous North Kerala shrine known for daily Theyyam performances",
+          "source": "r/kerala"
+        },
+        {
+          "temple_name": "Thirunelli Temple",
+          "district": "Wayanad",
+          "suggested_category": "Kerala - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Ancient forest shrine in Brahmagiri hills",
+          "source": "r/kerala"
+        },
+        {
+          "temple_name": "Azhimala Shiva Temple",
+          "district": "Thiruvananthapuram",
+          "suggested_category": "Kerala - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Cliffside coastal temple with 58-ft Gangadhareswara sculpture",
+          "source": "r/kerala"
+        },
+        {
+          "temple_name": "Avittathur Mahadeva Temple",
+          "district": "Thrissur",
+          "suggested_category": "Kerala - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Historic Thrissur Shiva temple with classical Kerala architecture",
+          "source": "r/thrissur"
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "current_count": 133,
+      "missing_temples": [
+        {
+          "temple_name": "Kailasanathar Temple (Kanchipuram)",
+          "district": "Kanchipuram",
+          "suggested_category": "Tamil Nadu - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Oldest surviving Pallava sandstone structure in Kanchipuram",
+          "source": "r/IncredibleIndia"
+        }
+      ]
+    },
+    {
+      "state": "Odisha",
+      "current_count": 9,
+      "missing_temples": [
+        {
+          "temple_name": "Chausathi Yogini Temple (Hirapur)",
+          "district": "Khordha",
+          "suggested_category": "Odisha - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Goddess Durga",
+          "significance": "9th-century hypaethral circular temple with 64 Yogini sculptures",
+          "source": "r/Odisha"
+        },
+        {
+          "temple_name": "Baitala Deula (Vaital Deul)",
+          "district": "Khordha",
+          "suggested_category": "Odisha - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Goddess Kali",
+          "significance": "8th-century Khakhara-order Chamunda temple in Bhubaneswar",
+          "source": "r/Odisha"
+        },
+        {
+          "temple_name": "Lakshmaneswar-Bharateswar-Shatrughneswar Group",
+          "district": "Khordha",
+          "suggested_category": "Odisha - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "6th-century earliest surviving Shiva temples in Bhubaneswar",
+          "source": "r/Odisha"
+        }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "current_count": 26,
+      "missing_temples": [
+        {
+          "temple_name": "Bhagwant Mandir (Barshi)",
+          "district": "Solapur",
+          "suggested_category": "Maharashtra - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Rare Hemadpanti-style temple dedicated to Lord Vishnu in Maharashtra",
+          "source": "r/maharashtra"
+        }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "current_count": 17,
+      "missing_temples": [
+        {
+          "temple_name": "Koteshwar Mahadev Mandir (Gandhinagar)",
+          "district": "Gandhinagar",
+          "suggested_category": "Gujarat - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Ancient serene Shiva temple on the Sabarmati riverfront",
+          "source": "r/gujarat"
+        }
+      ]
+    },
+    {
+      "state": "Rajasthan",
+      "current_count": 11,
+      "missing_temples": [
+        {
+          "temple_name": "Bhandasar Jain Temple",
+          "district": "Bikaner",
+          "suggested_category": "Rajasthan - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Jain Tirthankaras",
+          "significance": "15th-century temple famous for ghee-mixed mortar legend and frescoes",
+          "source": "r/rajasthan"
+        },
+        {
+          "temple_name": "Muchhala Mahavir Temple",
+          "district": "Pali",
+          "suggested_category": "Rajasthan - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Jain Tirthankaras",
+          "significance": "Aravalli hill Jain shrine famed for mustached Mahavira idol",
+          "source": "r/rajasthan"
+        }
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "current_count": 13,
+      "missing_temples": [
+        {
+          "temple_name": "Chaturbhuj Temple (Orchha)",
+          "district": "Niwari",
+          "suggested_category": "Madhya Pradesh - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Vishnu",
+          "significance": "Monumental Bundela-era temple with soaring spires",
+          "source": "r/India_Tourism"
+        }
+      ]
+    },
+    {
+      "state": "Himachal Pradesh",
+      "current_count": 8,
+      "missing_temples": [
+        {
+          "temple_name": "Bhimakali Temple (Sarahan)",
+          "district": "Shimla",
+          "suggested_category": "Himachal Pradesh - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Goddess Durga",
+          "significance": "Iconic Kath-Kuni / Indo-Tibetan wooden pagoda temple",
+          "source": "r/India_Tourism"
+        },
+        {
+          "temple_name": "Bijli Mahadev Temple",
+          "district": "Kullu",
+          "suggested_category": "Himachal Pradesh - Major Pilgrimage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Mountain-top Shiva shrine famous for lightning-strike legend",
+          "source": "r/India_Tourism"
+        }
+      ]
+    },
+    {
+      "state": "Assam",
+      "current_count": 2,
+      "missing_temples": [
+        {
+          "temple_name": "Sivasagar Sivadol / Joydol Temples",
+          "district": "Sivasagar",
+          "suggested_category": "Assam - Architectural & Heritage Icons - unlisted",
+          "primary_deity": "Lord Shiva",
+          "significance": "Ahom-era tank temples with unique dome-shaped architecture",
+          "source": "r/assam / r/india_tourism"
+        }
+      ]
+    }
+  ]
+}

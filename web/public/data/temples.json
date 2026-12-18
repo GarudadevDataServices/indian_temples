@@ -1426,6 +1426,34 @@
       ]
     },
     {
+      "temple_id": 876,
+      "temple_name": "Aihole Group of Monuments",
+      "temple_name_in_local_lang": "ಐಹೊಳೆ ದೇವಾಲಯ ಸಮೂಹ",
+      "god_name": "Lord Shiva, Vishnu, and Durga",
+      "primary_deity": "Lord Shiva",
+      "category_id": 38,
+      "description": "Known as the 'Cradle of Indian Temple Architecture', Aihole in Bagalkot district contains over 120 stone and cave temples built between the 4th and 12th centuries primarily under the Early Chalukyas. Iconic structures like the apsidal Durga Temple and Lad Khan Temple showcase pioneering experimentation in Hindu and Jain temple design.",
+      "intresting_facts": "[\"Celebrated as the 'Cradle of Indian Temple Architecture' with 120+ historic monuments.\", \"Features the apsidal Durga Temple modeled on Buddhist chaitya halls.\", \"Served as the architectural laboratory of the Early Western Chalukyas alongside Badami and Pattadakal.\"]",
+      "district": "Bagalkot",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 16.018889,
+      "longitude": 75.881944,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Aihole",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Karnataka - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1A237E",
+      "category_description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
+      "category_believed_by": "Hindus, Jains, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hampi",
+      "interesting_facts": [
+        "Celebrated as the 'Cradle of Indian Temple Architecture' with 120+ historic monuments.",
+        "Features the apsidal Durga Temple modeled on Buddhist chaitya halls.",
+        "Served as the architectural laboratory of the Early Western Chalukyas alongside Badami and Pattadakal."
+      ]
+    },
+    {
       "temple_id": 705,
       "temple_name": "Ambaji Temple (Banaskantha)",
       "temple_name_in_local_lang": "શ્રી અંબાજી માતા મંદિર, બનાસકાંઠા",
@@ -1594,6 +1622,34 @@
         "Global headquarters of the Ramakrishna Math and Ramakrishna Mission, founded by Swami Vivekananda in 1897.",
         "Consecrated in 1938 on the western bank of the Hooghly River across from Dakshineswar in Howrah.",
         "Uniquely fuses Hindu, Islamic, Christian, and Buddhist architectural motifs symbolizing harmony of all religions."
+      ]
+    },
+    {
+      "temple_id": 894,
+      "temple_name": "Bhimakali Temple (Sarahan)",
+      "temple_name_in_local_lang": "भीमाकाली मंदिर (सराहन)",
+      "god_name": "Goddess Bhimakali (Durga)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 60,
+      "description": "Located in Sarahan in Shimla district—historically the capital of the Bushahr kingdom—the Bhimakali Temple is a breathtaking example of Himachal's indigenous Kath-Kuni (interlocking wood-and-stone) pagoda architecture. Overlooking the Shrikhand Mahadev peaks, it is one of the foremost Shakti shrines of the Shimla hills.",
+      "intresting_facts": "[\"Masterpiece of traditional Kath-Kuni interlocking cedar-wood and stone architecture.\", \"Served as the royal tutelary temple of the former Bushahr princely state.\", \"Twin pagoda-style towers overlook the snow-clad Shrikhand Mahadev range.\"]",
+      "district": "Shimla",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 31.449431,
+      "longitude": 77.630869,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Bhimakali_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Himachal Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1B5E20",
+      "category_description": "Distinctive Kath-Kuni timber and classical Nagara mountain temples in Himachal Pradesh.",
+      "category_believed_by": "Hindus and Himalayan heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple",
+      "interesting_facts": [
+        "Masterpiece of traditional Kath-Kuni interlocking cedar-wood and stone architecture.",
+        "Served as the royal tutelary temple of the former Bushahr princely state.",
+        "Twin pagoda-style towers overlook the snow-clad Shrikhand Mahadev range."
       ]
     },
     {
@@ -2588,6 +2644,34 @@
       ]
     },
     {
+      "temple_id": 885,
+      "temple_name": "Kailasanathar Temple (Kanchipuram)",
+      "temple_name_in_local_lang": "காஞ்சி கைலாசநாதர் கோவில்",
+      "god_name": "Lord Shiva (Kailasanathar)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 40,
+      "description": "Built between 685 and 705 CE by Pallava King Narasimhavarman II (Rajasimha), the Kailasanathar Temple is the oldest surviving structural stone temple in Kanchipuram. Famous for its golden-hued sandstone, 58 miniature circumambulatory shrines, and early Dravidian vimana, it directly inspired the Brihadeeswarar Temple at Thanjavur.",
+      "intresting_facts": "[\"Oldest surviving structural sandstone temple in Kanchipuram, built c. 700 CE by Rajasimha Pallava.\", \"Surrounded by 58 small cloister shrines depicting early Shaivite iconography and remnant murals.\", \"Served as the architectural prototype for later Chola grand temples.\"]",
+      "district": "Kanchipuram",
+      "state": "Tamil Nadu",
+      "pincode": null,
+      "latitude": 12.842306,
+      "longitude": 79.689667,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Kanchipuram",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Tamil Nadu - Architectural & Heritage Icons - unlisted",
+      "category_color": "#B71C1C",
+      "category_description": "UNESCO World Heritage Great Living Chola Temples and Pallava rock-cut/structural marvels in Tamil Nadu not already listed in scriptural circuits.",
+      "category_believed_by": "Hindus and global architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples",
+      "interesting_facts": [
+        "Oldest surviving structural sandstone temple in Kanchipuram, built c. 700 CE by Rajasimha Pallava.",
+        "Surrounded by 58 small cloister shrines depicting early Shaivite iconography and remnant murals.",
+        "Served as the architectural prototype for later Chola grand temples."
+      ]
+    },
+    {
       "temple_id": 696,
       "temple_name": "Kainchi Dham (Neem Karoli Baba)",
       "temple_name_in_local_lang": "कैंची धाम (नीम करोली बाबा आश्रम), नैनीताल",
@@ -3387,6 +3471,34 @@
       ]
     },
     {
+      "temple_id": 881,
+      "temple_name": "Parassinikadavu Muthappan Temple",
+      "temple_name_in_local_lang": "പറശ്ശിനിക്കടവ് മുത്തപ്പൻ ക്ഷേത്രം",
+      "god_name": "Sri Muthappan (Shiva & Vishnu)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 35,
+      "description": "Standing on the banks of the Valapattanam River in Kannur district, Parassinikadavu Muthappan Temple is one of North Kerala's most distinctive pilgrimage centers. Famous for its daily Muthappan Theyyam ritual performances, inclusive entry for all visitors regardless of caste or creed, and free meals, it embodies Kerala's living folk-Shaivite heritage.",
+      "intresting_facts": "[\"Known for daily live Theyyam performances (Vellattam and Thiruvappana).\", \"Welcomes devotees of all backgrounds and offers free Annadanam throughout the day.\", \"Uniquely, dogs are considered sacred companions of Sri Muthappan inside the temple precincts.\"]",
+      "district": "Kannur",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 11.983023,
+      "longitude": 75.401433,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Parassinikadavu_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Kerala - Major Pilgrimage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Major living Hindu pilgrimage shrines in Kerala outside the 108 Divya Desams, including Sabarimala, Guruvayur, and iconic Bhagavathy temples.",
+      "category_believed_by": "Hindus of Kerala and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Kerala",
+      "interesting_facts": [
+        "Known for daily live Theyyam performances (Vellattam and Thiruvappana).",
+        "Welcomes devotees of all backgrounds and offers free Annadanam throughout the day.",
+        "Uniquely, dogs are considered sacred companions of Sri Muthappan inside the temple precincts."
+      ]
+    },
+    {
       "temple_id": 380,
       "temple_name": "Parimala Raganatha Perumal Temple",
       "temple_name_in_local_lang": "பரிமள ரங்கநாதப் பெருமாள் திருக்கோயில் (திருஇந்தளூர்)",
@@ -3896,6 +4008,34 @@
         "The name Oppiliappan carries a dual meaning in Tamil: 'Oppu Illai Appan' signifies the Lord without an equal, while 'Uppiliappan' colloquially refers to the Lord who consumes unsalted offerings.",
         "Oppiliappan is traditionally regarded as the elder brother of Lord Venkateswara of Tirupati, and devotees unable to travel to Tirumala are permitted by custom to fulfill their tonsure and hundi vows at this shrine.",
         "Unlike most Divya Desams where the main tank cannot be bathed in after sunset, the temple's Ahoraathra Pushkarani derives its name from 'Ahas' (day) and 'Rathri' (night), allowing ritual baths at any hour."
+      ]
+    },
+    {
+      "temple_id": 870,
+      "temple_name": "Sri Padmavathi Ammavari Temple (Tiruchanur)",
+      "temple_name_in_local_lang": "శ్రీ పద్మావతి అమ్మవారి దేవాలయం (తిరుచానూరు)",
+      "god_name": "Goddess Padmavathi (Lakshmi)",
+      "primary_deity": "Goddess Lakshmi",
+      "category_id": 31,
+      "description": "Situated in Tiruchanur (Alamelumangapuram) near Tirupati, this celebrated temple is dedicated to Goddess Padmavathi, the divine consort of Lord Venkateswara. According to tradition, a pilgrimage to Tirumala is considered complete only after offering prayers at Tiruchanur.",
+      "intresting_facts": "[\"Dedicated to Goddess Padmavathi, consort of Lord Venkateswara of Tirumala.\", \"Home to the sacred Padma Pushkarini tank where the Goddess is believed to have manifested on a golden lotus.\", \"Famous for its annual Karthika Brahmotsavam culminating in Panchami Theertham.\"]",
+      "district": "Tirupati",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 13.607806,
+      "longitude": 79.450111,
+      "importance_rating": 9,
+      "wiki_link": "https://en.wikipedia.org/wiki/Padmavati_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#E65100",
+      "category_description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh",
+      "interesting_facts": [
+        "Dedicated to Goddess Padmavathi, consort of Lord Venkateswara of Tirumala.",
+        "Home to the sacred Padma Pushkarini tank where the Goddess is believed to have manifested on a golden lotus.",
+        "Famous for its annual Karthika Brahmotsavam culminating in Panchami Theertham."
       ]
     },
     {
@@ -5071,6 +5211,34 @@
       ]
     },
     {
+      "temple_id": 883,
+      "temple_name": "Azhimala Shiva Temple",
+      "temple_name_in_local_lang": "ആഴിമല ശിവക്ഷേത്രം",
+      "god_name": "Lord Shiva (Gangadhareswara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 36,
+      "description": "Perched dramatically on a rocky cliff overlooking the Arabian Sea near Vizhinjam in Thiruvananthapuram, Azhimala Shiva Temple is renowned for its monumental 58-foot-tall concrete sculpture of Lord Shiva in Gangadhareswara form. Below the statue lies a meditation cave overlooking the crashing waves.",
+      "intresting_facts": "[\"Features a 58-foot-tall Gangadhareswara Shiva statue—one of Kerala's tallest Shiva sculptures.\", \"Dramatically positioned on a coastal cliff overlooking the Arabian Sea.\", \"Houses a 3,500-sq-ft meditation cave beneath the sculpture.\"]",
+      "district": "Thiruvananthapuram",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 8.375605,
+      "longitude": 77.011076,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Azhimala",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Kerala - Architectural & Heritage Icons - unlisted",
+      "category_color": "#004D40",
+      "category_description": "Classical Kerala-style timber, mural, and heritage Shiva sanctuaries in Kerala not listed in scriptural circuits.",
+      "category_believed_by": "Hindus of Kerala and architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple",
+      "interesting_facts": [
+        "Features a 58-foot-tall Gangadhareswara Shiva statue—one of Kerala's tallest Shiva sculptures.",
+        "Dramatically positioned on a coastal cliff overlooking the Arabian Sea.",
+        "Houses a 3,500-sq-ft meditation cave beneath the sculpture."
+      ]
+    },
+    {
       "temple_id": 662,
       "temple_name": "Badami Cave Temples",
       "temple_name_in_local_lang": "ಬಾದಾಮಿ ಗುಹಾಂತರ ದೇವಾಲಯಗಳು",
@@ -5127,6 +5295,90 @@
       ]
     },
     {
+      "temple_id": 887,
+      "temple_name": "Baitala Deula (Vaital Deul)",
+      "temple_name_in_local_lang": "ବୈତାଳ ଦେଉଳ",
+      "god_name": "Goddess Chamunda",
+      "primary_deity": "Goddess Kali",
+      "category_id": 72,
+      "description": "Dating to the late 8th century CE in Old Town Bhubaneswar, Baitala Deula is a striking departure from the standard curvilinear Kalinga rekha-deul tower. Its elongated barrel-vaulted 'khakhara' roof—resembling South Indian gopurams—and intense Chamunda sanctum make it an architectural gem of early Odisha.",
+      "intresting_facts": "[\"Iconic 8th-century example of the rare 'Khakhara' (wagon-vaulted) Kalinga temple order.\", \"Dedicated to Goddess Chamunda, reflecting early Tantric Shaktism in Bhubaneswar.\", \"Features exquisitely carved chaitya-arch motifs and Nataraja reliefs.\"]",
+      "district": "Khordha",
+      "state": "Odisha",
+      "pincode": null,
+      "latitude": 20.242429,
+      "longitude": 85.832323,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Baitala_Deula",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "Iconic 8th-century example of the rare 'Khakhara' (wagon-vaulted) Kalinga temple order.",
+        "Dedicated to Goddess Chamunda, reflecting early Tantric Shaktism in Bhubaneswar.",
+        "Features exquisitely carved chaitya-arch motifs and Nataraja reliefs."
+      ]
+    },
+    {
+      "temple_id": 872,
+      "temple_name": "Balkampet Yellamma Temple",
+      "temple_name_in_local_lang": "బల్కంపేట ఎల్లమ్మ దేవాలయం",
+      "god_name": "Goddess Yellamma (Renuka)",
+      "primary_deity": "Goddess Parvati",
+      "category_id": 33,
+      "description": "Situated in Balkampet, Hyderabad, this deeply revered folk-Shakta temple houses a Swayambhu idol of Goddess Yellamma positioned below ground level. It is one of the primary centers of Hyderabad's vibrant Bonalu festival and Yellamma Kalyanam.",
+      "intresting_facts": "[\"The Swayambhu idol is enshrined nearly 10 feet below ground level with continuous natural spring water.\", \"Central hub for Hyderabad's annual Ashada Masam Bonalu celebrations.\", \"Draws lakhs of devotees during the annual Yellamma Kalyanam festival.\"]",
+      "district": "Hyderabad",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 17.4475,
+      "longitude": 78.4491,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Balkampet_Yellamma_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Telangana - Major Pilgrimage Icons - unlisted",
+      "category_color": "#AD1457",
+      "category_description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Telangana and South India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana",
+      "interesting_facts": [
+        "The Swayambhu idol is enshrined nearly 10 feet below ground level with continuous natural spring water.",
+        "Central hub for Hyderabad's annual Ashada Masam Bonalu celebrations.",
+        "Draws lakhs of devotees during the annual Yellamma Kalyanam festival."
+      ]
+    },
+    {
+      "temple_id": 880,
+      "temple_name": "Begur Panchalingeshwara Temple",
+      "temple_name_in_local_lang": "ಬೇಗೂರು ಪಂಚಲಿಂಗೇಶ್ವರ ದೇವಾಲಯ",
+      "god_name": "Lord Shiva (Nageshwara & Panchalingas)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 38,
+      "description": "Situated in Begur on the southern outskirts of Bengaluru, this 9th-century Western Ganga and Chola-era complex houses five Shiva lingas in a tranquil stone courtyard. The temple is historically famous for the 890 CE Begur stone inscription, which contains the earliest known mention of the name 'Bengaluru'.",
+      "intresting_facts": "[\"Contains the 890 CE Old Kannada inscription bearing the earliest recorded mention of 'Bengaluru'.\", \"Built by the Western Ganga dynasty and later expanded under the Cholas.\", \"Houses five distinct Shiva shrines (Panchalingas) inside a heritage granite complex.\"]",
+      "district": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 12.8767,
+      "longitude": 77.6267,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nageshwara_Temple,_Begur",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Karnataka - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1A237E",
+      "category_description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
+      "category_believed_by": "Hindus, Jains, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hampi",
+      "interesting_facts": [
+        "Contains the 890 CE Old Kannada inscription bearing the earliest recorded mention of 'Bengaluru'.",
+        "Built by the Western Ganga dynasty and later expanded under the Cholas.",
+        "Houses five distinct Shiva shrines (Panchalingas) inside a heritage granite complex."
+      ]
+    },
+    {
       "temple_id": 125,
       "temple_name": "Bhagavathy Amman Temple (Kanyakumari)",
       "temple_name_in_local_lang": "பகவதி அம்மன் கோவில்",
@@ -5153,6 +5405,34 @@
         "In December 1892, Swami Vivekananda prayed inside this shrine before swimming across shark-infested waters to the offshore Sri Pada Parai rock (bearing the Goddess's footprint) to meditate for three days prior to his Chicago address.",
         "On Chitra Pournami (the April-May full moon), spectators near the temple shore can witness the rare celestial phenomenon of the sun setting in the Arabian Sea simultaneously as the full moon rises over the Bay of Bengal.",
         "Multi-colored sands along Kanyakumari's beach are explained in local folklore as uncooked wedding rice and grains left over when Goddess Kumari's marriage to Lord Shiva was halted at dawn, turning eternally into stone."
+      ]
+    },
+    {
+      "temple_id": 868,
+      "temple_name": "Bhairavakona Rock-Cut Cave Temples",
+      "temple_name_in_local_lang": "భైరవకోన గుహాలయాలు",
+      "god_name": "Lord Shiva (Kala Bhairava)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 32,
+      "description": "Tucked deep inside the Nallamala forest hills of Prakasam district, Bhairavakona is a remarkable 7th–8th century rock-cut cave temple complex carved out of a single monolithic hill. Featuring eight cave shrines dedicated to Lord Shiva alongside a natural waterfall, the site showcases early Pallava and Chalukyan rock-cut artistry.",
+      "intresting_facts": "[\"Houses eight rock-cut Shiva cave temples sculpted from a single monolithic hill.\", \"Dated to the 7th–8th century CE, reflecting early Pallava-Chalukya cave architecture.\", \"Moonlight illuminates Goddess Parvati's idol inside the sanctum on Karthika Pournami.\"]",
+      "district": "Prakasam",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 15.088595,
+      "longitude": 79.201737,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Bhairavakona",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#BF360C",
+      "category_description": "Monumental Vijayanagara, Chalukya, and Kalinga architectural and heritage temples in Andhra Pradesh not already listed in scriptural circuits.",
+      "category_believed_by": "Hindus and cultural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lepakshi",
+      "interesting_facts": [
+        "Houses eight rock-cut Shiva cave temples sculpted from a single monolithic hill.",
+        "Dated to the 7th–8th century CE, reflecting early Pallava-Chalukya cave architecture.",
+        "Moonlight illuminates Goddess Parvati's idol inside the sanctum on Karthika Pournami."
       ]
     },
     {
@@ -5214,6 +5494,62 @@
       ]
     },
     {
+      "temple_id": 891,
+      "temple_name": "Bhandasar Jain Temple",
+      "temple_name_in_local_lang": "भांडासर जैन मंदिर",
+      "god_name": "Lord Sumatinatha (5th Tirthankara)",
+      "primary_deity": "Jain Tirthankaras",
+      "category_id": 64,
+      "description": "Built in the 15th century by Jain merchant Bhandasa Oswal in Bikaner, Bhandasar Jain Temple is dedicated to Sumatinatha, the 5th Tirthankara. Famous for its vibrant gold-leaf frescoes and red sandstone pillars, local legend holds that 40,000 kg of pure ghee was used instead of water to mix the foundation mortar during a severe drought.",
+      "intresting_facts": "[\"Legend states 40,000 kg of pure ghee was used in its foundation mortar during a 15th-century drought.\", \"Renowned for its vibrant Usta-style gold-leaf frescoes and mirror work.\", \"Three-storied structure offering panoramic views over Bikaner's old city.\"]",
+      "district": "Bikaner",
+      "state": "Rajasthan",
+      "pincode": null,
+      "latitude": 28.004778,
+      "longitude": 73.300778,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Bhandasar_Jain_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Rajasthan - Architectural & Heritage Icons - unlisted",
+      "category_color": "#BF360C",
+      "category_description": "World-renowned marble Jain temples and medieval Mewar Shaiva heritage shrines in Rajasthan.",
+      "category_believed_by": "Jains, Hindus, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+      "interesting_facts": [
+        "Legend states 40,000 kg of pure ghee was used in its foundation mortar during a 15th-century drought.",
+        "Renowned for its vibrant Usta-style gold-leaf frescoes and mirror work.",
+        "Three-storied structure offering panoramic views over Bikaner's old city."
+      ]
+    },
+    {
+      "temple_id": 877,
+      "temple_name": "Bhoganandeeshwara Temple (Nandi)",
+      "temple_name_in_local_lang": "ಭೋಗನಂದೀಶ್ವರ ದೇವಾಲಯ",
+      "god_name": "Lord Shiva (Bhoganandeeshwara & Arunachaleswara)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 38,
+      "description": "Located at the base of Nandi Hills in Chikkaballapur district, the 9th-century Bhoganandeeshwara Temple complex is one of Karnataka's oldest and finest surviving stone temples. Expanded by the Bana, Chola, Hoysala, and Vijayanagara dynasties, it features twin sanctums, exquisite perforated stone screens, and a grand Kalyani stepwell.",
+      "intresting_facts": "[\"Dates back to the 9th century with contributions from five major South Indian dynasties.\", \"Features twin main shrines—Bhoganandeeshwara and Arunachaleswara—within one courtyard.\", \"Renowned for its ornate stepped temple tank (Shringi Teertha) and finely carved pillars.\"]",
+      "district": "Chikkaballapur",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.3868,
+      "longitude": 77.698,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Bhoganandishwara_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Karnataka - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1A237E",
+      "category_description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
+      "category_believed_by": "Hindus, Jains, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hampi",
+      "interesting_facts": [
+        "Dates back to the 9th century with contributions from five major South Indian dynasties.",
+        "Features twin main shrines—Bhoganandeeshwara and Arunachaleswara—within one courtyard.",
+        "Renowned for its ornate stepped temple tank (Shringi Teertha) and finely carved pillars."
+      ]
+    },
+    {
       "temple_id": 714,
       "temple_name": "Bhojeshwar Mahadev Temple (Bhojpur)",
       "temple_name_in_local_lang": "भोजेश्वर महादेव मंदिर, भोजपुर",
@@ -5270,6 +5606,34 @@
       ]
     },
     {
+      "temple_id": 895,
+      "temple_name": "Bijli Mahadev Temple",
+      "temple_name_in_local_lang": "बिजली महादेव मंदिर",
+      "god_name": "Lord Shiva (Bijli Mahadev)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 59,
+      "description": "Perched at 2,460 meters atop a ridge overlooking the Kullu and Parvati valleys, Bijli Mahadev is one of Himachal Pradesh's most famous mountain Shiva shrines. According to tradition, lightning strikes the tall wooden staff and Shiva linga every few years, shattering the linga, which the priest then restores using butter and sattu.",
+      "intresting_facts": "[\"Named 'Bijli Mahadev' because lightning periodically strikes the temple's 60-ft wooden staff.\", \"Priests rejoin the shattered Shiva linga using fresh butter and roasted gram flour.\", \"Commands sweeping 360-degree views of Kullu, Beas, and Parvati valleys.\"]",
+      "district": "Kullu",
+      "state": "Himachal Pradesh",
+      "pincode": null,
+      "latitude": 31.938888,
+      "longitude": 77.147064,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Bijli_Mahadev",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Himachal Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#2E7D32",
+      "category_description": "Major Himalayan Devi and Hanuman pilgrimage centers in Himachal Pradesh outside existing Shakti Peethas.",
+      "category_believed_by": "Hindus of Himachal Pradesh and North India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Chintpurni",
+      "interesting_facts": [
+        "Named 'Bijli Mahadev' because lightning periodically strikes the temple's 60-ft wooden staff.",
+        "Priests rejoin the shattered Shiva linga using fresh butter and roasted gram flour.",
+        "Commands sweeping 360-degree views of Kullu, Beas, and Parvati valleys."
+      ]
+    },
+    {
       "temple_id": 115,
       "temple_name": "Biraja Temple",
       "temple_name_in_local_lang": "ବିରଜା ମନ୍ଦିର",
@@ -5296,6 +5660,34 @@
         "The Goddess's carved crown uniquely bears the sacred emblems of Lord Ganesha, a crescent moon, and a Shiva lingam together, symbolizing the indivisible unity of Shiva and Shakti.",
         "Biraja Temple is the only Shakti Peetha in India where the Goddess's movable idol embarks on a nine-day chariot festival (Simhadhwaja Ratha Yatra), circling the temple compound throughout Navratri.",
         "On Triveni Amavasya in the month of Magha—celebrated as Biraja's birthday from Lord Brahma's sacrificial fire—the warrior Goddess is dressed in yellow garments like Savitri and worshipped exclusively with Vedic Gayatri mantras."
+      ]
+    },
+    {
+      "temple_id": 874,
+      "temple_name": "Birla Mandir (Hyderabad)",
+      "temple_name_in_local_lang": "బిర్లా మందిర్, హైదరాబాద్",
+      "god_name": "Lord Venkateswara",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 34,
+      "description": "Crowning the 280-foot-high Naubath Pahad hillock overlooking Hussain Sagar lake in Hyderabad, Birla Mandir is built entirely from 2,000 tons of pure white Rajasthani Makrana marble. Blending South Indian, Utkala, and Rajasthani architectural styles, it is one of Hyderabad's most iconic landmarks.",
+      "intresting_facts": "[\"Constructed from 2,000 tons of white marble brought from Rajasthan.\", \"Blends Dravidian, Rajasthani, and Utkala temple architectural traditions.\", \"Offers panoramic views of Hussain Sagar lake and the twin cities.\"]",
+      "district": "Hyderabad",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 17.406188,
+      "longitude": 78.469063,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Telangana - Architectural & Heritage Icons - unlisted",
+      "category_color": "#880E4F",
+      "category_description": "Kakatiya-era UNESCO and monumental stone heritage temples in Telangana not listed under scriptural circuits.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+      "interesting_facts": [
+        "Constructed from 2,000 tons of white marble brought from Rajasthan.",
+        "Blends Dravidian, Rajasthani, and Utkala temple architectural traditions.",
+        "Offers panoramic views of Hussain Sagar lake and the twin cities."
       ]
     },
     {
@@ -5383,6 +5775,34 @@
       ]
     },
     {
+      "temple_id": 893,
+      "temple_name": "Chaturbhuj Temple (Orchha)",
+      "temple_name_in_local_lang": "चतुर्भुज मंदिर (ओरछा)",
+      "god_name": "Lord Vishnu (Chaturbhuj)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 68,
+      "description": "Soaring above the medieval town of Orchha in Niwari district, the 16th-century Chaturbhuj Temple was built by Bundela Rajput ruler Madhukar Shah and Vir Singh Deo on a massive stone platform. Blending fortress, palace, and temple architecture, its towering spires are among the tallest historic temple structures in central India.",
+      "intresting_facts": "[\"Originally built to enshrine the Ram Raja idol before it remained in the adjacent palace.\", \"Combines Hindu temple spires with Bundela palace-fortress vaults and lofty arches.\", \"Stands on a towering 4.5-meter-high stone plinth overlooking Orchha.\"]",
+      "district": "Niwari",
+      "state": "Madhya Pradesh",
+      "pincode": null,
+      "latitude": 25.3501,
+      "longitude": 78.6398,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Chaturbhuj_Temple,_Orchha",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Madhya Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#4A148C",
+      "category_description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
+      "category_believed_by": "Hindus and global architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+      "interesting_facts": [
+        "Originally built to enshrine the Ram Raja idol before it remained in the adjacent palace.",
+        "Combines Hindu temple spires with Bundela palace-fortress vaults and lofty arches.",
+        "Stands on a towering 4.5-meter-high stone plinth overlooking Orchha."
+      ]
+    },
+    {
       "temple_id": 749,
       "temple_name": "Chaturdasha Devata Temple (Agartala)",
       "temple_name_in_local_lang": "চতুর্দশ দেবতা মন্দির, আগরতলা",
@@ -5408,6 +5828,34 @@
         "Located at Old Agartala (Khayerpur) in West Tripura; built in 1761 CE by Manikya King Krishna Manikya.",
         "Houses the sacred metallic heads of Tripura's fourteen ancestral guardian deities ('Chaturdasha Devata').",
         "Focal point of Kharchi Puja—Tripura's week-long premier state festival held every July."
+      ]
+    },
+    {
+      "temple_id": 886,
+      "temple_name": "Chausathi Yogini Temple (Hirapur)",
+      "temple_name_in_local_lang": "ଚଉଷଠି ଯୋଗିନୀ ମନ୍ଦିର (ହୀରାପୁର)",
+      "god_name": "Goddess Mahamaya & 64 Yoginis",
+      "primary_deity": "Goddess Durga",
+      "category_id": 72,
+      "description": "Situated in Hirapur village on the outskirts of Bhubaneswar, this 9th-century Bhaumakara-era shrine is one of the rarest surviving hypaethral (roofless circular) Yogini temples in India. Its inner sandstone wall holds 64 exquisitely carved chlorite-stone Yogini images surrounding a central Chandi mandapa.",
+      "intresting_facts": "[\"One of only a handful of surviving circular, open-to-sky (hypaethral) Yogini temples in India.\", \"Houses 64 finely carved black chlorite Yogini sculptures from the 9th century CE.\", \"Built during the Bhaumakara dynasty, reflecting Tantric Shakta traditions.\"]",
+      "district": "Khordha",
+      "state": "Odisha",
+      "pincode": null,
+      "latitude": 20.226515,
+      "longitude": 85.875595,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Hirapur",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "One of only a handful of surviving circular, open-to-sky (hypaethral) Yogini temples in India.",
+        "Houses 64 finely carved black chlorite Yogini sculptures from the 9th century CE.",
+        "Built during the Bhaumakara dynasty, reflecting Tantric Shakta traditions."
       ]
     },
     {
@@ -6006,6 +6454,34 @@
       ]
     },
     {
+      "temple_id": 867,
+      "temple_name": "Kadiri Sri Lakshmi Narasimha Swamy Temple",
+      "temple_name_in_local_lang": "శ్రీ ఖాద్రి లక్ష్మీ నరసింహ స్వామి దేవాలయం",
+      "god_name": "Lord Lakshmi Narasimha Swamy",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 31,
+      "description": "Located in Kadiri of Sri Sathya Sai district in Rayalaseema, this ancient Vaishnavite shrine enshrines a Swayambhu (self-manifested) idol of Lord Narasimha said to have emerged from the roots of a Khadri (Indian mulberry) tree. The temple is renowned for its Vijayanagara-era gopurams, grand Brahmotsavams, and the mysterious sweating phenomenon observed on the Utsava idol during Abhishekam.",
+      "intresting_facts": "[\"Enshrines a Swayambhu idol of Lord Narasimha believed to have emerged from a Khadri tree.\", \"Notable for the Vijayanagara-style architecture and towering Rajagopuram.\", \"Devotees celebrate the annual Brahmotsavam with a massive wooden temple car (Brahmaratham).\"]",
+      "district": "Sri Sathya Sai",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 14.109652,
+      "longitude": 78.155282,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kadiri",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#E65100",
+      "category_description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh",
+      "interesting_facts": [
+        "Enshrines a Swayambhu idol of Lord Narasimha believed to have emerged from a Khadri tree.",
+        "Notable for the Vijayanagara-style architecture and towering Rajagopuram.",
+        "Devotees celebrate the annual Brahmotsavam with a massive wooden temple car (Brahmaratham)."
+      ]
+    },
+    {
       "temple_id": 712,
       "temple_name": "Kal Bhairav Temple (Ujjain)",
       "temple_name_in_local_lang": "श्री काल भैरव मंदिर, उज्जैन",
@@ -6258,6 +6734,34 @@
       ]
     },
     {
+      "temple_id": 875,
+      "temple_name": "Komuravelli Mallikarjuna Swamy Temple",
+      "temple_name_in_local_lang": "కొమురవెల్లి మల్లికార్జున స్వామి దేవాలయం",
+      "god_name": "Lord Mallikarjuna Swamy (Mallanna)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 33,
+      "description": "Nestled on Indrakeeladri hill in Komuravelli village of Siddipet district, this ancient Shaivite shrine is dedicated to Lord Mallikarjuna Swamy, affectionately worshipped as Komuravelli Mallanna. Known for unique folk traditions like 'Patnam' (rice-flour rangoli) and 'Bonalu', it draws millions during the three-month winter jatara.",
+      "intresting_facts": "[\"Affectionately revered as Komuravelli Mallanna across Telangana.\", \"Famous for its three-month annual Jatara beginning around Sankranti.\", \"Devotees offer 'Patnam' designs and Agnigundalu (fire-walking) rituals.\"]",
+      "district": "Siddipet",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 17.93,
+      "longitude": 78.8963,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Komuravelli",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Telangana - Major Pilgrimage Icons - unlisted",
+      "category_color": "#AD1457",
+      "category_description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Telangana and South India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana",
+      "interesting_facts": [
+        "Affectionately revered as Komuravelli Mallanna across Telangana.",
+        "Famous for its three-month annual Jatara beginning around Sankranti.",
+        "Devotees offer 'Patnam' designs and Agnigundalu (fire-walking) rituals."
+      ]
+    },
+    {
       "temple_id": 654,
       "temple_name": "Kukke Subramanya Temple",
       "temple_name_in_local_lang": "ಕುಕ್ಕೆ ಸುಬ್ರಹ್ಮಣ್ಯ ದೇವಸ್ಥಾನ",
@@ -6283,6 +6787,62 @@
         "Located in the lush Western Ghats valley beside the Kumaradhara River in Dakshina Kannada, Karnataka.",
         "Revered as India's foremost sanctuary for Naga/Serpent worship, where Vasuki took refuge under Kartikeya.",
         "Famed for Sarpa Samskara, Ashlesha Bali, and the towering silver-plated Garuda Pillar inside the courtyard."
+      ]
+    },
+    {
+      "temple_id": 888,
+      "temple_name": "Lakshmaneswar-Bharateswar-Shatrughneswar Group",
+      "temple_name_in_local_lang": "ଶତ୍ରୁଘ୍ନେଶ୍ୱର ମନ୍ଦିର ସମୂହ",
+      "god_name": "Lord Shiva",
+      "primary_deity": "Lord Shiva",
+      "category_id": 72,
+      "description": "Located near Rameshwar Deula in Old Town Bhubaneswar, the Lakshmaneswar, Bharateswar, and Shatrughneswar temples date to the late 6th century CE under the Sailodbhava dynasty. They represent the earliest surviving structural Kalinga temples in Bhubaneswar, predating Lingaraja by nearly five centuries.",
+      "intresting_facts": "[\"Among the oldest surviving structural temples in Bhubaneswar, dated to the 6th century CE.\", \"Three aligned sandstone shrines named after the brothers of Lord Rama.\", \"Showcases the earliest formative phase of Kalinga Rekha Deul architecture.\"]",
+      "district": "Khordha",
+      "state": "Odisha",
+      "pincode": null,
+      "latitude": 20.2415,
+      "longitude": 85.8398,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Shatrughneswara_group_of_temples",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "Among the oldest surviving structural temples in Bhubaneswar, dated to the 6th century CE.",
+        "Three aligned sandstone shrines named after the brothers of Lord Rama.",
+        "Showcases the earliest formative phase of Kalinga Rekha Deul architecture."
+      ]
+    },
+    {
+      "temple_id": 879,
+      "temple_name": "Lakshmi Narasimha Temple (Nuggehalli)",
+      "temple_name_in_local_lang": "ಲಕ್ಷ್ಮೀ ನರಸಿಂಹ ದೇವಾಲಯ (ನುಗ್ಗೆಹಳ್ಳಿ)",
+      "god_name": "Lord Lakshmi Narasimha",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 38,
+      "description": "Built in 1246 CE by Bommanna Dandanayaka under Hoysala King Vira Someshwara, the Lakshmi Narasimha Temple in Nuggehalli (Hassan district) is celebrated for its extraordinarily detailed soapstone wall friezes. Sculptors like Baichoja of Nandi and Mallitamma signed their works on the temple walls.",
+      "intresting_facts": "[\"Constructed in 1246 CE as a trikuta Hoysala temple in Hassan district.\", \"Features over 120 intricate wall sculptures signed by master sculptors Mallitamma and Baichoja.\", \"Exhibits classic stellate (star-shaped) Hoysala vimana towers.\"]",
+      "district": "Hassan",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.010944,
+      "longitude": 76.475361,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Nuggehalli",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Karnataka - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1A237E",
+      "category_description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
+      "category_believed_by": "Hindus, Jains, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hampi",
+      "interesting_facts": [
+        "Constructed in 1246 CE as a trikuta Hoysala temple in Hassan district.",
+        "Features over 120 intricate wall sculptures signed by master sculptors Mallitamma and Baichoja.",
+        "Exhibits classic stellate (star-shaped) Hoysala vimana towers."
       ]
     },
     {
@@ -6594,6 +7154,34 @@
         "Its monumental stepped tank, the Surya Kund (Ramakund), contains 108 miniature stone shrines carved into its geometric terraces.",
         "The 52 intricately carved pillars of the Sabhamandapa symbolically represent the 52 weeks of the solar year.",
         "The temple was built in 1026–27 CE under Chaulukya King Bhima I using golden-yellow sandstone without mortar."
+      ]
+    },
+    {
+      "temple_id": 892,
+      "temple_name": "Muchhala Mahavir Temple",
+      "temple_name_in_local_lang": "मुछाला महावीर मंदिर",
+      "god_name": "Lord Mahavira",
+      "primary_deity": "Jain Tirthankaras",
+      "category_id": 64,
+      "description": "Tucked inside the Kumbhalgarh forest sanctuary near Ghanerao in Pali district, Muchhala Mahavir Temple is a famous Jain pilgrimage site housing a rare statue of Lord Mahavira sporting a sculpted moustache. Framed by the Aravalli hills, it blends serene wildlife surroundings with centuries-old Marwar temple art.",
+      "intresting_facts": "[\"Uniquely enshrines an idol of Lord Mahavira depicted with a moustache.\", \"Located inside the forested Aravalli valley near Kumbhalgarh Wildlife Sanctuary.\", \"Flanked by life-size marble elephant statues guarding the entrance.\"]",
+      "district": "Pali",
+      "state": "Rajasthan",
+      "pincode": null,
+      "latitude": 25.19625,
+      "longitude": 73.559222,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Muchhal_Mahavir_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Rajasthan - Architectural & Heritage Icons - unlisted",
+      "category_color": "#BF360C",
+      "category_description": "World-renowned marble Jain temples and medieval Mewar Shaiva heritage shrines in Rajasthan.",
+      "category_believed_by": "Jains, Hindus, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+      "interesting_facts": [
+        "Uniquely enshrines an idol of Lord Mahavira depicted with a moustache.",
+        "Located inside the forested Aravalli valley near Kumbhalgarh Wildlife Sanctuary.",
+        "Flanked by life-size marble elephant statues guarding the entrance."
       ]
     },
     {
@@ -6993,6 +7581,34 @@
         "A descendant of the wild Naaval (Indian blackberry) tree where Murugan playfully tested poetess Avvaiyar with 'roasted' and 'unroasted' dusty fruits is still venerated near the temple entrance.",
         "Further uphill flows Nupura Gangai (Silambaru), a perennial mountain spring linked to Lord Vishnu's anklet at nearby Azhagar Kovil, where pilgrims bathe before visiting Murugan.",
         "Pazhamudircholai sits immediately uphill from the famous Vaishnavite Azhagar Kovil, forming a unified hilltop pilgrimage circuit bridging Vaishnava and Kaumara devotion."
+      ]
+    },
+    {
+      "temple_id": 873,
+      "temple_name": "Peddamma Thalli Temple (Jubilee Hills)",
+      "temple_name_in_local_lang": "శ్రీ పెద్దమ్మ తల్లి దేవాలయం",
+      "god_name": "Goddess Peddamma Thalli (Durga)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 33,
+      "description": "Located in Jubilee Hills, Hyderabad, Sri Peddamma Thalli Temple is one of the most popular and culturally significant Goddess shrines in Telangana. Meaning 'Mother of Mothers', Peddamma Thalli is worshipped with immense fervor during Bonalu and Dasara.",
+      "intresting_facts": "[\"'Peddamma' translates to 'Supreme Mother' in Telugu folk tradition.\", \"Features a striking golden-hued gopuram and spacious courtyard in Jubilee Hills.\", \"Major focal point for Bonalu processions in Hyderabad.\"]",
+      "district": "Hyderabad",
+      "state": "Telangana",
+      "pincode": null,
+      "latitude": 17.430646,
+      "longitude": 78.40499,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sri_Peddamma_Thalli_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Telangana - Major Pilgrimage Icons - unlisted",
+      "category_color": "#AD1457",
+      "category_description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Telangana and South India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana",
+      "interesting_facts": [
+        "'Peddamma' translates to 'Supreme Mother' in Telugu folk tradition.",
+        "Features a striking golden-hued gopuram and spacious courtyard in Jubilee Hills.",
+        "Major focal point for Bonalu processions in Hyderabad."
       ]
     },
     {
@@ -7475,6 +8091,34 @@
       ]
     },
     {
+      "temple_id": 896,
+      "temple_name": "Sivasagar Sivadol / Joydol Temples",
+      "temple_name_in_local_lang": "শিৱসাগৰ শিৱদৌল",
+      "god_name": "Lord Shiva (Sivadol)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 93,
+      "description": "Standing on the banks of the historic Sivasagar Borpukhuri tank in Upper Assam, the Sivasagar Sivadol was built in 1734 CE by Ahom Queen Ambika. At 104 feet tall, it is one of the tallest Shiva temples in Northeast India and showcases the distinctive dome-and-kalasha architecture of the Ahom dynasty alongside Vishnudol and Devidol.",
+      "intresting_facts": "[\"Constructed in 1734 CE by Ahom Queen Ambika on the banks of Sivasagar Tank.\", \"One of the tallest historic Shiva temples in Northeast India at 104 feet.\", \"Flanked by companion shrines Vishnudol and Devidol in the same complex.\"]",
+      "district": "Sivasagar",
+      "state": "Assam",
+      "pincode": null,
+      "latitude": 26.9888,
+      "longitude": 94.6313,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Assam - Architectural & Heritage Icons - unlisted",
+      "category_color": "#0D9488",
+      "category_description": "Architectural and heritage temple icons in Assam not listed in standard pan-Indian circuits.",
+      "category_believed_by": "Hindus",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Assam",
+      "interesting_facts": [
+        "Constructed in 1734 CE by Ahom Queen Ambika on the banks of Sivasagar Tank.",
+        "One of the tallest historic Shiva temples in Northeast India at 104 feet.",
+        "Flanked by companion shrines Vishnudol and Devidol in the same complex."
+      ]
+    },
+    {
       "temple_id": 427,
       "temple_name": "Sri Aravinda Lochana Perumal Temple",
       "temple_name_in_local_lang": "ஸ்ரீ அரவிந்த லோசன பெருமாள் கோவில் (இரட்டைத் திருப்பதி)",
@@ -7530,6 +8174,34 @@
         "The towering 12-foot presiding idol is crafted from sacred Salagrama stone and uniquely shares the sanctum with Sage Markandeya, Bhakta Prahlada, River Kaveri, and a cow and calf.",
         "Among all 108 Divya Desams, Therazhundur is noted for Thirumangai Alvar's 45 pasurams that jointly extol both the Lord and Thayar together in the same verses.",
         "The village is historically celebrated as the birthplace of Kavi Chakravarthi Kambar, the legendary 12th-century poet who composed the Kamba Ramayanam, honored with a dedicated shrine inside the temple."
+      ]
+    },
+    {
+      "temple_id": 871,
+      "temple_name": "Sri Govindaraja Swamy Temple (Tirupati)",
+      "temple_name_in_local_lang": "శ్రీ గోవిందరాజ స్వామి దేవాలయం (తిరుపతి)",
+      "god_name": "Lord Govindaraja Swamy (Vishnu)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 31,
+      "description": "Standing in the heart of Tirupati city, the Govindaraja Swamy Temple is a sprawling 12th-century Vaishnavite complex consecrated by Sri Ramanujacharya in 1130 CE. Its towering seven-tiered Rajagopuram dominates the Tirupati skyline and serves as a major pilgrimage stop for devotees visiting Tirumala.",
+      "intresting_facts": "[\"Consecrated by Vaishnava philosopher-saint Sri Ramanujacharya in 1130 CE.\", \"Features a monumental seven-storied outer gopuram and historic Vijayanagara mandapams.\", \"Houses shrines to both Sri Parthasarathy Swamy and Sri Govindaraja Swamy.\"]",
+      "district": "Tirupati",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 13.68325,
+      "longitude": 79.347194,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#E65100",
+      "category_description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh",
+      "interesting_facts": [
+        "Consecrated by Vaishnava philosopher-saint Sri Ramanujacharya in 1130 CE.",
+        "Features a monumental seven-storied outer gopuram and historic Vijayanagara mandapams.",
+        "Houses shrines to both Sri Parthasarathy Swamy and Sri Govindaraja Swamy."
       ]
     },
     {
@@ -7705,6 +8377,34 @@
       ]
     },
     {
+      "temple_id": 866,
+      "temple_name": "Sri Trikoteswara Swamy Temple (Kotappakonda)",
+      "temple_name_in_local_lang": "శ్రీ త్రికోటేశ్వర స్వామి దేవాలయం (కోటప్పకొండ)",
+      "god_name": "Lord Trikoteswara Swamy (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 31,
+      "description": "Perched atop the picturesque Trikutaparvatam (three-peaked hill) near Narasaraopet in Palnadu district, Kotappakonda is one of the foremost Shaivite pilgrimage centers in coastal Andhra Pradesh. Revered as the abode of Lord Trikoteswara Swamy, the temple is famous for its massive annual Maha Shivaratri Tirunalla, when devotees carry towering illuminated bamboo structures called 'Prabhalu' up the hill.",
+      "intresting_facts": "[\"Situated atop Trikutaparvatam, a hill appearing as three distinct peaks representing Brahma, Vishnu, and Maheshwara.\", \"Famous for its grand Maha Shivaratri Prabha festival drawing lakhs of devotees.\", \"Uniquely, crows are rarely seen on the hill due to local Sthala Purana lore involving Goddesses and Sage Gunavanta.\"]",
+      "district": "Palnadu",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 16.145,
+      "longitude": 80.039,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kotappakonda",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#E65100",
+      "category_description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
+      "category_believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh",
+      "interesting_facts": [
+        "Situated atop Trikutaparvatam, a hill appearing as three distinct peaks representing Brahma, Vishnu, and Maheshwara.",
+        "Famous for its grand Maha Shivaratri Prabha festival drawing lakhs of devotees.",
+        "Uniquely, crows are rarely seen on the hill due to local Sthala Purana lore involving Goddesses and Sage Gunavanta."
+      ]
+    },
+    {
       "temple_id": 429,
       "temple_name": "Srinivasa Perumal Temple",
       "temple_name_in_local_lang": "ஸ்ரீனிவாச பெருமாள் (மாயக்கூத்தன்) கோவில்",
@@ -7873,6 +8573,34 @@
         "The complex shares the granite hill face with the rock-cut Sathyagirisvarar Shiva temple, with Hoysala inscriptions documenting historic arbitration between both sects.",
         "Goddess Ujeevana Thayar is revered as a padi-thaandaa-pathini (a consort who never crosses the threshold), meaning her festival icon never leaves the temple for street processions.",
         "Its walls preserve rare 7th-century musical notation inscriptions mentioning the Parivadini instrument, standing directly beneath the 17th-century ASI-protected Thirumayam Fort."
+      ]
+    },
+    {
+      "temple_id": 882,
+      "temple_name": "Thirunelli Temple",
+      "temple_name_in_local_lang": "തിരുനെല്ലി മഹാവിഷ്ണു ക്ഷേത്രം",
+      "god_name": "Lord Maha Vishnu",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 35,
+      "description": "Nestled amid dense forests in the Brahmagiri hills of Wayanad, Thirunelli Temple is an ancient forest shrine revered as the 'Kashi of the South' for ancestral Pitr-kriya rites at the nearby Papanasini mountain stream. Surrounded by granite pillars and misty peaks, it is over a millennium old.",
+      "intresting_facts": "[\"Revered as 'Dakshin Kashi' for ancestral rituals along the Papanasini stream.\", \"Situated at 900m elevation in the Brahmagiri wildlife sanctuary of Wayanad.\", \"Features an ancient granite aqueduct bringing spring water directly to the temple.\"]",
+      "district": "Wayanad",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 11.91173,
+      "longitude": 75.99583,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Thirunelli_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Kerala - Major Pilgrimage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Major living Hindu pilgrimage shrines in Kerala outside the 108 Divya Desams, including Sabarimala, Guruvayur, and iconic Bhagavathy temples.",
+      "category_believed_by": "Hindus of Kerala and Pan-India pilgrims",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Kerala",
+      "interesting_facts": [
+        "Revered as 'Dakshin Kashi' for ancestral rituals along the Papanasini stream.",
+        "Situated at 900m elevation in the Brahmagiri wildlife sanctuary of Wayanad.",
+        "Features an ancient granite aqueduct bringing spring water directly to the temple."
       ]
     },
     {
@@ -8249,6 +8977,34 @@
       ]
     },
     {
+      "temple_id": 878,
+      "temple_name": "Veeranarayana Temple (Belavadi)",
+      "temple_name_in_local_lang": "ವೀರನಾರಾಯಣ ದೇವಾಲಯ (ಬೆಳವಾಡಿ)",
+      "god_name": "Lord Veeranarayana (Vishnu)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 38,
+      "description": "Located in Belavadi village of Chikkamagaluru district near Halebidu, the 13th-century Veeranarayana Temple is a masterwork of Hoysala trikuta (three-shrined) architecture. Built in 1200 CE under Veera Ballala II, its lathe-turned soapstone pillars and spacious pillared halls rival Belur and Halebidu.",
+      "intresting_facts": "[\"A classic Hoysala trikuta (three-sanctum) temple built in 1200 CE.\", \"Houses shrines to Veeranarayana, Venugopala, and Yoga-Narasimha.\", \"Famous for its mirror-polished lathe-turned soapstone pillars.\"]",
+      "district": "Chikkamagaluru",
+      "state": "Karnataka",
+      "pincode": null,
+      "latitude": 13.281972,
+      "longitude": 75.996083,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Veera_Narayana_Temple,_Belavadi",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Karnataka - Architectural & Heritage Icons - unlisted",
+      "category_color": "#1A237E",
+      "category_description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
+      "category_believed_by": "Hindus, Jains, and global heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Hampi",
+      "interesting_facts": [
+        "A classic Hoysala trikuta (three-sanctum) temple built in 1200 CE.",
+        "Houses shrines to Veeranarayana, Venugopala, and Yoga-Narasimha.",
+        "Famous for its mirror-polished lathe-turned soapstone pillars."
+      ]
+    },
+    {
       "temple_id": 261,
       "temple_name": "Vishalakshi Temple",
       "temple_name_in_local_lang": "विशालाक्षी मंदिर",
@@ -8275,6 +9031,34 @@
         "Inside the sanctum sanctorum, devotees actually venerate two distinct murtis of the Goddess: an older, smaller original stone image (Adi Vishalakshi) positioned behind the larger, later-consecrated principal idol.",
         "Owing to its 1893 reconstruction and ongoing stewardship by Tamil Nadu's Nattukottai Nagarathar community, the temple walls bear rare Tamil inscriptions in the heart of ancient Varanasi.",
         "Nearby Manikarnika Ghat derives its name directly from the Shakti Peetha legend of Sati's fallen jeweled earring (mani-karnika) at this sacred riverbank."
+      ]
+    },
+    {
+      "temple_id": 869,
+      "temple_name": "Vontimitta Kodandarama Swamy Temple",
+      "temple_name_in_local_lang": "ఒంటిమిట్ట శ్రీ కోదండరామస్వామి దేవాలయం",
+      "god_name": "Lord Rama, Sita, and Lakshmana",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 32,
+      "description": "Located in Vontimitta in YSR Kadapa district, this 16th-century Vijayanagara architectural masterpiece is revered as the official state temple for Sri Rama Navami celebrations in Andhra Pradesh. Uniquely, the sanctum idol of Rama, Sita, and Lakshmana is carved from a single monolithic rock, and Hanuman is notably absent from the main sanctum.",
+      "intresting_facts": "[\"Carved in grand 16th-century Vijayanagara style with a 32-pillared Rangamandapam.\", \"The main deities Rama, Sita, and Lakshmana are sculpted from a single monolithic stone.\", \"Saint-poet Bammera Pothana is believed to have composed his Telugu Bhagavatam here.\"]",
+      "district": "YSR Kadapa",
+      "state": "Andhra Pradesh",
+      "pincode": null,
+      "latitude": 14.3833,
+      "longitude": 79.0333,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Vontimitta",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Andhra Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#BF360C",
+      "category_description": "Monumental Vijayanagara, Chalukya, and Kalinga architectural and heritage temples in Andhra Pradesh not already listed in scriptural circuits.",
+      "category_believed_by": "Hindus and cultural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lepakshi",
+      "interesting_facts": [
+        "Carved in grand 16th-century Vijayanagara style with a 32-pillared Rangamandapam.",
+        "The main deities Rama, Sita, and Lakshmana are sculpted from a single monolithic stone.",
+        "Saint-poet Bammera Pothana is believed to have composed his Telugu Bhagavatam here."
       ]
     },
     {
@@ -8507,6 +9291,34 @@
       ]
     },
     {
+      "temple_id": 884,
+      "temple_name": "Avittathur Mahadeva Temple",
+      "temple_name_in_local_lang": "അവിട്ടത്തൂർ മഹാദേവ ക്ഷേത്രം",
+      "god_name": "Lord Shiva (Mahadeva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 36,
+      "description": "Located near Irinjalakuda in Thrissur district, the ancient Avittathur Mahadeva Temple is celebrated for its classical Kerala temple architecture, towering circular srikovil, and centuries-old stone inscriptions dating back to the 9th–10th century Chera period.",
+      "intresting_facts": "[\"Contains historic Vatteluttu stone inscriptions from the Kulasekhara Chera era.\", \"Showcases classic Kerala circular srikovil architecture and wooden carvings.\", \"Located along the Chalakudy–Irinjalakuda heritage temple belt.\"]",
+      "district": "Thrissur",
+      "state": "Keralam",
+      "pincode": null,
+      "latitude": 10.334886,
+      "longitude": 76.245353,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Avittathur_Mahadeva_Temple",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Kerala - Architectural & Heritage Icons - unlisted",
+      "category_color": "#004D40",
+      "category_description": "Classical Kerala-style timber, mural, and heritage Shiva sanctuaries in Kerala not listed in scriptural circuits.",
+      "category_believed_by": "Hindus of Kerala and architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple",
+      "interesting_facts": [
+        "Contains historic Vatteluttu stone inscriptions from the Kulasekhara Chera era.",
+        "Showcases classic Kerala circular srikovil architecture and wooden carvings.",
+        "Located along the Chalakudy–Irinjalakuda heritage temple belt."
+      ]
+    },
+    {
       "temple_id": 126,
       "temple_name": "Bajreshwari Mata Temple",
       "temple_name_in_local_lang": "बज्रेश्वरी माता मंदिर",
@@ -8561,6 +9373,34 @@
         "Second Panch Dwarka shrine, located on an island in the Gulf of Kutch reachable from Okha.",
         "Tradition identifies it as the private residential palace where Krishna lived with Rukmini and Satyabhama.",
         "Famous for the legend of Krishna welcoming his childhood friend Sudama with beaten rice (poha)."
+      ]
+    },
+    {
+      "temple_id": 889,
+      "temple_name": "Bhagwant Mandir (Barshi)",
+      "temple_name_in_local_lang": "भगवंत मंदिर (बार्शी)",
+      "god_name": "Lord Bhagwant (Vishnu)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 41,
+      "description": "Located in Barshi in Solapur district, the 13th-century Bhagwant Mandir is one of the very rare historic temples in Maharashtra dedicated directly to Lord Vishnu as 'Bhagwant'. Built in classic mortarless Hemadpanti black-stone architecture, it holds deep reverence across Solapur and Marathwada.",
+      "intresting_facts": "[\"One of the rare historic temples in Maharashtra dedicated specifically to Lord Vishnu as Bhagwant.\", \"Constructed in the 13th-century Hemadpanti black-basalt style.\", \"Attracts large crowds during Ashadhi and Kartiki Ekadashi.\"]",
+      "district": "Solapur",
+      "state": "Maharashtra",
+      "pincode": null,
+      "latitude": 18.234167,
+      "longitude": 75.695,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Barshi",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Maharashtra - Major Pilgrimage Icons - unlisted",
+      "category_color": "#4E342E",
+      "category_description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
+      "category_believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shirdi",
+      "interesting_facts": [
+        "One of the rare historic temples in Maharashtra dedicated specifically to Lord Vishnu as Bhagwant.",
+        "Constructed in the 13th-century Hemadpanti black-basalt style.",
+        "Attracts large crowds during Ashadhi and Kartiki Ekadashi."
       ]
     },
     {
@@ -9073,6 +9913,34 @@
         "Perched amid forested hills and valleys in Jagtial district, northern Telangana.",
         "Houses a rare dual-faced Swayambhu idol showing Narasimha Swamy on one side and Hanuman on the other.",
         "Deeply revered for Hanuman Deeksha vows, healing, and massive Hanuman Jayanti gatherings."
+      ]
+    },
+    {
+      "temple_id": 890,
+      "temple_name": "Koteshwar Mahadev Mandir (Gandhinagar)",
+      "temple_name_in_local_lang": "કોટેશ્વર મહાદેવ મંદિર",
+      "god_name": "Lord Shiva (Koteshwar)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 65,
+      "description": "Quietly nestled along the banks of the Sabarmati River between Ahmedabad and Gandhinagar, Koteshwar Mahadev Mandir is an ancient, serene Shiva shrine prized by locals for its tranquil riverfront atmosphere and strict phone-free sanctum discipline.",
+      "intresting_facts": "[\"Peaceful ancient Shiva temple situated along the Sabarmati riverfront.\", \"Known locally for maintaining a quiet, meditative, phone-free environment.\", \"Popular pilgrimage spot during Shravan month and Maha Shivaratri.\"]",
+      "district": "Gandhinagar",
+      "state": "Gujarat",
+      "pincode": null,
+      "latitude": 23.094592,
+      "longitude": 72.611985,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Koteshwar,_Gandhinagar",
+      "created_at": "2026-12-18 05:17:41",
+      "category_name": "Gujarat - Major Pilgrimage Icons - unlisted",
+      "category_color": "#EF6C00",
+      "category_description": "Major living Shakti, Swaminarayan, and Hanuman pilgrimage centers in Gujarat outside Char Dham, Jyotirlinga, and Panch Dwarka.",
+      "category_believed_by": "Hindus of Gujarat and global diaspora",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Ambaji",
+      "interesting_facts": [
+        "Peaceful ancient Shiva temple situated along the Sabarmati riverfront.",
+        "Known locally for maintaining a quiet, meditative, phone-free environment.",
+        "Popular pilgrimage spot during Shravan month and Maha Shivaratri."
       ]
     },
     {
@@ -12489,7 +13357,7 @@
       "color_code": "#6A1B9A",
       "description": "Foremost Murugan hill sanctuary in Port Blair, Andaman and Nicobar Islands.",
       "believed_by": "Hindus of Andaman & Nicobar Islands",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Port_Blair"
     },
     {
@@ -12498,7 +13366,7 @@
       "color_code": "#BF360C",
       "description": "Monumental Vijayanagara, Chalukya, and Kalinga architectural and heritage temples in Andhra Pradesh not already listed in scriptural circuits.",
       "believed_by": "Hindus and cultural heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 6,
       "wiki_link": "https://en.wikipedia.org/wiki/Lepakshi"
     },
     {
@@ -12507,7 +13375,7 @@
       "color_code": "#E65100",
       "description": "Major living Hindu pilgrimage temples in Andhra Pradesh not already covered under Divya Desams, Jyotirlingas, Shakti Peethas, Pancharama, or Nava Narasimha circuits.",
       "believed_by": "Hindus of Andhra Pradesh and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 11,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Andhra_Pradesh"
     },
     {
@@ -12516,7 +13384,7 @@
       "color_code": "#5D4037",
       "description": "Early-medieval Chutia/Kalika stone temple ruins at Malinithan in Arunachal Pradesh.",
       "believed_by": "Hindus and heritage historians",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Malinithan"
     },
     {
@@ -12525,7 +13393,7 @@
       "color_code": "#F9A825",
       "description": "Major Himalayan river-pilgrimage and Buddhist monastic centers in Arunachal Pradesh.",
       "believed_by": "Hindus, Buddhists, and Himalayan pilgrims",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Parashuram_Kund"
     },
     {
@@ -12547,12 +13415,21 @@
       "wiki_link": "https://en.wikipedia.org/wiki/Ashtavinayaka"
     },
     {
+      "category_id": 93,
+      "category_name": "Assam - Architectural & Heritage Icons - unlisted",
+      "color_code": "#0D9488",
+      "description": "Architectural and heritage temple icons in Assam not listed in standard pan-Indian circuits.",
+      "believed_by": "Hindus",
+      "temple_count": 1,
+      "wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Assam"
+    },
+    {
       "category_id": 75,
       "category_name": "Assam - Major Pilgrimage Icons - unlisted",
       "color_code": "#37474F",
       "description": "Major Brahmaputra river-island Shaiva pilgrimage shrine in Assam outside Kamakhya Shakti Peetha.",
       "believed_by": "Hindus of Assam and Northeast India",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Umananda_Temple"
     },
     {
@@ -12561,7 +13438,7 @@
       "color_code": "#3E2723",
       "description": "Ancient surviving Gupta-era octagonal stone temple heritage in Bihar.",
       "believed_by": "Hindus and historians globally",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Mundeshwari_Temple"
     },
     {
@@ -12570,7 +13447,7 @@
       "color_code": "#5D4037",
       "description": "Major living ancestral Pitru-tirtha and Hanuman shrines in Bihar outside Surya and Shakti Peetha listings.",
       "believed_by": "Hindus of Bihar and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Vishnupad_Temple,_Gaya"
     },
     {
@@ -12588,7 +13465,7 @@
       "color_code": "#8E24AA",
       "description": "Medieval Kalachuri, Nagavanshi, and Panduvamshi brick and stone temple masterpieces in Chhattisgarh.",
       "believed_by": "Hindus and archaeological heritage admirers",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple"
     },
     {
@@ -12597,7 +13474,7 @@
       "color_code": "#C62828",
       "description": "Major living Shakta Devi pilgrimage centers across Bastar, Dongargarh, and Ratanpur in Chhattisgarh.",
       "believed_by": "Hindus of Chhattisgarh and Central India",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Danteshwari_Temple"
     },
     {
@@ -12615,7 +13492,7 @@
       "color_code": "#00695C",
       "description": "Iconic sea-washed Pancha-Linga Shaiva shrine in Diu.",
       "believed_by": "Hindus of Diu, Gujarat, and coastal pilgrims",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Gangeshwar_Mahadev_Temple"
     },
     {
@@ -12624,7 +13501,7 @@
       "color_code": "#880E4F",
       "description": "Monumental 20th-century Nagara-inspired heritage temple architecture in New Delhi.",
       "believed_by": "Hindus and cultural visitors globally",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Laxminarayan_Temple"
     },
     {
@@ -12633,7 +13510,7 @@
       "color_code": "#AD1457",
       "description": "Major living Hindu spiritual complexes and Devi shrines across the National Capital Territory of Delhi.",
       "believed_by": "Hindus of Delhi NCR and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
     },
     {
@@ -12642,7 +13519,7 @@
       "color_code": "#2563EB",
       "description": "The 108 Divya Desams are the most sacred Vaishnava temples of Lord Vishnu (Perumal / Narayana) celebrated in the classical Tamil canon of the twelve Alvars—the Nalayira Divya Prabandham (Four Thousand Sacred Hymns), compiled by Nathamuni in the ninth to tenth centuries CE. In Sri Vaishnava tradition, 'Divya Desam' means 'Divine Realm' or 'Sacred Abode,' denoting shrines sanctified directly by the ecstatic devotional verses (Mangalasasanam) of the poet-saints.\n\nOf the 108 Divya Desams, 105 are situated across India—predominantly in Tamil Nadu (Chola Nadu, Pandya Nadu, Thondai Nadu, and Nadu Nadu) and Kerala (Malai Nadu), alongside sacred sites in Andhra Pradesh, Uttar Pradesh, Uttarakhand, and Gujarat—while one (Muktinath / Salagramam) lies high in the Himalayas of Nepal. The remaining two—Thirupparkadal (the Cosmic Ocean of Milk) and Paramapadam (Sri Vaikuntam)—are celestial realms attained after liberation (moksha).\n\nSpanning centuries of Chola, Pandya, Pallava, Chera, and Vijayanagara patronage, these shrines preserve an extraordinary diversity of Vishnu's forms—standing (Nindra), seated (Irundha), and reclining (Kidandha)—each paired with Goddess Lakshmi (Thayar) and consecrated under Pancharatra or Vaikhanasa Agamas.\n\nFor Sri Vaishnavas and Hindus globally, undertaking pilgrimage across the Divya Desams—led by foremost centers like Srirangam, Tirupati, Kanchipuram, Badrinath, and Thiruvananthapuram—is a lifelong spiritual aspiration culminating in Vaikunta Ekadashi and Brahmotsavam celebrations.",
       "believed_by": "Hindus globally (especially Sri Vaishnavas across South India)",
-      "temple_count": 108,
+      "temple_count": 103,
       "wiki_link": "https://en.wikipedia.org/wiki/Divya_Desam"
     },
     {
@@ -12651,7 +13528,7 @@
       "color_code": "#BF360C",
       "description": "Ancient 12th-century Kadamba basalt temple heritage in Goa.",
       "believed_by": "Hindus and heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Mahadev_Temple,_Tambdi_Surla"
     },
     {
@@ -12660,7 +13537,7 @@
       "color_code": "#E65100",
       "description": "Major living Hindu Kuladevata pilgrimage temples in Goa.",
       "believed_by": "Hindus of Goa, Konkan, and Maharashtra",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Mangueshi_Temple"
     },
     {
@@ -12669,7 +13546,7 @@
       "color_code": "#E65100",
       "description": "Monumental hilltop Jain temple-cities and coastal Gujarati architectural gems outside existing circuits.",
       "believed_by": "Jains, Hindus, and heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Palitana_temples"
     },
     {
@@ -12678,7 +13555,7 @@
       "color_code": "#EF6C00",
       "description": "Major living Shakti, Swaminarayan, and Hanuman pilgrimage centers in Gujarat outside Char Dham, Jyotirlinga, and Panch Dwarka.",
       "believed_by": "Hindus of Gujarat and global diaspora",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Ambaji"
     },
     {
@@ -12687,7 +13564,7 @@
       "color_code": "#0277BD",
       "description": "Major living Mahabharata-linked and Shakta pilgrimage centers across Kurukshetra, Panchkula, and Gurugram in Haryana.",
       "believed_by": "Hindus of Haryana and North India",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Brahma_Sarovar"
     },
     {
@@ -12696,7 +13573,7 @@
       "color_code": "#1B5E20",
       "description": "Distinctive Kath-Kuni timber and classical Nagara mountain temples in Himachal Pradesh.",
       "believed_by": "Hindus and Himalayan heritage admirers",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Hidimba_Devi_Temple"
     },
     {
@@ -12705,7 +13582,7 @@
       "color_code": "#2E7D32",
       "description": "Major Himalayan Devi and Hanuman pilgrimage centers in Himachal Pradesh outside existing Shakti Peethas.",
       "believed_by": "Hindus of Himachal Pradesh and North India",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Chintpurni"
     },
     {
@@ -12714,7 +13591,7 @@
       "color_code": "#00838F",
       "description": "Major living pilgrimage shrines in Jammu and Kashmir outside the Amarnath and Surya temple circuits.",
       "believed_by": "Hindus of North India and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Vaishno_Devi"
     },
     {
@@ -12723,7 +13600,7 @@
       "color_code": "#2E7D32",
       "description": "Major Jain, Shakta, and Vaishnava-Shaiva pilgrimage centers in Jharkhand outside Baidyanath Dham.",
       "believed_by": "Jains, Hindus, and pilgrims globally",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Shikharji"
     },
     {
@@ -12741,7 +13618,7 @@
       "color_code": "#1A237E",
       "description": "UNESCO World Heritage and monumental Vijayanagara, Hoysala, Badami Chalukya, and Jain heritage temples across Karnataka.",
       "believed_by": "Hindus, Jains, and global heritage admirers",
-      "temple_count": null,
+      "temple_count": 12,
       "wiki_link": "https://en.wikipedia.org/wiki/Hampi"
     },
     {
@@ -12750,7 +13627,7 @@
       "color_code": "#283593",
       "description": "Major living pilgrimage shrines across coastal, Malnad, and southern Karnataka outside existing scriptural circuits.",
       "believed_by": "Hindus of Karnataka and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Karnataka"
     },
     {
@@ -12759,7 +13636,7 @@
       "color_code": "#004D40",
       "description": "Classical Kerala-style timber, mural, and heritage Shiva sanctuaries in Kerala not listed in scriptural circuits.",
       "believed_by": "Hindus of Kerala and architectural heritage admirers",
-      "temple_count": null,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple"
     },
     {
@@ -12768,7 +13645,7 @@
       "color_code": "#00695C",
       "description": "Major living Hindu pilgrimage shrines in Kerala outside the 108 Divya Desams, including Sabarimala, Guruvayur, and iconic Bhagavathy temples.",
       "believed_by": "Hindus of Kerala and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 9,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Kerala"
     },
     {
@@ -12777,7 +13654,7 @@
       "color_code": "#37474F",
       "description": "Iconic Himalayan Buddhist monastic heritage in Leh, Ladakh.",
       "believed_by": "Buddhists and global heritage admirers",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Hemis_Monastery"
     },
     {
@@ -12786,7 +13663,7 @@
       "color_code": "#4A148C",
       "description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
       "believed_by": "Hindus and global architectural heritage admirers",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
     },
     {
@@ -12795,7 +13672,7 @@
       "color_code": "#6A1B9A",
       "description": "Major living Rama, Shakti, and Tantric pilgrimage shrines in Madhya Pradesh outside Jyotirlinga and Sapta Puri listings.",
       "believed_by": "Hindus of Madhya Pradesh and Central India",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Orchha"
     },
     {
@@ -12804,7 +13681,7 @@
       "color_code": "#3E2723",
       "description": "UNESCO World Heritage monolithic and rock-cut cave temple masterpieces in Maharashtra not listed in scriptural circuits.",
       "believed_by": "Hindus and global architectural heritage admirers",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
     },
     {
@@ -12813,7 +13690,7 @@
       "color_code": "#4E342E",
       "description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
       "believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
-      "temple_count": null,
+      "temple_count": 7,
       "wiki_link": "https://en.wikipedia.org/wiki/Shirdi"
     },
     {
@@ -12822,7 +13699,7 @@
       "color_code": "#AD1457",
       "description": "Historic royal Vaishnava sanctuary of Manipur in Imphal.",
       "believed_by": "Hindus (Meitei Vaishnavas) of Manipur",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple"
     },
     {
@@ -12858,7 +13735,7 @@
       "color_code": "#00695C",
       "description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
       "believed_by": "Hindus and architectural heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 6,
       "wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
     },
     {
@@ -12930,7 +13807,7 @@
       "color_code": "#00838F",
       "description": "Major living Vinayaka and universal spiritual landmarks in Puducherry outside Thirunallar.",
       "believed_by": "Hindus and spiritual seekers globally",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Manakula_Vinayagar_Temple"
     },
     {
@@ -12939,7 +13816,7 @@
       "color_code": "#F9A825",
       "description": "Major living Sikh and Hindu pilgrimage landmarks in Punjab outside existing Shakti Peetha listings.",
       "believed_by": "Sikhs, Hindus, and global pilgrims",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Golden_Temple"
     },
     {
@@ -12948,7 +13825,7 @@
       "color_code": "#BF360C",
       "description": "World-renowned marble Jain temples and medieval Mewar Shaiva heritage shrines in Rajasthan.",
       "believed_by": "Jains, Hindus, and global heritage admirers",
-      "temple_count": null,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Dilwara_Temples"
     },
     {
@@ -12957,7 +13834,7 @@
       "color_code": "#D84315",
       "description": "Major living Krishna, Hanuman, Devi, and Brahma pilgrimage shrines across Rajasthan outside Panch Dwarka.",
       "believed_by": "Hindus of Rajasthan and North India",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple"
     },
     {
@@ -12975,7 +13852,7 @@
       "color_code": "#F87171",
       "description": "The Fifty-One Shakti Peethas constitute the canonical, comprehensive geography of Shaktism codified in the Pithanirnaya Tantra (the Mahapithanirupana section of the Tantrachudamani). Corresponding to the fifty-one letters of the Sanskrit alphabet (Matrika Aksharas), these fifty-one sites mark every consecrated location where parts of Goddess Sati's body or ornaments landed after Lord Vishnu's Sudarshana Chakra severed her corpse to end Lord Shiva's grief-stricken Tandava.\n\nAccording to the Devi Bhagavata Purana, Kalika Purana, and Tantric treatises, each of the fifty-one pithas is an integrated spiritual ecosystem housing a specific manifestation of Shakti paired with a protective Bhairava form of Lord Shiva. The circuit spans modern-day India, Bangladesh, Nepal, Pakistan, Sri Lanka, and Tibet—from Hinglaj Mata in Balochistan and Amarnath in Kashmir to Jeshoreshwari in Bangladesh, Guhyeshwari in Nepal, Manasarovar in Tibet, and Nagapooshani in Sri Lanka.\n\nWhile a subset of these shrines overlaps with the Four Adi and Eighteen Maha Shakti Peethas, the broader fifty-one-pitha canon preserves vital regional sanctuaries across rural Bengal, the Himalayas, central India, and the Deccan, sustaining vibrant folk, Tantric, and Puranic traditions for over a millennium.\n\nDuring Navaratri, Durga Puja, Kali Puja, and Shiva Chaturdashi, millions of pilgrims travel across this subcontinental network, honoring the omnipresence of Adi Parashakti across every region.",
       "believed_by": "Hindus globally (especially Shaktas across the Indian subcontinent)",
-      "temple_count": 51,
+      "temple_count": 41,
       "wiki_link": "https://en.wikipedia.org/wiki/Shakta_pithas#List_of_Shakta_Pithas"
     },
     {
@@ -12993,7 +13870,7 @@
       "color_code": "#DC2626",
       "description": "The Eighteen Maha Shakti Peethas (Ashtadasha Maha Shakti Peethas) are the eighteen preeminent shrines of the Divine Mother immortalized in the Ashtadasha Shakti Peetha Stotram, traditionally attributed to the eighth-century philosopher-saint Adi Shankaracharya. While Tantric texts list fifty-one or more Shakti Peethas, these eighteen are revered as the highest-tier 'Great Seats of Power' where Goddess Sati's most sacred body parts fell after Lord Vishnu's Sudarshana Chakra divided her mortal remains following Daksha's sacrifice.\n\nThe canonical Sanskrit hymn maps a vast spiritual geography spanning the Indian subcontinent: Shankari in Lanka, Kamakshi in Kanchipuram, Shrinkala in Pradyumna (Pandua), Chamundeshwari in Mysuru, Jogulamba in Alampur, Bhramaramba in Srisailam, Mahalakshmi in Kolhapur, Ekaveerika (Renuka) in Mahur, Mahakali in Ujjain, Puruhutika in Pithapuram, Girija (Biraja) in Jajpur, Manikyamba in Draksharamam, Kamakhya in Kamarupa, Madhaveswari in Prayaga, Jwalamukhi in Kangra, Sarvamangala (Mangla Gauri) in Gaya, Vishalakshi in Varanasi, and Sharada in Kashmir.\n\nMany of these eighteen sanctuaries stand alongside major Jyotirlingas or ancient royal capitals, reflecting centuries of Chola, Chalukya, Vijayanagara, Maratha, and Pala architectural patronage. Each is celebrated as a complete spiritual world where Devi grants both worldly protection and ultimate liberation.\n\nReciting the Ashtadasha Shakti Peetha Stotram or undertaking pilgrimage to these eighteen Maha Peethas—especially during Navaratri—is cherished by Shaktas and Hindus worldwide as one of the most meritorious spiritual practices.",
       "believed_by": "Hindus globally (especially Shaktas across the Indian subcontinent)",
-      "temple_count": 18,
+      "temple_count": 17,
       "wiki_link": "https://en.wikipedia.org/wiki/Shakta_pithas#18_Maha_Shakti_Pithas"
     },
     {
@@ -13002,7 +13879,7 @@
       "color_code": "#1565C0",
       "description": "Major Himalayan Shaiva and Char Dham pilgrimage centers in Sikkim.",
       "believed_by": "Hindus of Sikkim and Himalayan pilgrims",
-      "temple_count": null,
+      "temple_count": 2,
       "wiki_link": "https://en.wikipedia.org/wiki/Kirateshwar_Mahadev_Temple"
     },
     {
@@ -13020,7 +13897,7 @@
       "color_code": "#B71C1C",
       "description": "UNESCO World Heritage Great Living Chola Temples and Pallava rock-cut/structural marvels in Tamil Nadu not already listed in scriptural circuits.",
       "believed_by": "Hindus and global architectural heritage admirers",
-      "temple_count": null,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples"
     },
     {
@@ -13029,7 +13906,7 @@
       "color_code": "#C62828",
       "description": "Major living pilgrimage temples in Tamil Nadu not already covered under Divya Desams, Pancha Bhoota, Arupadaiveedu, Navagraha, Nava Tirupati, or Pancha Ranga circuits.",
       "believed_by": "Hindus of Tamil Nadu and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
     },
     {
@@ -13038,7 +13915,7 @@
       "color_code": "#880E4F",
       "description": "Kakatiya-era UNESCO and monumental stone heritage temples in Telangana not listed under scriptural circuits.",
       "believed_by": "Hindus and architectural heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Ramappa_Temple"
     },
     {
@@ -13047,7 +13924,7 @@
       "color_code": "#AD1457",
       "description": "Major living Hindu pilgrimage centers in Telangana outside the existing Shakti Peetha and Nava Narasimha circuits.",
       "believed_by": "Hindus of Telangana and South India",
-      "temple_count": null,
+      "temple_count": 8,
       "wiki_link": "https://en.wikipedia.org/wiki/List_of_temples_in_Telangana"
     },
     {
@@ -13056,7 +13933,7 @@
       "color_code": "#4E342E",
       "description": "Ancient rock-cut Shaiva bas-relief heritage at Unakoti in Tripura.",
       "believed_by": "Hindus and architectural heritage admirers",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Unakoti"
     },
     {
@@ -13065,7 +13942,7 @@
       "color_code": "#D84315",
       "description": "Major royal Tripuri Hindu sanctuary honoring the fourteen ancestral deities in Agartala.",
       "believed_by": "Hindus of Tripura and Northeast India",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Fourteen_Goddess_Temple"
     },
     {
@@ -13083,7 +13960,7 @@
       "color_code": "#C62828",
       "description": "Major living Krishna, Hanuman, and Rama shrines in Vrindavan, Varanasi, and Ayodhya outside Sapta Puri anchor entries.",
       "believed_by": "Hindus of Uttar Pradesh and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 4,
       "wiki_link": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
     },
     {
@@ -13092,7 +13969,7 @@
       "color_code": "#01579B",
       "description": "Ancient Katyuri stone temple clusters in the Kumaon Himalayas of Uttarakhand.",
       "believed_by": "Hindus and archaeological heritage admirers",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Jageshwar"
     },
     {
@@ -13101,7 +13978,7 @@
       "color_code": "#0277BD",
       "description": "Major living Himalayan pilgrimage shrines in Uttarakhand outside Char Dham, Panch Kedar, Panch Badri, Panch Prayag, and Sapta Puri.",
       "believed_by": "Hindus of Uttarakhand and Pan-India pilgrims",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Neelkanth_Mahadev_Temple"
     },
     {
@@ -13110,7 +13987,7 @@
       "color_code": "#880E4F",
       "description": "Iconic Malla-era terracotta temple architecture in Bishnupur, West Bengal.",
       "believed_by": "Hindus and heritage admirers globally",
-      "temple_count": null,
+      "temple_count": 1,
       "wiki_link": "https://en.wikipedia.org/wiki/Bishnupur,_Bankura"
     },
     {
@@ -13119,7 +13996,7 @@
       "color_code": "#B71C1C",
       "description": "Major living Kali, Ramakrishna, and Shakta pilgrimage centers in West Bengal outside the 51 Shakti Peethas.",
       "believed_by": "Hindus and spiritual seekers across Bengal and India",
-      "temple_count": null,
+      "temple_count": 3,
       "wiki_link": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
     }
   ]
