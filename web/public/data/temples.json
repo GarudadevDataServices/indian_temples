@@ -6696,6 +6696,33 @@
       ]
     },
     {
+      "temple_id": 999,
+      "temple_name": "Chausath Yogini Temple (Bhedaghat)",
+      "temple_name_in_local_lang": "चौसठ योगिनी मंदिर, भेड़ाघाट",
+      "god_name": "64 Yoginis & Lord Shiva-Parvati (Gauri Shankar)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 68,
+      "description": "Crowning a hillock overlooking the Narmada River and the Marble Rocks at Bhedaghat near Jabalpur, the Chausath Yogini Temple is a 10th-century circular hypaethral monument built by the Kalachuri dynasty. With an outer diameter of over 38 meters, its circular cloister houses 81 carved niches containing statues of Yoginis and Matrikas, surrounding a central Gauri-Shankar shrine.\n\nProtected by the Archaeological Survey of India, it is one of the largest and best-preserved circular Yogini temples in India.",
+      "intresting_facts": "[\"Unlike most 64-Yogini temples, its circular cloister contains 81 peripheral niches instead of 64.\", \"Perched directly above the Narmada River near the famous Dhuandhar Falls and Marble Rocks.\"]",
+      "district": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "pincode": "483053",
+      "latitude": 23.1297691,
+      "longitude": 79.8014859,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Jabalpur",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Madhya Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#4A148C",
+      "category_description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
+      "category_believed_by": "Hindus and global architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+      "interesting_facts": [
+        "Unlike most 64-Yogini temples, its circular cloister contains 81 peripheral niches instead of 64.",
+        "Perched directly above the Narmada River near the famous Dhuandhar Falls and Marble Rocks."
+      ]
+    },
+    {
       "temple_id": 886,
       "temple_name": "Chausathi Yogini Temple (Hirapur)",
       "temple_name_in_local_lang": "ଚଉଷଠି ଯୋଗିନୀ ମନ୍ଦିର (ହୀରାପୁର)",
@@ -7486,6 +7513,33 @@
       ]
     },
     {
+      "temple_id": 998,
+      "temple_name": "Kamadgiri Temple (Chitrakoot)",
+      "temple_name_in_local_lang": "कामदगिरि मंदिर, चित्रकूट",
+      "god_name": "Lord Kamtanath (Rama)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 67,
+      "description": "Situated in Chitrakoot on the border of Satna district (Madhya Pradesh) and Uttar Pradesh, Kamadgiri is the spiritual heart of one of India's most sacred Ramayana pilgrimage centers. According to the Valmiki Ramayana and Ramcharitmanas, Lord Rama, Sita, and Lakshmana spent over eleven years of their fourteen-year exile in the forests of Chitrakoot.\n\nDevotees perform a 5-kilometer barefoot parikrama around the forested Kamadgiri hill—worshipped as the embodiment of Lord Kamtanath (wish-fulfilling Rama)—visiting dozens of shrines along its base, especially on Somvati Amavasya and Diwali.",
+      "intresting_facts": "[\"The 5 km Kamadgiri Parikrama path encircles the sacred hill itself, which is revered as a living form of Lord Rama.\", \"Chitrakoot is where Bharata met Rama to plead for his return to Ayodhya, commemorated at Bharat Milap Mandir nearby.\"]",
+      "district": "Satna",
+      "state": "Madhya Pradesh",
+      "pincode": "485334",
+      "latitude": 25.1729968,
+      "longitude": 80.8556333,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Chitrakoot,_Madhya_Pradesh",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Madhya Pradesh - Major Pilgrimage Icons - unlisted",
+      "category_color": "#6A1B9A",
+      "category_description": "Major living Rama, Shakti, and Tantric pilgrimage shrines in Madhya Pradesh outside Jyotirlinga and Sapta Puri listings.",
+      "category_believed_by": "Hindus of Madhya Pradesh and Central India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Orchha",
+      "interesting_facts": [
+        "The 5 km Kamadgiri Parikrama path encircles the sacred hill itself, which is revered as a living form of Lord Rama.",
+        "Chitrakoot is where Bharata met Rama to plead for his return to Ayodhya, commemorated at Bharat Milap Mandir nearby."
+      ]
+    },
+    {
       "temple_id": 625,
       "temple_name": "Kanipakam Vinayaka Temple",
       "temple_name_in_local_lang": "శ్రీ వరసిద్ధి వినాయక స్వామి దేవస్థానం, కాణిపాకం",
@@ -8096,6 +8150,33 @@
         "Built in 1050 CE by Kalachuri King Ratnadeva I in the ancient capital Ratanpur near Bilaspur, Chhattisgarh.",
         "Revered in regional Shakta lore as a Siddha Peetha where Goddess Sati's right shoulder ('Skandha') fell.",
         "Uniquely faces north and houses a serene idol symbolizing the combined grace of Mahakali, Mahalakshmi, and Mahasaraswati."
+      ]
+    },
+    {
+      "temple_id": 993,
+      "temple_name": "Maa Samaleswari Temple (Sambalpur)",
+      "temple_name_in_local_lang": "ମାଆ ସମଲେଶ୍ୱରୀ ମନ୍ଦିର, ସମ୍ବଲପୁର",
+      "god_name": "Goddess Samaleswari (Adi Shakti)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 72,
+      "description": "Standing on the banks of the Mahanadi River in Sambalpur, the Maa Samaleswari Temple is the foremost presiding shrine of Western Odisha. Built in the 16th century by Balaram Dev, the first Chauhan king of Sambalpur, the temple houses a unique swayambhu stone idol of Goddess Samaleswari.\n\nShe is the central deity of Western Odisha's cultural identity and the harvest festival Nuakhai, when the season's first rice (Nabanna) is first offered to Maa Samaleswari before being shared across households.",
+      "intresting_facts": "[\"The presiding idol is a large, naturally formed granite block with two golden eyes and a prominent nose-like protrusion.\", \"Every year on Nuakhai, Western Odisha's biggest harvest festival begins with the first grain offering here.\"]",
+      "district": "Sambalpur",
+      "state": "Odisha",
+      "pincode": "768001",
+      "latitude": 21.4668716,
+      "longitude": 83.9811665,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Samaleswari_Temple",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "The presiding idol is a large, naturally formed granite block with two golden eyes and a prominent nose-like protrusion.",
+        "Every year on Nuakhai, Western Odisha's biggest harvest festival begins with the first grain offering here."
       ]
     },
     {
@@ -9005,6 +9086,33 @@
       ]
     },
     {
+      "temple_id": 994,
+      "temple_name": "Ranipur-Jharial (Chausath Yogini & Someshwar)",
+      "temple_name_in_local_lang": "ରାଣୀପୁର-ଝରିଆଲ ଚଉଷଠି ଯୋଗିନୀ ମନ୍ଦିର",
+      "god_name": "64 Yoginis & Lord Someshwar (Shiva)",
+      "primary_deity": "Goddess Durga",
+      "category_id": 72,
+      "description": "Located in Balangir district of Western Odisha, Ranipur-Jharial is a remarkable 9th–10th century archaeological complex famous for one of India's few surviving open-air circular Chausath Yogini (64 Yogini) temples. Built of sandstone under the Somavamsi rulers, the hypaethral enclosure features 64 niches housing carved Yogini images around a central pavilion of dancing Shiva.\n\nAlongside the Yogini shrine, the site contains over 50 brick and stone temples—most notably the Indralath brick temple and Someshwar Shiva shrine—reflecting a rare confluence of Shaivism, Shaktism, and Tantric art.",
+      "intresting_facts": "[\"One of only four major surviving circular hypaethral (roofless) Chausath Yogini temples in India.\", \"Also houses the 9th-century Indralath Temple, one of the tallest surviving ancient brick temples in Odisha.\"]",
+      "district": "Balangir",
+      "state": "Odisha",
+      "pincode": "767040",
+      "latitude": 20.2828959,
+      "longitude": 82.9640539,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Ranipur-Jharial",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "One of only four major surviving circular hypaethral (roofless) Chausath Yogini temples in India.",
+        "Also houses the 9th-century Indralath Temple, one of the tallest surviving ancient brick temples in Odisha."
+      ]
+    },
+    {
       "temple_id": 277,
       "temple_name": "Renuka Mata Temple (Mahur)",
       "temple_name_in_local_lang": "श्री रेणुका देवी मंदिर, माहूर",
@@ -9255,6 +9363,33 @@
         "Adjacent to the historic Kangla Royal Palace in Imphal, Manipur; foremost Meitei Vaishnava sanctuary.",
         "Originally built in 1846 under Maharaja Nara Singh and rebuilt in 1876 by Maharaja Chandrakirti.",
         "Distinctive twin gold-plated domes above whitewashed walls; birthplace of Manipuri classical Raslila dance."
+      ]
+    },
+    {
+      "temple_id": 990,
+      "temple_name": "Shri Gajanan Maharaj Sansthan (Shegaon)",
+      "temple_name_in_local_lang": "श्री गजानन महाराज संस्थान, शेगाव",
+      "god_name": "Shri Gajanan Maharaj",
+      "primary_deity": "Shri Gajanan Maharaj",
+      "category_id": 41,
+      "description": "Located in Shegaon in Buldhana district of Maharashtra's Vidarbha region, the Shri Gajanan Maharaj Sansthan is one of the largest and most visited pilgrimage centers in western and central India. The temple marks the samadhi shrine of Shri Gajanan Maharaj, a revered 19th-century saint who appeared in Shegaon in February 1878 and attained Samadhi in 1910.\n\nKnown across Maharashtra as the 'Pandharpur of Vidarbha', the Sansthan is renowned for its disciplined, spotless management, free prasad meals, and extensive charitable institutions. Lakhs of devotees visit during Prakat Din, Ram Navami, and Rishi Panchami.",
+      "intresting_facts": "[\"Widely revered as the 'Pandharpur of Vidarbha', attracting millions of pilgrims annually.\", \"The saint's life and miracles are chronicled in the 21-chapter Marathi scripture 'Shri Gajanan Vijay Granth' by Das Ganu Maharaj.\"]",
+      "district": "Buldhana",
+      "state": "Maharashtra",
+      "pincode": "444203",
+      "latitude": 20.7914276,
+      "longitude": 76.7017562,
+      "importance_rating": 8,
+      "wiki_link": "https://en.wikipedia.org/wiki/Gajanan_Maharaj",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Maharashtra - Major Pilgrimage Icons - unlisted",
+      "category_color": "#4E342E",
+      "category_description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
+      "category_believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shirdi",
+      "interesting_facts": [
+        "Widely revered as the 'Pandharpur of Vidarbha', attracting millions of pilgrims annually.",
+        "The saint's life and miracles are chronicled in the 21-chapter Marathi scripture 'Shri Gajanan Vijay Granth' by Das Ganu Maharaj."
       ]
     },
     {
@@ -11306,6 +11441,33 @@
       ]
     },
     {
+      "temple_id": 996,
+      "temple_name": "Harishankar Temple (Gandhamardan)",
+      "temple_name_in_local_lang": "ହରିଶଙ୍କର ମନ୍ଦିର",
+      "god_name": "Lord Hari (Vishnu) & Shankara (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 72,
+      "description": "Situated on the southern slope of the Gandhamardan Hills in Balangir district, Western Odisha, the Harishankar Temple is a picturesque 14th–15th century shrine celebrating the unity of Lord Vishnu (Hari) and Lord Shiva (Shankara). Built by Chauhan rulers, the temple overlooks a crystal-clear mountain stream cascading over granite boulders.\n\nPilgrims traditionally trek across the Gandhamardan plateau between Harishankar and Nrusinghanath on the northern slope during Shivaratri and Makar Sankranti.",
+      "intresting_facts": "[\"Dedicated jointly to Hari (Vishnu) and Shankara (Shiva), symbolizing Shaiva-Vaishnava harmony.\", \"Connected to Nrusinghanath Temple across the Gandhamardan ridge via a traditional forest pilgrimage trail.\"]",
+      "district": "Balangir",
+      "state": "Odisha",
+      "pincode": "767028",
+      "latitude": 20.8543838,
+      "longitude": 82.8607621,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Harishankar_Temple",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "Dedicated jointly to Hari (Vishnu) and Shankara (Shiva), symbolizing Shaiva-Vaishnava harmony.",
+        "Connected to Nrusinghanath Temple across the Gandhamardan ridge via a traditional forest pilgrimage trail."
+      ]
+    },
+    {
       "temple_id": 631,
       "temple_name": "Jaganmohini Kesava Swamy Temple (Ryali)",
       "temple_name_in_local_lang": "శ్రీ జగన్మోహిని కేశవ స్వామి దేవాలయం, ర్యాలి",
@@ -11415,6 +11577,33 @@
         "Located at the Triveni Sangamam of the Godavari, Pranahita, and subterranean Saraswati rivers in Telangana.",
         "Uniquely houses two Shiva Lingams on a single stone pedestal (Panivattam): Kaleshwara (Yama) and Mukteswara (Shiva).",
         "Revered as one of the three ancient Trilingas that gave the Telugu land ('Trilinga Desam') its name."
+      ]
+    },
+    {
+      "temple_id": 1000,
+      "temple_name": "Kankali Devi Temple (Tigawa)",
+      "temple_name_in_local_lang": "तिगवा गुप्तकालीन मंदिर",
+      "god_name": "Goddess Kankali Devi & Lord Vishnu",
+      "primary_deity": "Goddess Durga",
+      "category_id": 68,
+      "description": "Located in Tigawa village in Katni district of eastern Madhya Pradesh, the Kankali Devi (Tigawa) Temple is one of the oldest surviving structural stone temples in India, dating to the early 5th century CE under the Gupta Empire. Featuring a flat-roofed sanctum (garbhagriha) preceded by a four-pillared portico with iconic Gupta-era purna-kalasha capitals, it marks the foundational phase of North Indian temple architecture.\n\nCarved reliefs of river goddesses Ganga and Yamuna flank the sanctum doorway, alongside finely sculpted Narasimha and Sheshashayi Vishnu panels.",
+      "intresting_facts": "[\"Built around 400\\u2013425 CE, it is one of the earliest surviving flat-roofed Gupta stone temples in India.\", \"Pioneered the classic Ganga\\u2013Yamuna river-goddess doorway motif later adopted across Hindu temple architecture.\"]",
+      "district": "Katni",
+      "state": "Madhya Pradesh",
+      "pincode": "483330",
+      "latitude": 23.6905165,
+      "longitude": 80.0730491,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Tigawa",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Madhya Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#4A148C",
+      "category_description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
+      "category_believed_by": "Hindus and global architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+      "interesting_facts": [
+        "Built around 400–425 CE, it is one of the earliest surviving flat-roofed Gupta stone temples in India.",
+        "Pioneered the classic Ganga–Yamuna river-goddess doorway motif later adopted across Hindu temple architecture."
       ]
     },
     {
@@ -11584,6 +11773,33 @@
         "A 13th-century pillar inscription uniquely names the master architect and sculptor of the shrine as Brahma Sri Kase Soolacharya.",
         "Both Lord Vishnu (who consecrated the lingam with milk) and Lord Sri Rama (who worshipped here in Treta Yuga) are linked to the temple's Sanskrit name Ksheera Ramalingeswara and the Telugu town name Palakollu.",
         "Traditional Shaiva lore equates residing for a single day at Ksheerarama with spending an entire year in Varanasi (Kashi)."
+      ]
+    },
+    {
+      "temple_id": 997,
+      "temple_name": "Leaning Temple of Huma (Bimaleswar)",
+      "temple_name_in_local_lang": "ହୁମା ବକ୍ର ମନ୍ଦିର",
+      "god_name": "Lord Bimaleswar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 72,
+      "description": "Located on the banks of the Mahanadi River at Huma in Sambalpur district, Western Odisha, the Bimaleswar Shiva Temple is famous as the Leaning Temple of Huma. Built in the 17th century by King Baliar Singh of the Chauhan dynasty (on an older foundation attributed to Anangabhima Deva III), the entire main shrine and boundary structures tilt visibly at a striking angle.\n\nRemarkably, while the main temple leans toward one side, the pinnacle (kalasa) inclines slightly back toward the opposite direction, making it one of India's most famous architectural curiosities.",
+      "intresting_facts": "[\"One of only two famous leaning temples in India; even the surrounding boundary walls and smaller shrines tilt.\", \"The Mahanadi River alongside the temple is home to sacred 'Kudo' fish that are hand-fed by devotees and never caught.\"]",
+      "district": "Sambalpur",
+      "state": "Odisha",
+      "pincode": "768113",
+      "latitude": 21.2807423,
+      "longitude": 83.9122995,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Leaning_Temple_of_Huma",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "One of only two famous leaning temples in India; even the surrounding boundary walls and smaller shrines tilt.",
+        "The Mahanadi River alongside the temple is home to sacred 'Kudo' fish that are hand-fed by devotees and never caught."
       ]
     },
     {
@@ -11785,6 +12001,33 @@
         "Instead of an anthropomorphic idol, the Goddess is worshipped as a symbolic rock formation representing Sati's breast (stana), honoring her unique role as Palanhar, the nurturing Mother of the cosmos.",
         "Although Gaya is famous worldwide for Pitru Paksha Pind Daan rituals, local tradition holds that offering prayers here specifically resolves Matru Dosha, or ancestral maternal karmic debts.",
         "At the base of Bhasmakut hill along the stairway lies a rock formation bearing knee-like impressions associated in local folklore with the Pandava warrior Bhima."
+      ]
+    },
+    {
+      "temple_id": 991,
+      "temple_name": "Markandeshwar Temple (Markanda)",
+      "temple_name_in_local_lang": "मार्कंडेश्वर मंदिर, मार्कंडा",
+      "god_name": "Lord Markandeshwar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 41,
+      "description": "Situated on the banks of the Wainganga River at Markanda in Gadchiroli district, Vidarbha, the Markandeshwar Temple Complex is an 11th-century Nagara-style architectural marvel often called the 'Khajuraho of Vidarbha'. Originally comprising around 24 shrines within a walled enclosure (of which 18 survive), the main Shiva temple is adorned with hundreds of finely carved sculptures of deities, apsaras, and mythological scenes.\n\nLegend associates the site with Sage Markandeya, who performed penance here to conquer mortality through Lord Shiva's grace. Protected by the Archaeological Survey of India, it hosts a massive Maha Shivaratri fair.",
+      "intresting_facts": "[\"Widely called the 'Khajuraho of Vidarbha' due to its dense, ornate 11th-century Nagara sculptural panels.\", \"Stands on the banks of the northward-flowing (Uttarvahini) Wainganga River.\"]",
+      "district": "Gadchiroli",
+      "state": "Maharashtra",
+      "pincode": "441225",
+      "latitude": 19.9944279,
+      "longitude": 79.8662586,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Markandeshwar_Temple",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Maharashtra - Major Pilgrimage Icons - unlisted",
+      "category_color": "#4E342E",
+      "category_description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
+      "category_believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shirdi",
+      "interesting_facts": [
+        "Widely called the 'Khajuraho of Vidarbha' due to its dense, ornate 11th-century Nagara sculptural panels.",
+        "Stands on the banks of the northward-flowing (Uttarvahini) Wainganga River."
       ]
     },
     {
@@ -12043,6 +12286,33 @@
       ]
     },
     {
+      "temple_id": 995,
+      "temple_name": "Nrusinghanath Temple (Gandhamardan)",
+      "temple_name_in_local_lang": "ନୃସିଂହନାଥ ମନ୍ଦିର",
+      "god_name": "Lord Marjara-Keshari (Narasimha)",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 72,
+      "description": "Nestled at the northern foothills of the Gandhamardan Hills in Bargarh district, Western Odisha, the Nrusinghanath Temple is a 15th-century Kalinga-style shrine built by Chauhan king Baijal Dev. Dedicated to Lord Vishnu in his unique cat-lion form (Marjara-Keshari), it sits beside cascading mountain streams.\n\nTogether with the Harishankar Temple on the southern slope of the same Gandhamardan range (identified in local lore as the medicinal hill carried by Hanuman), Nrusinghanath forms one of Western Odisha's great pilgrimage pairs.",
+      "intresting_facts": "[\"The presiding deity is worshipped as 'Marjara-Keshari'\\u2014a rare feline-headed Narasimha form.\", \"A 1413 CE stone inscription inside records its construction by Chauhan ruler Baijal Dev on the Gandhamardan hill.\"]",
+      "district": "Bargarh",
+      "state": "Odisha",
+      "pincode": "768039",
+      "latitude": 20.8959986,
+      "longitude": 82.8279207,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Nrusinghanath_Temple",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Odisha - Architectural & Heritage Icons - unlisted",
+      "category_color": "#00695C",
+      "category_description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
+      "category_believed_by": "Hindus and architectural heritage admirers globally",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "interesting_facts": [
+        "The presiding deity is worshipped as 'Marjara-Keshari'—a rare feline-headed Narasimha form.",
+        "A 1413 CE stone inscription inside records its construction by Chauhan ruler Baijal Dev on the Gandhamardan hill."
+      ]
+    },
+    {
       "temple_id": 747,
       "temple_name": "Pahari Mandir (Ranchi)",
       "temple_name_in_local_lang": "पहाड़ी मंदिर, राँची",
@@ -12239,6 +12509,33 @@
         "Fifth and holiest Panch Prayag (472 m), where the Bhagirathi and Alaknanda unite to form the River Ganga.",
         "Ancient Raghunathji Temple is built of colossal dry-stone granite blocks and recognized as a Divya Desam (Thirukkandam).",
         "Lord Rama performed penance here after slaying Ravana; also the winter seat of Badrinath's priests."
+      ]
+    },
+    {
+      "temple_id": 992,
+      "temple_name": "Ramtek Fort Temple (Gad Mandir)",
+      "temple_name_in_local_lang": "रामटेक गड मंदिर",
+      "god_name": "Lord Rama, Lakshmana & Sita",
+      "primary_deity": "Lord Vishnu",
+      "category_id": 41,
+      "description": "Perched atop a hill near Nagpur in Vidarbha, the Ramtek Fort Temple (Gad Mandir) is a historic 14th-century Yadava-era shrine (with older Vakataka roots in the surrounding hill) dedicated to Lord Rama. Local tradition holds that Lord Rama, Sita, and Lakshmana rested on this hill during their forest exile, and that Sage Agastya held his ashram nearby.\n\nLiterary historians also identify Ramtek hill as 'Ramagiri', the setting of Kalidasa's celebrated Sanskrit poem Meghaduta. The hill complex also preserves 4th–5th century Vakataka-era Narasimha and Varaha shrines.",
+      "intresting_facts": "[\"Identified by scholars as 'Ramagiri', where poet Kalidasa composed his classic Sanskrit lyric 'Meghaduta'.\", \"The hill complex also houses 5th-century Vakataka-period Kevala Narasimha and Rudra Narasimha temples.\"]",
+      "district": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": "441106",
+      "latitude": 21.3986755,
+      "longitude": 79.3326147,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Ramtek",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Maharashtra - Major Pilgrimage Icons - unlisted",
+      "category_color": "#4E342E",
+      "category_description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
+      "category_believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Shirdi",
+      "interesting_facts": [
+        "Identified by scholars as 'Ramagiri', where poet Kalidasa composed his classic Sanskrit lyric 'Meghaduta'.",
+        "The hill complex also houses 5th-century Vakataka-period Kevala Narasimha and Rudra Narasimha temples."
       ]
     },
     {
@@ -13208,6 +13505,33 @@
         "It is the only Ashta Vinayak temple crowned with a gleaming golden dome and golden kalash, flanked by monumental carved stone Deepamalas at the gateway.",
         "The Swayambhu idol's forehead, eyes, and navel are inlaid with precious emeralds and diamonds.",
         "Its name commemorates the defeat of Vighnasura, who surrendered to Ganesha on condition that his name be prefixed to the Lord's title as Vighneshwar."
+      ]
+    },
+    {
+      "temple_id": 1001,
+      "temple_name": "Virateshwar Temple (Sohagpur)",
+      "temple_name_in_local_lang": "विराटेश्वर मंदिर, सोहागपुर",
+      "god_name": "Lord Virateshwar (Shiva)",
+      "primary_deity": "Lord Shiva",
+      "category_id": 68,
+      "description": "Standing in Sohagpur in Shahdol district of eastern Madhya Pradesh, the Virateshwar Temple is a soaring 10th–11th century Nagara-style Shiva temple built by the Kalachuri rulers of Tripuri (commonly attributed to Maharaja Yuvrajdev II). Rising over 70 feet on a richly molded plinth, its shikhara and mandapa walls are covered in intricate sculptures of Shiva, Vishnu, Brahma, and celestial dancers.\n\nProtected by the Archaeological Survey of India, it is one of the finest surviving medieval monuments of the Baghelkhand region.",
+      "intresting_facts": "[\"Built by the Kalachuri kings of Tripuri in the 10th\\u201311th century CE with a 70-foot carved Nagara shikhara.\", \"Local folklore links Sohagpur (ancient Viratnagar) to the Pandavas' final year of exile.\"]",
+      "district": "Shahdol",
+      "state": "Madhya Pradesh",
+      "pincode": "484001",
+      "latitude": 23.3204208,
+      "longitude": 81.3588181,
+      "importance_rating": 7,
+      "wiki_link": "https://en.wikipedia.org/wiki/Virateshwar_Temple",
+      "created_at": "2026-12-18 18:53:49",
+      "category_name": "Madhya Pradesh - Architectural & Heritage Icons - unlisted",
+      "category_color": "#4A148C",
+      "category_description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
+      "category_believed_by": "Hindus and global architectural heritage admirers",
+      "category_wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+      "interesting_facts": [
+        "Built by the Kalachuri kings of Tripuri in the 10th–11th century CE with a 70-foot carved Nagara shikhara.",
+        "Local folklore links Sohagpur (ancient Viratnagar) to the Pandavas' final year of exile."
       ]
     },
     {
@@ -15751,7 +16075,7 @@
       "color_code": "#4A148C",
       "description": "UNESCO World Heritage Chandela and Paramara architectural masterpieces in Madhya Pradesh.",
       "believed_by": "Hindus and global architectural heritage admirers",
-      "temple_count": 2,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
     },
     {
@@ -15760,7 +16084,7 @@
       "color_code": "#6A1B9A",
       "description": "Major living Rama, Shakti, and Tantric pilgrimage shrines in Madhya Pradesh outside Jyotirlinga and Sapta Puri listings.",
       "believed_by": "Hindus of Madhya Pradesh and Central India",
-      "temple_count": 4,
+      "temple_count": 5,
       "wiki_link": "https://en.wikipedia.org/wiki/Orchha"
     },
     {
@@ -15769,7 +16093,7 @@
       "color_code": "#4E342E",
       "description": "Major living pilgrimage shrines across Maharashtra outside the Jyotirlinga, Shakti Peetha, and Ashta Vinayak circuits.",
       "believed_by": "Hindus and Sai devotees of Maharashtra and Pan-India",
-      "temple_count": 7,
+      "temple_count": 10,
       "wiki_link": "https://en.wikipedia.org/wiki/Shirdi"
     },
     {
@@ -15823,7 +16147,7 @@
       "color_code": "#00695C",
       "description": "Classical Kalinga Rekha-deula sandstone temple masterpieces in Bhubaneswar, Odisha.",
       "believed_by": "Hindus and architectural heritage admirers globally",
-      "temple_count": 6,
+      "temple_count": 11,
       "wiki_link": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
     },
     {
