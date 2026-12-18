@@ -38,6 +38,7 @@ export default function TempleExplorer({
 
   const [search, setSearch] = useState("");
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
+  const [catSearch, setCatSearch] = useState("");
   const [catDropdownOpen, setCatDropdownOpen] = useState(false);
   const catDropdownRef = useRef<HTMLDivElement | null>(null);
   const [selectedState, setSelectedState] = useState("");
@@ -91,6 +92,7 @@ export default function TempleExplorer({
         !catDropdownRef.current.contains(e.target as Node)
       ) {
         setCatDropdownOpen(false);
+        setCatSearch("");
       }
     };
     document.addEventListener("mousedown", handleOutsideClick);
@@ -132,6 +134,12 @@ export default function TempleExplorer({
       ].sort() as string[],
     [temples]
   );
+
+  const filteredCategoryNames = useMemo(() => {
+    const q = catSearch.trim().toLowerCase();
+    if (!q) return categoryNames;
+    return categoryNames.filter((name) => name.toLowerCase().includes(q));
+  }, [categoryNames, catSearch]);
 
   const filteredTemples = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -341,42 +349,62 @@ export default function TempleExplorer({
 
               {catDropdownOpen && (
                 <div className="multi-select-menu">
-                  <div className="multi-select-actions">
-                    <button
-                      type="button"
-                      onClick={() => setSelectedCategories(categoryNames)}
-                    >
-                      Select all
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setSelectedCategories([])}
-                    >
-                      Clear
-                    </button>
+                  <div className="multi-select-header">
+                    <input
+                      type="text"
+                      className="multi-select-search"
+                      value={catSearch}
+                      onChange={(e) => setCatSearch(e.target.value)}
+                      placeholder="Search categories..."
+                      autoFocus
+                    />
+                    <div className="multi-select-actions">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setSelectedCategories((prev) =>
+                            Array.from(new Set([...prev, ...filteredCategoryNames]))
+                          )
+                        }
+                      >
+                        {catSearch.trim() ? "Select matching" : "Select all"}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setSelectedCategories([])}
+                      >
+                        Clear
+                      </button>
+                    </div>
                   </div>
-                  {categoryNames.map((catName) => {
-                    const catObj = categories.find(
-                      (c) => c.category_name === catName
-                    );
-                    const checked = selectedCategories.includes(catName);
-                    return (
-                      <label key={catName} className="multi-select-option">
-                        <input
-                          type="checkbox"
-                          checked={checked}
-                          onChange={() => toggleCategory(catName)}
-                        />
-                        <span
-                          className="legend-swatch"
-                          style={{
-                            background: catObj?.color_code || "#D97706",
-                          }}
-                        />
-                        <span>{catName}</span>
-                      </label>
-                    );
-                  })}
+                  <div className="multi-select-list">
+                    {filteredCategoryNames.length === 0 ? (
+                      <div className="multi-select-empty">No matching categories</div>
+                    ) : (
+                      filteredCategoryNames.map((catName) => {
+                        const catObj = categories.find(
+                          (c) => c.category_name === catName
+                        );
+                        const checked = selectedCategories.includes(catName);
+                        return (
+                          <label key={catName} className="multi-select-option">
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              onChange={() => toggleCategory(catName)}
+                            />
+                            <span
+                              className="legend-swatch"
+                              style={{
+                                background: catObj?.color_code || "#D97706",
+                              }}
+                            />
+                            <span>{catName}</span>
+                          </label>
+                        );
+                      })
+                    )}
+                  </div>
                 </div>
               )}
             </div>
